@@ -1,15 +1,21 @@
-﻿{
-  "generated_at": "2026-10-15T13:23:34.804Z",
+{
+  "generated_at": "2026-12-10T01:17:38.487Z",
+  "inputs": {
+    "qa": "c502fdc7d8485f2e",
+    "review": "f2eea64e569f0487",
+    "verified": "9daa8dc2e5880d40",
+    "chapters": "316207a9aeeae465"
+  },
   "scores": {
-    "source_coverage": 81,
-    "accuracy": 100,
+    "source_coverage": 93,
+    "accuracy": 99,
     "achievement_coverage": 100,
     "missable_coverage": 100,
-    "beginner_friendliness": 98,
+    "beginner_friendliness": 85,
     "route_completeness": 100,
-    "true_100_coverage": 94
+    "true_100_coverage": 100
   },
-  "overall": 96,
+  "overall": 97,
   "verdict": "ACCEPTED",
   "blockers": []
 }

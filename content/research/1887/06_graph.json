@@ -1,1800 +1,297 @@
 {
   "nodes": [
-    {
-      "id": "StartingRoad",
-      "label": "Starting Road",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-2-1",
-        "sw1-9-1"
-      ]
-    },
-    {
-      "id": "Flower",
-      "label": "Red Flower",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-2-1",
-        "sw1-9-1"
-      ]
-    },
-    {
-      "id": "CeleryForest",
-      "label": "Celery Forest",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-2-2",
-        "sw1-9-2"
-      ]
-    },
-    {
-      "id": "LakeQuench",
-      "label": "Lake Quench",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-2-3",
-        "sw1-9-3"
-      ]
-    },
-    {
-      "id": "LakeCoin",
-      "label": "Lake Gold Coin",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-2-7",
-        "sw1-9-4"
-      ]
-    },
-    {
-      "id": "Water",
-      "label": "Water Canteen",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-2-3",
-        "sw1-9-3"
-      ]
-    },
-    {
-      "id": "Percy",
-      "label": "Percy",
-      "kind": "npc",
-      "fact_ids": [
-        "gf1-2-4",
-        "sw1-9-5"
-      ]
-    },
-    {
-      "id": "ParsleyForestCh1",
-      "label": "Parsley Forest Bush",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-2-5",
-        "sw1-9-5"
-      ]
-    },
-    {
-      "id": "PrinceLettuce",
-      "label": "Prince Lettuce",
-      "kind": "npc",
-      "fact_ids": [
-        "gf1-2-5",
-        "sw1-9-5"
-      ]
-    },
-    {
-      "id": "MelonPatch",
-      "label": "Melon Patch",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-2-6",
-        "sw1-9-6"
-      ]
-    },
-    {
-      "id": "TownPass",
-      "label": "Town Gate Pass",
-      "kind": "key_item",
-      "fact_ids": [
-        "gf1-2-6",
-        "sw1-9-6"
-      ]
-    },
-    {
-      "id": "SaladoriaGate",
-      "label": "Saladoria Town Gate",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-2-8",
-        "sw1-9-7"
-      ]
-    },
-    {
-      "id": "OrangePark",
-      "label": "Orange Park",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-3-1",
-        "sw1-11-1"
-      ]
-    },
-    {
-      "id": "GarlicWanderer",
-      "label": "Garlic Wanderer",
-      "kind": "npc",
-      "fact_ids": [
-        "gf1-3-1",
-        "sw1-11-1"
-      ]
-    },
-    {
-      "id": "MainStreet",
-      "label": "Main Street",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-3-3",
-        "sw1-11-4"
-      ]
-    },
-    {
-      "id": "Octoberry",
-      "label": "Octoberry",
-      "kind": "npc",
-      "fact_ids": [
-        "gf1-3-3",
-        "ra-comments-15-1"
-      ]
-    },
-    {
-      "id": "OctoberryCoin",
-      "label": "Octoberry Gold Coin",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-3-3",
-        "ra-comments-15-1"
-      ]
-    },
-    {
-      "id": "SaladoriaPharmacy",
-      "label": "Saladoria Pharmacy",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-3-7",
-        "sw1-11-7"
-      ]
-    },
-    {
-      "id": "Aspirin",
-      "label": "Aspirin",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-3-7",
-        "sw1-11-7"
-      ]
-    },
-    {
-      "id": "SaladoriaBookshop",
-      "label": "Saladoria Bookshop",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-3-8",
-        "sw1-11-8"
-      ]
-    },
-    {
-      "id": "BookshopKey",
-      "label": "Bookshop Key",
-      "kind": "key_item",
-      "fact_ids": [
-        "gf1-3-9",
-        "sw1-11-8"
-      ]
-    },
-    {
-      "id": "SaladoriaRestroom",
-      "label": "Restroom",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-3-6",
-        "sw1-11-6"
-      ]
-    },
-    {
-      "id": "DonutMatches",
-      "label": "Donut (Matches)",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-3-6",
-        "sw1-11-6"
-      ]
-    },
-    {
-      "id": "CoffeeShop",
-      "label": "Coffee Shop",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-3-4",
-        "sw1-11-5"
-      ]
-    },
-    {
-      "id": "GeneralStoreCh2",
-      "label": "General Store (Ch 2)",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-3-4",
-        "sw1-11-3"
-      ]
-    },
-    {
-      "id": "HoldingCell",
-      "label": "Police Holding Cell",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-4-1",
-        "sw1-14-1"
-      ]
-    },
-    {
-      "id": "Potato",
-      "label": "Potato Inmate",
-      "kind": "npc",
-      "fact_ids": [
-        "gf1-4-1",
-        "sw1-14-1"
-      ]
-    },
-    {
-      "id": "File",
-      "label": "Metal File",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-4-1",
-        "sw1-14-1"
-      ]
-    },
-    {
-      "id": "InterrogationRoom",
-      "label": "Interrogation Room",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-4-2",
-        "sw1-14-2"
-      ]
-    },
-    {
-      "id": "SgtPepper",
-      "label": "Sgt. Pepper",
-      "kind": "npc",
-      "fact_ids": [
-        "gf1-4-2",
-        "sw1-14-2"
-      ]
-    },
-    {
-      "id": "TortureRoom",
-      "label": "Torture Room",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-4-3",
-        "sw1-14-3"
-      ]
-    },
-    {
-      "id": "PoliceHallway",
-      "label": "Police Station Hallway",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-4-4",
-        "sw1-14-4"
-      ]
-    },
-    {
-      "id": "AlarmButton",
-      "label": "Alarm Button",
-      "kind": "key_item",
-      "fact_ids": [
-        "gf1-4-4",
-        "ra-comments-31-1"
-      ]
-    },
-    {
-      "id": "PoliceCloset",
-      "label": "Police Station Closet",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-4-5",
-        "sw1-14-5"
-      ]
-    },
-    {
-      "id": "Rope",
-      "label": "Rope",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-4-5",
-        "sw1-14-5"
-      ]
-    },
-    {
-      "id": "FakeGrenade",
-      "label": "Fake Soap Grenade",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-4-6",
-        "sw1-14-4"
-      ]
-    },
-    {
-      "id": "Lantern",
-      "label": "Lantern",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-4-6",
-        "sw1-14-5"
-      ]
-    },
-    {
-      "id": "SpinachHeightsCrossroads",
-      "label": "Spinach Heights Crossroads",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-4-8",
-        "sw1-17-1"
-      ]
-    },
-    {
-      "id": "BlueUmbrella",
-      "label": "Blue Umbrella",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-4-8",
-        "sw1-17-1"
-      ]
-    },
-    {
-      "id": "MoleHole",
-      "label": "Melon Patch Mole Hole",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-4-8",
-        "sw1-17-2"
-      ]
-    },
-    {
-      "id": "Mole",
-      "label": "Friendly Mole",
-      "kind": "npc",
-      "fact_ids": [
-        "gf1-4-8",
-        "sw1-17-2"
-      ]
-    },
-    {
-      "id": "MrLeek",
-      "label": "Mr. Leek",
-      "kind": "npc",
-      "fact_ids": [
-        "gf1-4-9",
-        "gf1-5-5"
-      ]
-    },
-    {
-      "id": "WaterWings",
-      "label": "Water Wings",
-      "kind": "key_item",
-      "fact_ids": [
-        "gf1-4-9",
-        "sw1-17-3"
-      ]
-    },
-    {
-      "id": "ParsleyForestStream",
-      "label": "Parsley Forest Stream",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-4-10",
-        "sw1-17-3"
-      ]
-    },
-    {
-      "id": "Farmie",
-      "label": "Farmie Guard",
-      "kind": "boss",
-      "fact_ids": [
-        "gf1-5-1",
-        "sw1-17-4"
-      ]
-    },
-    {
-      "id": "ParsleyForestMaze",
-      "label": "Parsley Forest Maze",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-5-2",
-        "ra-comments-48-1"
-      ]
-    },
-    {
-      "id": "Compass",
-      "label": "Maze Compass",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-5-2",
-        "ra-comments-48-1"
-      ]
-    },
-    {
-      "id": "TinCan",
-      "label": "Tin Can",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-5-2",
-        "sw1-18-1"
-      ]
-    },
-    {
-      "id": "Shovel",
-      "label": "Shovel",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-5-2",
-        "sw1-18-2"
-      ]
-    },
-    {
-      "id": "SacredTree",
-      "label": "Sacred Tree Lair",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-5-3",
-        "sw1-18-1"
-      ]
-    },
-    {
-      "id": "Saladron",
-      "label": "Saladron",
-      "kind": "boss",
-      "fact_ids": [
-        "gf1-5-3",
-        "sw1-18-1"
-      ]
-    },
-    {
-      "id": "YamMedallion",
-      "label": "Yam Medallion",
-      "kind": "key_item",
-      "fact_ids": [
-        "gf1-5-4",
-        "sw1-18-2"
-      ]
-    },
-    {
-      "id": "GrapeJuice",
-      "label": "Grape Juice",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-5-5",
-        "sw1-18-3"
-      ]
-    },
-    {
-      "id": "ResistanceBase",
-      "label": "Resistance Base",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-5-6",
-        "sw1-20-1"
-      ]
-    },
-    {
-      "id": "GeneralCantaloupe",
-      "label": "General Cantaloupe",
-      "kind": "npc",
-      "fact_ids": [
-        "gf1-5-6",
-        "sw1-20-1"
-      ]
-    },
-    {
-      "id": "ResistanceCrest",
-      "label": "Resistance Crest",
-      "kind": "key_item",
-      "fact_ids": [
-        "gf1-5-6",
-        "sw1-20-1"
-      ]
-    },
-    {
-      "id": "Grapy",
-      "label": "Grapy the Guard",
-      "kind": "npc",
-      "fact_ids": [
-        "gf1-5-7",
-        "sw1-20-2"
-      ]
-    },
-    {
-      "id": "CloverJuice",
-      "label": "Clover Juice",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-5-7",
-        "ra-comments-58-1"
-      ]
-    },
-    {
-      "id": "ResistanceArmsRoom",
-      "label": "Resistance Arms Room",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-5-8",
-        "sw1-20-3"
-      ]
-    },
-    {
-      "id": "NutBomb",
-      "label": "Nut Bomb",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-5-8",
-        "sw1-20-3"
-      ]
-    },
-    {
-      "id": "BlackBean",
-      "label": "Black Bean",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-10-1",
-        "ra-comments-60-1"
-      ]
-    },
-    {
-      "id": "PeanutVillage",
-      "label": "Peanut Village Plateau",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-6-2",
-        "sw1-22-2"
-      ]
-    },
-    {
-      "id": "ChiefsHouse",
-      "label": "Village Chief's House",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-6-4",
-        "sw1-22-3"
-      ]
-    },
-    {
-      "id": "Lamp",
-      "label": "Oil Lamp",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-6-2",
-        "ra-comments-78-1"
-      ]
-    },
-    {
-      "id": "BanandaCave",
-      "label": "Bananda's Cave",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-6-2",
-        "sw1-22-2"
-      ]
-    },
-    {
-      "id": "Bananda",
-      "label": "Bananda",
-      "kind": "boss",
-      "fact_ids": [
-        "gf1-6-3",
-        "sw1-22-2"
-      ]
-    },
-    {
-      "id": "CaveCoins",
-      "label": "Cave Coin Pouches (5)",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-6-5",
-        "sw1-23-1"
-      ]
-    },
-    {
-      "id": "Nutty",
-      "label": "Nutty",
-      "kind": "npc",
-      "fact_ids": [
-        "gf1-6-3",
-        "sw1-22-2"
-      ]
-    },
-    {
-      "id": "Battery",
-      "label": "Robot Battery",
-      "kind": "key_item",
-      "fact_ids": [
-        "gf1-6-4",
-        "sw1-22-3"
-      ]
-    },
-    {
-      "id": "PeanutPark",
-      "label": "Peanut Park",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-6-1",
-        "sw1-22-1"
-      ]
-    },
-    {
-      "id": "HudsonBeeStatue",
-      "label": "Hudson Bee Statue",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-6-1",
-        "ra-comments-72-1"
-      ]
-    },
-    {
-      "id": "Wordbook",
-      "label": "Wordbook",
-      "kind": "item",
-      "fact_ids": [
-        "ra-comments-72-1",
-        "ra-comments-78-1"
-      ]
-    },
-    {
-      "id": "HermitsHut",
-      "label": "Hermit's Hut",
-      "kind": "area",
-      "fact_ids": [
-        "ra-comments-78-1",
-        "gf1-10-2"
-      ]
-    },
-    {
-      "id": "HermitMedicine",
-      "label": "Hermit Medicine",
-      "kind": "item",
-      "fact_ids": [
-        "ra-comments-78-1",
-        "gf1-10-2"
-      ]
-    },
-    {
-      "id": "GiantTreeCh6",
-      "label": "Giant Tree (Ch 6)",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-6-8",
-        "ra-comments-78-1"
-      ]
-    },
-    {
-      "id": "ChameleonGrass",
-      "label": "Chameleon Grass",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-6-8",
-        "ra-comments-78-1"
-      ]
-    },
-    {
-      "id": "DiceOMatic",
-      "label": "Dice-O-Matic Robot",
-      "kind": "boss",
-      "fact_ids": [
-        "gf1-6-6",
-        "sw1-23-2"
-      ]
-    },
-    {
-      "id": "WarMelonArmy",
-      "label": "War Melon Army",
-      "kind": "boss",
-      "fact_ids": [
-        "gf1-6-7",
-        "sw1-23-3"
-      ]
-    },
-    {
-      "id": "SopvilleTown",
-      "label": "Sopville Town",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-7-1",
-        "sw1-25-1"
-      ]
-    },
-    {
-      "id": "SopvilleStore",
-      "label": "Sopville General Store",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-7-1",
-        "ra-comments-82-1"
-      ]
-    },
-    {
-      "id": "StoreBread",
-      "label": "Fresh Bread",
-      "kind": "item",
-      "fact_ids": [
-        "ra-comments-82-1",
-        "ra-comments-85-1"
-      ]
-    },
-    {
-      "id": "StoreJuice",
-      "label": "Sweet Juice",
-      "kind": "item",
-      "fact_ids": [
-        "ra-comments-82-1",
-        "ra-comments-85-1"
-      ]
-    },
-    {
-      "id": "YamAndAsparagus",
-      "label": "Yam and Asparagus",
-      "kind": "npc",
-      "fact_ids": [
-        "gf1-7-1",
-        "sw1-25-1"
-      ]
-    },
-    {
-      "id": "SopvilleBar",
-      "label": "Sopville Bar",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-7-2",
-        "sw1-25-2"
-      ]
-    },
-    {
-      "id": "RadishRon",
-      "label": "Radish Ron",
-      "kind": "npc",
-      "fact_ids": [
-        "gf1-7-2",
-        "sw1-25-2"
-      ]
-    },
-    {
-      "id": "BarKey",
-      "label": "Ron's Underground Key",
-      "kind": "key_item",
-      "fact_ids": [
-        "gf1-7-2",
-        "sw1-25-2"
-      ]
-    },
-    {
-      "id": "OldLadyHouse",
-      "label": "Old Lady's House",
-      "kind": "area",
-      "fact_ids": [
-        "ra-comments-82-1",
-        "gf1-10-3"
-      ]
-    },
-    {
-      "id": "PeaStreet",
-      "label": "Pea Street",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-7-3",
-        "sw1-25-3"
-      ]
-    },
-    {
-      "id": "EPShovel",
-      "label": "Iron Shovel",
-      "kind": "item",
-      "fact_ids": [
-        "ra-comments-82-1",
-        "gf1-10-3"
-      ]
-    },
-    {
-      "id": "SecretPassageCh7",
-      "label": "Secret Underground Passage",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-7-3",
-        "sw1-25-3"
-      ]
-    },
-    {
-      "id": "CastleBasement",
-      "label": "Castle Basement Maze",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-9-1",
-        "sw1-29-1"
-      ]
-    },
-    {
-      "id": "BabyMonster",
-      "label": "Baby Monster",
-      "kind": "npc",
-      "fact_ids": [
-        "gf1-9-1",
-        "sw1-29-1"
-      ]
-    },
-    {
-      "id": "MamaMonster",
-      "label": "Mama Monster",
-      "kind": "boss",
-      "fact_ids": [
-        "gf1-9-2",
-        "sw1-29-2"
-      ]
-    },
-    {
-      "id": "PapaMonster",
-      "label": "Papa Monster",
-      "kind": "boss",
-      "fact_ids": [
-        "gf1-9-3",
-        "sw1-29-3"
-      ]
-    },
-    {
-      "id": "CastleStorage",
-      "label": "Castle Storage Room",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-7-4",
-        "sw1-28-1"
-      ]
-    },
-    {
-      "id": "OilPotAndChain",
-      "label": "Oil Pot and Chain",
-      "kind": "item",
-      "fact_ids": [
-        "gf1-7-4",
-        "sw1-28-1"
-      ]
-    },
-    {
-      "id": "CastleDarkRoom",
-      "label": "Castle Dark Room",
-      "kind": "area",
-      "fact_ids": [
-        "ra-comments-102-1",
-        "gf1-10-4"
-      ]
-    },
-    {
-      "id": "CastleGarden",
-      "label": "Castle Garden and Pool",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-8-1",
-        "sw1-28-2"
-      ]
-    },
-    {
-      "id": "CastleHallwayGuard",
-      "label": "Castle Hallway Guard",
-      "kind": "boss",
-      "fact_ids": [
-        "gf1-8-2",
-        "sw1-28-3"
-      ]
-    },
-    {
-      "id": "PrincessTomatoCell",
-      "label": "Princess Tomato's Cell",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-8-4",
-        "sw1-28-5"
-      ]
-    },
-    {
-      "id": "PrincessTomato",
-      "label": "Princess Tomato",
-      "kind": "npc",
-      "fact_ids": [
-        "gf1-8-4",
-        "sw1-28-5"
-      ]
-    },
-    {
-      "id": "MinistersChamber",
-      "label": "Minister's Chamber",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-9-4",
-        "sw1-29-4"
-      ]
-    },
-    {
-      "id": "MinisterPumpkin",
-      "label": "Minister Pumpkin",
-      "kind": "boss",
-      "fact_ids": [
-        "gf1-9-4",
-        "sw1-29-4"
-      ]
-    },
-    {
-      "id": "CastleCourtyard",
-      "label": "Castle Courtyard Finale",
-      "kind": "area",
-      "fact_ids": [
-        "gf1-9-6",
-        "sw1-32-1"
-      ]
-    },
-    {
-      "id": "JuniorPumpkin",
-      "label": "Junior Pumpkin",
-      "kind": "boss",
-      "fact_ids": [
-        "gf1-9-6",
-        "sw1-32-1"
-      ]
-    },
-    {
-      "id": "SaladKingdomVictory",
-      "label": "Salad Kingdom Restored",
-      "kind": "quest",
-      "fact_ids": [
-        "gf1-9-6",
-        "ra-comments-107-1"
-      ]
-    }
+    { "id": "Level1", "label": "Level 1", "kind": "area", "fact_ids": ["neo2-6-1", "neo2-6-23"] },
+    { "id": "StartingRoad", "label": "Starting Road", "kind": "area", "fact_ids": ["gf1-2-1", "sw1-9-1"] },
+    { "id": "Flower", "label": "Red Flower", "kind": "item", "fact_ids": ["gf1-2-1", "sw1-9-1"] },
+    { "id": "CeleryForest", "label": "Celery Forest", "kind": "area", "fact_ids": ["gf1-2-2", "sw1-9-2"] },
+    { "id": "Percy", "label": "Percy", "kind": "npc", "fact_ids": ["gf1-2-4", "sw1-9-5"] },
+    { "id": "SpinachHeightsCrossroads", "label": "Spinach Heights", "kind": "area", "fact_ids": ["gf1-9-7", "sw1-8-1", "sw1-16-1"] },
+    { "id": "LakeQuench", "label": "Lake Quench", "kind": "area", "fact_ids": ["gf1-2-3", "sw1-9-3"] },
+    { "id": "LakeCoin", "label": "Lake Gold Coin", "kind": "item", "fact_ids": ["gf1-2-7", "sw1-9-4"] },
+    { "id": "Water", "label": "Water Canteen", "kind": "item", "fact_ids": ["gf1-2-3", "sw1-9-3"] },
+    { "id": "AppleStatue", "label": "Shrine", "kind": "area", "fact_ids": ["neo2-6-25", "neo1-12-14", "ra-comments-8-1", "ra-comments-8-2"] },
+    { "id": "ParsleyForestCh1", "label": "Fence", "kind": "area", "fact_ids": ["gf1-2-5", "neo2-5-8"] },
+    { "id": "PrinceLettuce", "label": "Prince Lettuce", "kind": "npc", "fact_ids": ["gf1-2-5"] },
+    { "id": "MelonPatch", "label": "Melon Patch", "kind": "area", "fact_ids": ["gf1-2-6", "sw1-9-6"] },
+    { "id": "TownPass", "label": "Town Gate Pass", "kind": "key_item", "fact_ids": ["gf1-2-6", "sw1-9-6"] },
+    { "id": "SaladoriaGate", "label": "Town Gate", "kind": "area", "fact_ids": ["gf1-2-8", "sw1-9-7"] },
+
+    { "id": "Level2", "label": "Level 2", "kind": "area", "fact_ids": ["neo2-7-8", "neo1-13-12"] },
+    { "id": "Saladoria", "label": "Saladoria", "kind": "area", "fact_ids": ["gf1-3-8", "gf1-9-8"] },
+    { "id": "OrangePark", "label": "Orange Park", "kind": "area", "fact_ids": ["gf1-3-1", "sw1-11-1"] },
+    { "id": "GarlicWanderer", "label": "Garlic Wanderer", "kind": "npc", "fact_ids": ["gf1-3-1", "sw1-11-1"] },
+    { "id": "SoursopWanderer", "label": "Soursop Wanderer", "kind": "npc", "fact_ids": ["neo1-13-12", "neo2-7-14"] },
+    { "id": "MainStreet", "label": "Main Street", "kind": "area", "fact_ids": ["gf1-3-3", "sw1-11-4"] },
+    { "id": "Octoberry", "label": "Octoberry", "kind": "npc", "fact_ids": ["sw1-11-4", "ra-comments-11-1"] },
+    { "id": "OctoberryCoin", "label": "Octoberry Coin", "kind": "item", "fact_ids": ["sw1-11-4", "ra-comments-11-3"] },
+    { "id": "GeneralStoreCh2", "label": "Antique Shop", "kind": "area", "fact_ids": ["gf1-3-5", "sw1-11-2"] },
+    { "id": "Deli", "label": "Deli", "kind": "area", "fact_ids": ["sw1-11-3"] },
+    { "id": "CoffeeShop", "label": "Coffee Shop", "kind": "area", "fact_ids": ["gf1-3-4", "sw1-11-5"] },
+    { "id": "SaladoriaRestroom", "label": "Cabaret Celery", "kind": "area", "fact_ids": ["gf1-3-6", "sw1-11-6"] },
+    { "id": "DonutMatches", "label": "Donut (Matches)", "kind": "item", "fact_ids": ["gf1-3-6", "sw1-11-6"] },
+    { "id": "SaladoriaPharmacy", "label": "Pharmacy", "kind": "area", "fact_ids": ["gf1-3-7", "sw1-11-7"] },
+    { "id": "Aspirin", "label": "Aspirin", "kind": "item", "fact_ids": ["gf1-3-7", "sw1-11-7"] },
+    { "id": "SaladoriaBookshop", "label": "Bookshop", "kind": "area", "fact_ids": ["gf1-3-9", "sw1-11-8"] },
+    { "id": "BookshopKey", "label": "Bookshop Key", "kind": "key_item", "fact_ids": ["gf1-3-9", "sw1-11-8"] },
+
+    { "id": "Level3", "label": "Level 3", "kind": "area", "fact_ids": ["neo2-9-4", "neo1-14-2"] },
+    { "id": "HoldingCell", "label": "Jail Cell", "kind": "area", "fact_ids": ["gf1-4-1", "sw1-14-1"] },
+    { "id": "Potato", "label": "Potato Inmate", "kind": "npc", "fact_ids": ["gf1-4-1", "sw1-14-1"] },
+    { "id": "File", "label": "Metal File", "kind": "item", "fact_ids": ["gf1-4-1", "sw1-14-1"] },
+    { "id": "InterrogationRoom", "label": "Police Station", "kind": "area", "fact_ids": ["gf1-4-2", "sw1-14-2"] },
+    { "id": "SgtPepper", "label": "Sgt. Pepper", "kind": "npc", "fact_ids": ["gf1-4-2", "sw1-14-2"] },
+    { "id": "TortureRoom", "label": "Torture Room", "kind": "area", "fact_ids": ["gf1-4-3", "sw1-14-3"] },
+    { "id": "PoliceHallway", "label": "Hallway", "kind": "area", "fact_ids": ["gf1-4-4", "sw1-14-4"] },
+    { "id": "AlarmButton", "label": "Alarm Button", "kind": "key_item", "fact_ids": ["gf1-4-4", "ra-comments-19-1"] },
+    { "id": "FakeGrenade", "label": "Fake Soap Grenade", "kind": "item", "fact_ids": ["sw1-14-4", "ra-comments-21-8"] },
+    { "id": "PoliceCloset", "label": "Storage Room", "kind": "area", "fact_ids": ["gf1-4-5", "sw1-14-5"] },
+    { "id": "Rope", "label": "Rope", "kind": "item", "fact_ids": ["gf1-4-5", "ra-comments-21-4"] },
+    { "id": "Lantern", "label": "Lantern", "kind": "item", "fact_ids": ["gf1-4-6", "sw1-14-5"] },
+
+    { "id": "Level4", "label": "Level 4", "kind": "area", "fact_ids": ["neo2-10-6", "neo2-11-4"] },
+    { "id": "BlueUmbrella", "label": "Blue Umbrella", "kind": "item", "fact_ids": ["sw1-17-1"] },
+    { "id": "Mole", "label": "Friendly Mole", "kind": "npc", "fact_ids": ["gf1-4-8", "sw1-17-2"] },
+    { "id": "ForestShack", "label": "Forest Shack", "kind": "area", "fact_ids": ["gf1-4-9", "sw1-17-3"] },
+    { "id": "MrLeek", "label": "Mr. Leek", "kind": "npc", "fact_ids": ["gf1-4-9", "gf1-5-5"] },
+    { "id": "WaterWings", "label": "Water Wings", "kind": "key_item", "fact_ids": ["gf1-4-9", "sw1-17-3"] },
+    { "id": "ParsleyForestStream", "label": "Stream", "kind": "area", "fact_ids": ["gf1-4-10", "sw1-17-3"] },
+    { "id": "Farmie", "label": "Farmie Guard", "kind": "boss", "fact_ids": ["gf1-5-1", "sw1-17-4"] },
+    { "id": "ParsleyForestMaze", "label": "Parsley Forest", "kind": "area", "fact_ids": ["gf1-5-2", "ra-comments-27-1"] },
+    { "id": "Compass", "label": "Maze Compass", "kind": "item", "fact_ids": ["gf1-5-2", "ra-comments-27-2"] },
+    { "id": "TinCan", "label": "Tin Can", "kind": "item", "fact_ids": ["gf1-5-2", "sw1-18-1"] },
+    { "id": "Shovel", "label": "Shovel", "kind": "item", "fact_ids": ["gf1-5-2", "ra-comments-27-4"] },
+    { "id": "MazeGold", "label": "Maze Gold Pouches", "kind": "item", "fact_ids": ["neo2-11-9", "ra-comments-27-5"] },
+    { "id": "SacredTree", "label": "Sacred Tree", "kind": "area", "fact_ids": ["gf1-5-3", "sw1-18-1"] },
+    { "id": "Saladron", "label": "Saladron", "kind": "boss", "fact_ids": ["gf1-5-3", "sw1-18-1"] },
+    { "id": "YamMedallion", "label": "Yam Medallion", "kind": "key_item", "fact_ids": ["gf1-5-4", "sw1-18-2"] },
+    { "id": "GrapeJuice", "label": "Grape Juice", "kind": "item", "fact_ids": ["gf1-5-5", "sw1-18-3"] },
+
+    { "id": "Level5", "label": "Level 5", "kind": "area", "fact_ids": ["neo2-12-4", "neo2-12-11"] },
+    { "id": "ResistanceBase", "label": "Resistance Base", "kind": "area", "fact_ids": ["gf1-5-6", "sw1-20-1"] },
+    { "id": "GeneralCantaloupe", "label": "General Cantaloupe", "kind": "npc", "fact_ids": ["gf1-5-6", "sw1-20-1"] },
+    { "id": "ResistanceCrest", "label": "Resistance Crest", "kind": "key_item", "fact_ids": ["gf1-5-6", "sw1-20-1"] },
+    { "id": "Lisa", "label": "Lisa", "kind": "npc", "fact_ids": ["neo1-17-5", "neo2-4-9"] },
+    { "id": "HiddenPhoto", "label": "Hidden Photo in Lisa's Room", "kind": "quest", "fact_ids": ["ra-comments-33-1", "ra-comments-33-2"] },
+    { "id": "Grapy", "label": "Grapy the Guard", "kind": "npc", "fact_ids": ["gf1-5-7", "sw1-20-2"] },
+    { "id": "CloverJuice", "label": "Clover Juice", "kind": "item", "fact_ids": ["gf1-5-7", "ra-comments-34-1"] },
+    { "id": "ResistanceArmsRoom", "label": "Arms Room", "kind": "area", "fact_ids": ["gf1-5-8", "sw1-20-3"] },
+    { "id": "NutBomb", "label": "Nut Bomb", "kind": "item", "fact_ids": ["gf1-5-8", "sw1-20-3"] },
+    { "id": "BlackBean", "label": "Black Bean", "kind": "item", "fact_ids": ["gf1-10-1", "ra-comments-35-1"] },
+
+    { "id": "Level6", "label": "Level 6", "kind": "area", "fact_ids": ["neo2-13-14", "neo2-13-19"] },
+    { "id": "PeanutVillage", "label": "Peanut Village", "kind": "area", "fact_ids": ["gf1-6-4", "neo1-18-3"] },
+    { "id": "PeanutPark", "label": "Peanut Park", "kind": "area", "fact_ids": ["gf1-6-1", "sw1-22-1"] },
+    { "id": "HudsonBeeStatue", "label": "Hudson Bee Statue", "kind": "quest", "fact_ids": ["sw1-22-1", "ra-comments-42-2"] },
+    { "id": "ConvenienceStore", "label": "Convenience Store", "kind": "area", "fact_ids": ["ra-comments-47-2", "neo2-14-3"] },
+    { "id": "Wordbook", "label": "Wordbook", "kind": "item", "fact_ids": ["ra-comments-47-3", "sw1-22-1"] },
+    { "id": "CarrotPlateau", "label": "Carrot Plateau", "kind": "area", "fact_ids": ["ra-comments-47-1", "neo1-18-16"] },
+    { "id": "HermitsHut", "label": "Hermit's House", "kind": "area", "fact_ids": ["ra-comments-47-10", "neo1-18-5"] },
+    { "id": "HermitShortcut", "label": "Hermit's Shortcut to Carrot Plateau", "kind": "quest", "fact_ids": ["ra-comments-37-1"] },
+    { "id": "HermitMedicine", "label": "Hermit Medicine", "kind": "item", "fact_ids": ["neo1-18-13", "ra-comments-47-10"] },
+    { "id": "ChiefsHouse", "label": "Chief's House", "kind": "area", "fact_ids": ["gf1-6-4", "sw1-22-3"] },
+    { "id": "Lamp", "label": "Oil Lamp", "kind": "item", "fact_ids": ["gf1-6-2", "ra-comments-47-6"] },
+    { "id": "BanandaCave", "label": "Bananda's Cave", "kind": "area", "fact_ids": ["gf1-6-2", "sw1-22-2"] },
+    { "id": "Bananda", "label": "Bananda", "kind": "boss", "fact_ids": ["gf1-6-3", "sw1-22-2"] },
+    { "id": "Nutty", "label": "Nutty", "kind": "npc", "fact_ids": ["neo1-18-11", "neo1-18-12"] },
+    { "id": "CaveCoins", "label": "Cave Gold Pouches (5)", "kind": "item", "fact_ids": ["gf1-6-5", "sw1-23-1"] },
+    { "id": "Battery", "label": "Robot Battery", "kind": "key_item", "fact_ids": ["gf1-6-4", "sw1-22-3"] },
+    { "id": "DiceOMatic", "label": "Dice-O-Matic Robot", "kind": "boss", "fact_ids": ["gf1-6-6", "sw1-23-2"] },
+    { "id": "DiceCockpit", "label": "Dice-O-Matic Cockpit", "kind": "area", "fact_ids": ["gf1-6-7", "sw1-23-3"] },
+    { "id": "WarMelonArmy", "label": "War Melon Army", "kind": "boss", "fact_ids": ["gf1-6-7", "neo1-18-16", "ra-comments-44-1"] },
+    { "id": "PumpkinDiceOMatic", "label": "Minister Pumpkin's Dice-O-Matic", "kind": "boss", "fact_ids": ["neo1-18-17", "ra-comments-44-2"] },
+    { "id": "GiantTreeCh6", "label": "Giant Tree", "kind": "area", "fact_ids": ["gf1-6-8", "neo1-19-1"] },
+    { "id": "ChameleonGrass", "label": "Chameleon Grass", "kind": "item", "fact_ids": ["gf1-6-8", "neo1-19-4"] },
+
+    { "id": "Level7", "label": "Level 7", "kind": "area", "fact_ids": ["neo2-15-4", "neo2-15-6"] },
+    { "id": "SopvilleTown", "label": "Sopville", "kind": "area", "fact_ids": ["gf1-7-1", "sw1-25-1"] },
+    { "id": "SopvilleStore", "label": "Sopville General Store", "kind": "area", "fact_ids": ["sw1-25-1", "ra-comments-51-3"] },
+    { "id": "StoreBread", "label": "Bread", "kind": "item", "fact_ids": ["ra-comments-51-3", "neo2-15-12"] },
+    { "id": "StoreJuice", "label": "Juice", "kind": "item", "fact_ids": ["ra-comments-51-3", "neo2-15-12"] },
+    { "id": "YamAndAsparagus", "label": "Yam and Asparagus", "kind": "npc", "fact_ids": ["sw1-25-1", "neo2-15-12"] },
+    { "id": "SopvilleBar", "label": "Sopville Bar", "kind": "area", "fact_ids": ["gf1-7-2", "sw1-25-2"] },
+    { "id": "RadishRon", "label": "Radish Ron", "kind": "npc", "fact_ids": ["gf1-7-2", "sw1-25-2"] },
+    { "id": "BarKey", "label": "Ron's Castle Key", "kind": "key_item", "fact_ids": ["gf1-7-2", "sw1-25-2"] },
+    { "id": "PeaStreet", "label": "Pea Street", "kind": "area", "fact_ids": ["gf1-7-3", "neo1-20-5"] },
+    { "id": "OldLadyHouse", "label": "Old Lady's House", "kind": "area", "fact_ids": ["neo1-20-4", "neo2-15-5"] },
+    { "id": "EP", "label": "E.P.", "kind": "npc", "fact_ids": ["neo2-4-24", "neo1-20-5"] },
+    { "id": "EPShovel", "label": "E.P.'s Shovel", "kind": "item", "fact_ids": ["neo1-20-5", "neo2-15-6"] },
+    { "id": "SecretPassageCh7", "label": "Passage to the Castle", "kind": "area", "fact_ids": ["gf1-7-3", "neo1-20-8"] },
+
+    { "id": "Level8", "label": "Level 8", "kind": "area", "fact_ids": ["neo2-16-13", "neo2-17-6"] },
+    { "id": "Castle", "label": "Castle", "kind": "area", "fact_ids": ["neo2-5-3", "sw1-27-1"] },
+    { "id": "CastleStorage", "label": "Castle Storage Room", "kind": "area", "fact_ids": ["gf1-7-4", "sw1-28-1"] },
+    { "id": "OilPotAndChain", "label": "Oil Pot and Chain", "kind": "item", "fact_ids": ["gf1-7-4", "ra-comments-63-4"] },
+    { "id": "CastleDarkRoom", "label": "Dark Room", "kind": "area", "fact_ids": ["ra-comments-63-5", "neo2-17-2"] },
+    { "id": "CastleGarden", "label": "Castle Garden", "kind": "area", "fact_ids": ["gf1-8-1", "sw1-28-2"] },
+    { "id": "RearHallway", "label": "Rear Hallway", "kind": "area", "fact_ids": ["gf1-8-2", "sw1-28-3"] },
+    { "id": "CastleHallwayGuard", "label": "Castle Hallway Guard", "kind": "boss", "fact_ids": ["gf1-8-2", "sw1-28-3"] },
+    { "id": "PercyGamingTalk", "label": "Percy's Gaming Story", "kind": "quest", "fact_ids": ["ra-comments-52-1"] },
+    { "id": "CastleJailCell", "label": "Castle Jail Cell", "kind": "area", "fact_ids": ["gf1-8-3", "sw1-28-4"] },
+    { "id": "Caterpillar", "label": "Caterpillar", "kind": "item", "fact_ids": ["gf1-8-3", "ra-comments-63-9"] },
+    { "id": "PrincessTomatoCell", "label": "Princess Bedroom", "kind": "area", "fact_ids": ["gf1-8-4", "sw1-28-5"] },
+    { "id": "PrincessTomato", "label": "Princess Tomato", "kind": "npc", "fact_ids": ["gf1-8-4", "sw1-28-5"] },
+    { "id": "MainHall", "label": "Main Hall", "kind": "area", "fact_ids": ["gf1-8-5", "sw1-28-6"] },
+    { "id": "EggplantSoldier", "label": "Eggplant Soldier", "kind": "boss", "fact_ids": ["gf1-8-5", "ra-comments-56-1"] },
+    { "id": "MinistersChamber", "label": "Minister's Bedroom", "kind": "area", "fact_ids": ["gf1-9-4", "neo1-22-9"] },
+    { "id": "CastleBasement", "label": "Basement Maze", "kind": "area", "fact_ids": ["gf1-9-1", "neo1-22-9"] },
+    { "id": "BabyMonster", "label": "Baby Monster", "kind": "npc", "fact_ids": ["gf1-9-1", "sw1-29-1"] },
+    { "id": "MamaMonster", "label": "Mama Monster", "kind": "boss", "fact_ids": ["gf1-9-2", "sw1-29-2"] },
+    { "id": "PapaMonster", "label": "Papa Monster", "kind": "boss", "fact_ids": ["gf1-9-3", "sw1-29-3"] },
+    { "id": "MinisterPumpkin", "label": "Minister Pumpkin", "kind": "boss", "fact_ids": ["gf1-9-4", "sw1-29-4"] },
+
+    { "id": "Level9", "label": "Level 9", "kind": "area", "fact_ids": ["neo2-18-2", "neo1-23-1"] },
+    { "id": "CastleCourtyard", "label": "Heroes' Celebration", "kind": "area", "fact_ids": ["gf1-9-6", "sw1-32-1"] },
+    { "id": "JuniorPumpkin", "label": "Junior Pumpkin", "kind": "boss", "fact_ids": ["gf1-9-6", "sw1-32-1"] },
+    { "id": "SaladKingdomVictory", "label": "Salad Kingdom Restored", "kind": "quest", "fact_ids": ["gf1-9-6", "neo2-18-5"] },
+
+    { "id": "FingerWarsEndless", "label": "Finger Wars endless mode", "kind": "area", "fact_ids": ["ra-comments-65-1"] }
   ],
   "edges": [
-    {
-      "from": "StartingRoad",
-      "to": "Flower",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-2-1"
-      ]
-    },
-    {
-      "from": "StartingRoad",
-      "to": "CeleryForest",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-2-2"
-      ]
-    },
-    {
-      "from": "CeleryForest",
-      "to": "Percy",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-2-2"
-      ]
-    },
-    {
-      "from": "CeleryForest",
-      "to": "LakeQuench",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-2-3"
-      ]
-    },
-    {
-      "from": "LakeQuench",
-      "to": "Water",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-2-3"
-      ]
-    },
-    {
-      "from": "LakeQuench",
-      "to": "LakeCoin",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-2-7"
-      ]
-    },
-    {
-      "from": "CeleryForest",
-      "to": "ParsleyForestCh1",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-2-5"
-      ]
-    },
-    {
-      "from": "ParsleyForestCh1",
-      "to": "PrinceLettuce",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-2-5"
-      ]
-    },
-    {
-      "from": "ParsleyForestCh1",
-      "to": "MelonPatch",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-2-6"
-      ]
-    },
-    {
-      "from": "MelonPatch",
-      "to": "TownPass",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-2-6"
-      ]
-    },
-    {
-      "from": "MelonPatch",
-      "to": "SaladoriaGate",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-2-8"
-      ]
-    },
-    {
-      "from": "SaladoriaGate",
-      "to": "OrangePark",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-3-1"
-      ]
-    },
-    {
-      "from": "OrangePark",
-      "to": "GarlicWanderer",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-3-1"
-      ]
-    },
-    {
-      "from": "OrangePark",
-      "to": "MainStreet",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-3-3"
-      ]
-    },
-    {
-      "from": "MainStreet",
-      "to": "Octoberry",
-      "kind": "contains",
-      "fact_ids": [
-        "ra-comments-15-1"
-      ]
-    },
-    {
-      "from": "Octoberry",
-      "to": "OctoberryCoin",
-      "kind": "contains",
-      "fact_ids": [
-        "ra-comments-15-1"
-      ]
-    },
-    {
-      "from": "MainStreet",
-      "to": "SaladoriaPharmacy",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-3-7"
-      ]
-    },
-    {
-      "from": "SaladoriaPharmacy",
-      "to": "Aspirin",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-3-7"
-      ]
-    },
-    {
-      "from": "MainStreet",
-      "to": "SaladoriaRestroom",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-3-6"
-      ]
-    },
-    {
-      "from": "SaladoriaRestroom",
-      "to": "DonutMatches",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-3-6"
-      ]
-    },
-    {
-      "from": "MainStreet",
-      "to": "CoffeeShop",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-3-4"
-      ]
-    },
-    {
-      "from": "MainStreet",
-      "to": "GeneralStoreCh2",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-3-4"
-      ]
-    },
-    {
-      "from": "MainStreet",
-      "to": "SaladoriaBookshop",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-3-8"
-      ]
-    },
-    {
-      "from": "SaladoriaBookshop",
-      "to": "BookshopKey",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-3-9"
-      ]
-    },
-    {
-      "from": "SaladoriaBookshop",
-      "to": "HoldingCell",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-4-1"
-      ]
-    },
-    {
-      "from": "HoldingCell",
-      "to": "Potato",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-4-1"
-      ]
-    },
-    {
-      "from": "Potato",
-      "to": "File",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-4-1"
-      ]
-    },
-    {
-      "from": "HoldingCell",
-      "to": "InterrogationRoom",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-4-2"
-      ]
-    },
-    {
-      "from": "InterrogationRoom",
-      "to": "SgtPepper",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-4-2"
-      ]
-    },
-    {
-      "from": "InterrogationRoom",
-      "to": "TortureRoom",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-4-3"
-      ]
-    },
-    {
-      "from": "TortureRoom",
-      "to": "PoliceHallway",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-4-4"
-      ]
-    },
-    {
-      "from": "PoliceHallway",
-      "to": "AlarmButton",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-4-4"
-      ]
-    },
-    {
-      "from": "PoliceHallway",
-      "to": "PoliceCloset",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-4-5"
-      ]
-    },
-    {
-      "from": "PoliceCloset",
-      "to": "Rope",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-4-5"
-      ]
-    },
-    {
-      "from": "PoliceCloset",
-      "to": "Lantern",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-4-6"
-      ]
-    },
-    {
-      "from": "PoliceHallway",
-      "to": "FakeGrenade",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-4-6"
-      ]
-    },
-    {
-      "from": "PoliceHallway",
-      "to": "SpinachHeightsCrossroads",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-4-8"
-      ]
-    },
-    {
-      "from": "SpinachHeightsCrossroads",
-      "to": "BlueUmbrella",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-4-8"
-      ]
-    },
-    {
-      "from": "SpinachHeightsCrossroads",
-      "to": "MoleHole",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-4-8"
-      ]
-    },
-    {
-      "from": "MoleHole",
-      "to": "Mole",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-4-8"
-      ]
-    },
-    {
-      "from": "MoleHole",
-      "to": "MrLeek",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-4-9"
-      ]
-    },
-    {
-      "from": "MrLeek",
-      "to": "WaterWings",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-4-9"
-      ]
-    },
-    {
-      "from": "SpinachHeightsCrossroads",
-      "to": "ParsleyForestStream",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-4-10"
-      ]
-    },
-    {
-      "from": "ParsleyForestStream",
-      "to": "Farmie",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-5-1"
-      ]
-    },
-    {
-      "from": "Farmie",
-      "to": "ParsleyForestMaze",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-5-2"
-      ]
-    },
-    {
-      "from": "ParsleyForestMaze",
-      "to": "Compass",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-5-2"
-      ]
-    },
-    {
-      "from": "ParsleyForestMaze",
-      "to": "TinCan",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-5-2"
-      ]
-    },
-    {
-      "from": "ParsleyForestMaze",
-      "to": "Shovel",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-5-2"
-      ]
-    },
-    {
-      "from": "ParsleyForestMaze",
-      "to": "SacredTree",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-5-3"
-      ]
-    },
-    {
-      "from": "SacredTree",
-      "to": "Saladron",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-5-3"
-      ]
-    },
-    {
-      "from": "Saladron",
-      "to": "YamMedallion",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-5-4"
-      ]
-    },
-    {
-      "from": "SacredTree",
-      "to": "GrapeJuice",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-5-5"
-      ]
-    },
-    {
-      "from": "SacredTree",
-      "to": "ResistanceBase",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-5-6"
-      ]
-    },
-    {
-      "from": "ResistanceBase",
-      "to": "GeneralCantaloupe",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-5-6"
-      ]
-    },
-    {
-      "from": "GeneralCantaloupe",
-      "to": "ResistanceCrest",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-5-6"
-      ]
-    },
-    {
-      "from": "ResistanceBase",
-      "to": "Grapy",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-5-7"
-      ]
-    },
-    {
-      "from": "Grapy",
-      "to": "CloverJuice",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-5-7"
-      ]
-    },
-    {
-      "from": "ResistanceBase",
-      "to": "ResistanceArmsRoom",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-5-8"
-      ]
-    },
-    {
-      "from": "ResistanceArmsRoom",
-      "to": "NutBomb",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-5-8"
-      ]
-    },
-    {
-      "from": "ResistanceArmsRoom",
-      "to": "BlackBean",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-10-1"
-      ]
-    },
-    {
-      "from": "ResistanceBase",
-      "to": "PeanutVillage",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-6-2"
-      ]
-    },
-    {
-      "from": "PeanutVillage",
-      "to": "ChiefsHouse",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-6-4"
-      ]
-    },
-    {
-      "from": "ChiefsHouse",
-      "to": "Lamp",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-6-2"
-      ]
-    },
-    {
-      "from": "PeanutVillage",
-      "to": "BanandaCave",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-6-2"
-      ]
-    },
-    {
-      "from": "BanandaCave",
-      "to": "CaveCoins",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-6-5"
-      ]
-    },
-    {
-      "from": "BanandaCave",
-      "to": "Bananda",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-6-3"
-      ]
-    },
-    {
-      "from": "Bananda",
-      "to": "Nutty",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-6-3"
-      ]
-    },
-    {
-      "from": "Nutty",
-      "to": "Battery",
-      "kind": "unlocks",
-      "fact_ids": [
-        "gf1-6-4"
-      ]
-    },
-    {
-      "from": "PeanutVillage",
-      "to": "PeanutPark",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-6-1"
-      ]
-    },
-    {
-      "from": "PeanutPark",
-      "to": "HudsonBeeStatue",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-6-1"
-      ]
-    },
-    {
-      "from": "PeanutVillage",
-      "to": "Wordbook",
-      "kind": "contains",
-      "fact_ids": [
-        "ra-comments-72-1"
-      ]
-    },
-    {
-      "from": "PeanutVillage",
-      "to": "HermitsHut",
-      "kind": "leads_to",
-      "fact_ids": [
-        "ra-comments-78-1"
-      ]
-    },
-    {
-      "from": "HermitsHut",
-      "to": "HermitMedicine",
-      "kind": "contains",
-      "fact_ids": [
-        "ra-comments-78-1"
-      ]
-    },
-    {
-      "from": "PeanutVillage",
-      "to": "GiantTreeCh6",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-6-8"
-      ]
-    },
-    {
-      "from": "GiantTreeCh6",
-      "to": "ChameleonGrass",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-6-8"
-      ]
-    },
-    {
-      "from": "GiantTreeCh6",
-      "to": "DiceOMatic",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-6-6"
-      ]
-    },
-    {
-      "from": "DiceOMatic",
-      "to": "WarMelonArmy",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-6-7"
-      ]
-    },
-    {
-      "from": "DiceOMatic",
-      "to": "SopvilleTown",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-7-1"
-      ]
-    },
-    {
-      "from": "SopvilleTown",
-      "to": "SopvilleStore",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-7-1"
-      ]
-    },
-    {
-      "from": "SopvilleStore",
-      "to": "StoreBread",
-      "kind": "contains",
-      "fact_ids": [
-        "ra-comments-82-1"
-      ]
-    },
-    {
-      "from": "SopvilleStore",
-      "to": "StoreJuice",
-      "kind": "contains",
-      "fact_ids": [
-        "ra-comments-82-1"
-      ]
-    },
-    {
-      "from": "SopvilleTown",
-      "to": "YamAndAsparagus",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-7-1"
-      ]
-    },
-    {
-      "from": "SopvilleTown",
-      "to": "SopvilleBar",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-7-2"
-      ]
-    },
-    {
-      "from": "SopvilleBar",
-      "to": "RadishRon",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-7-2"
-      ]
-    },
-    {
-      "from": "RadishRon",
-      "to": "BarKey",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-7-2"
-      ]
-    },
-    {
-      "from": "SopvilleTown",
-      "to": "OldLadyHouse",
-      "kind": "leads_to",
-      "fact_ids": [
-        "ra-comments-82-1"
-      ]
-    },
-    {
-      "from": "SopvilleTown",
-      "to": "PeaStreet",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-7-3"
-      ]
-    },
-    {
-      "from": "PeaStreet",
-      "to": "EPShovel",
-      "kind": "contains",
-      "fact_ids": [
-        "ra-comments-82-1"
-      ]
-    },
-    {
-      "from": "SopvilleTown",
-      "to": "SecretPassageCh7",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-7-3"
-      ]
-    },
-    {
-      "from": "SecretPassageCh7",
-      "to": "CastleBasement",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-9-1"
-      ]
-    },
-    {
-      "from": "CastleBasement",
-      "to": "BabyMonster",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-9-1"
-      ]
-    },
-    {
-      "from": "CastleBasement",
-      "to": "MamaMonster",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-9-2"
-      ]
-    },
-    {
-      "from": "CastleBasement",
-      "to": "PapaMonster",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-9-3"
-      ]
-    },
-    {
-      "from": "CastleBasement",
-      "to": "CastleStorage",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-7-4"
-      ]
-    },
-    {
-      "from": "CastleStorage",
-      "to": "OilPotAndChain",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-7-4"
-      ]
-    },
-    {
-      "from": "CastleBasement",
-      "to": "CastleDarkRoom",
-      "kind": "leads_to",
-      "fact_ids": [
-        "ra-comments-102-1"
-      ]
-    },
-    {
-      "from": "CastleBasement",
-      "to": "CastleGarden",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-8-1"
-      ]
-    },
-    {
-      "from": "CastleGarden",
-      "to": "CastleHallwayGuard",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-8-2"
-      ]
-    },
-    {
-      "from": "CastleHallwayGuard",
-      "to": "PrincessTomatoCell",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-8-4"
-      ]
-    },
-    {
-      "from": "PrincessTomatoCell",
-      "to": "PrincessTomato",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-8-4"
-      ]
-    },
-    {
-      "from": "PrincessTomatoCell",
-      "to": "MinistersChamber",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-9-4"
-      ]
-    },
-    {
-      "from": "MinistersChamber",
-      "to": "MinisterPumpkin",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-9-4"
-      ]
-    },
-    {
-      "from": "MinistersChamber",
-      "to": "CastleCourtyard",
-      "kind": "leads_to",
-      "fact_ids": [
-        "gf1-9-6"
-      ]
-    },
-    {
-      "from": "CastleCourtyard",
-      "to": "JuniorPumpkin",
-      "kind": "contains",
-      "fact_ids": [
-        "gf1-9-6"
-      ]
-    },
-    {
-      "from": "JuniorPumpkin",
-      "to": "SaladKingdomVictory",
-      "kind": "unlocks",
-      "fact_ids": [
-        "gf1-9-6"
-      ]
-    }
+    { "from": "StartingRoad", "to": "Flower", "kind": "contains", "fact_ids": ["gf1-2-1"] },
+    { "from": "StartingRoad", "to": "CeleryForest", "kind": "leads_to", "fact_ids": ["gf1-2-1"] },
+    { "from": "CeleryForest", "to": "Percy", "kind": "contains", "fact_ids": ["gf1-2-2"] },
+    { "from": "CeleryForest", "to": "SpinachHeightsCrossroads", "kind": "leads_to", "fact_ids": ["neo1-12-9"] },
+    { "from": "SpinachHeightsCrossroads", "to": "LakeQuench", "kind": "leads_to", "fact_ids": ["neo1-12-9"] },
+    { "from": "LakeQuench", "to": "Water", "kind": "contains", "fact_ids": ["gf1-2-3"] },
+    { "from": "LakeQuench", "to": "LakeCoin", "kind": "contains", "fact_ids": ["gf1-2-7"] },
+    { "from": "LakeQuench", "to": "AppleStatue", "kind": "leads_to", "fact_ids": ["neo2-6-25", "neo1-12-13"] },
+    { "from": "SpinachHeightsCrossroads", "to": "ParsleyForestCh1", "kind": "leads_to", "fact_ids": ["neo1-12-16", "neo2-6-10"] },
+    { "from": "ParsleyForestCh1", "to": "PrinceLettuce", "kind": "contains", "fact_ids": ["gf1-2-5"] },
+    { "from": "ParsleyForestCh1", "to": "MelonPatch", "kind": "leads_to", "fact_ids": ["gf1-2-5"] },
+    { "from": "MelonPatch", "to": "TownPass", "kind": "contains", "fact_ids": ["gf1-2-6"] },
+    { "from": "SpinachHeightsCrossroads", "to": "SaladoriaGate", "kind": "leads_to", "fact_ids": ["neo1-12-23", "neo2-6-16"] },
+    { "from": "SaladoriaGate", "to": "OrangePark", "kind": "leads_to", "fact_ids": ["gf1-2-8", "sw1-11-1"] },
+
+    { "from": "OrangePark", "to": "GarlicWanderer", "kind": "contains", "fact_ids": ["gf1-3-1"] },
+    { "from": "OrangePark", "to": "SoursopWanderer", "kind": "contains", "fact_ids": ["neo1-13-12", "neo2-7-14"] },
+    { "from": "OrangePark", "to": "MainStreet", "kind": "leads_to", "fact_ids": ["gf1-3-3"] },
+    { "from": "MainStreet", "to": "Octoberry", "kind": "contains", "fact_ids": ["sw1-11-4", "ra-comments-11-1"] },
+    { "from": "Octoberry", "to": "OctoberryCoin", "kind": "contains", "fact_ids": ["sw1-11-4", "ra-comments-11-3"] },
+    { "from": "GeneralStoreCh2", "to": "Octoberry", "kind": "unlocks", "fact_ids": ["ra-comments-11-2"] },
+    { "from": "MainStreet", "to": "GeneralStoreCh2", "kind": "leads_to", "fact_ids": ["gf1-3-5"] },
+    { "from": "GeneralStoreCh2", "to": "Deli", "kind": "leads_to", "fact_ids": ["sw1-11-2", "sw1-11-3"] },
+    { "from": "MainStreet", "to": "CoffeeShop", "kind": "leads_to", "fact_ids": ["gf1-3-4"] },
+    { "from": "MainStreet", "to": "SaladoriaRestroom", "kind": "leads_to", "fact_ids": ["gf1-3-6"] },
+    { "from": "SaladoriaRestroom", "to": "DonutMatches", "kind": "contains", "fact_ids": ["gf1-3-6"] },
+    { "from": "SaladoriaRestroom", "to": "SaladoriaPharmacy", "kind": "leads_to", "fact_ids": ["neo1-13-14", "neo2-7-17"] },
+    { "from": "SaladoriaPharmacy", "to": "Aspirin", "kind": "contains", "fact_ids": ["gf1-3-7"] },
+    { "from": "OrangePark", "to": "SaladoriaBookshop", "kind": "leads_to", "fact_ids": ["gf1-3-8"] },
+    { "from": "SaladoriaBookshop", "to": "BookshopKey", "kind": "contains", "fact_ids": ["gf1-3-9"] },
+    { "from": "SaladoriaBookshop", "to": "HoldingCell", "kind": "leads_to", "fact_ids": ["gf1-3-10", "neo2-7-24"] },
+
+    { "from": "HoldingCell", "to": "Potato", "kind": "contains", "fact_ids": ["gf1-4-1"] },
+    { "from": "Potato", "to": "File", "kind": "contains", "fact_ids": ["gf1-4-1"] },
+    { "from": "HoldingCell", "to": "InterrogationRoom", "kind": "leads_to", "fact_ids": ["gf1-4-2", "sw1-14-2"] },
+    { "from": "InterrogationRoom", "to": "SgtPepper", "kind": "contains", "fact_ids": ["gf1-4-2"] },
+    { "from": "InterrogationRoom", "to": "TortureRoom", "kind": "leads_to", "fact_ids": ["neo1-14-2"] },
+    { "from": "TortureRoom", "to": "PoliceHallway", "kind": "leads_to", "fact_ids": ["gf1-4-3"] },
+    { "from": "PoliceHallway", "to": "AlarmButton", "kind": "contains", "fact_ids": ["gf1-4-4"] },
+    { "from": "PoliceHallway", "to": "FakeGrenade", "kind": "contains", "fact_ids": ["sw1-14-4"] },
+    { "from": "PoliceHallway", "to": "PoliceCloset", "kind": "leads_to", "fact_ids": ["gf1-4-5"] },
+    { "from": "PoliceCloset", "to": "Rope", "kind": "contains", "fact_ids": ["gf1-4-5"] },
+    { "from": "PoliceCloset", "to": "Lantern", "kind": "contains", "fact_ids": ["gf1-4-6"] },
+    { "from": "PoliceCloset", "to": "SpinachHeightsCrossroads", "kind": "leads_to", "fact_ids": ["gf1-4-7", "sw1-16-1"] },
+
+    { "from": "LakeQuench", "to": "BlueUmbrella", "kind": "contains", "fact_ids": ["sw1-17-1"] },
+    { "from": "MelonPatch", "to": "Mole", "kind": "contains", "fact_ids": ["gf1-4-8", "sw1-17-2"] },
+    { "from": "SpinachHeightsCrossroads", "to": "ForestShack", "kind": "leads_to", "fact_ids": ["neo2-11-4"] },
+    { "from": "ForestShack", "to": "MrLeek", "kind": "contains", "fact_ids": ["gf1-4-9"] },
+    { "from": "MrLeek", "to": "WaterWings", "kind": "unlocks", "fact_ids": ["gf1-4-9", "sw1-17-3"] },
+    { "from": "ForestShack", "to": "ParsleyForestStream", "kind": "leads_to", "fact_ids": ["sw1-17-3"] },
+    { "from": "WaterWings", "to": "ParsleyForestStream", "kind": "unlocks", "fact_ids": ["gf1-4-10"] },
+    { "from": "ParsleyForestStream", "to": "Farmie", "kind": "contains", "fact_ids": ["gf1-5-1", "neo1-15-11"] },
+    { "from": "Farmie", "to": "ParsleyForestMaze", "kind": "leads_to", "fact_ids": ["neo2-10-11"] },
+    { "from": "ParsleyForestMaze", "to": "Compass", "kind": "contains", "fact_ids": ["gf1-5-2"] },
+    { "from": "ParsleyForestMaze", "to": "TinCan", "kind": "contains", "fact_ids": ["gf1-5-2"] },
+    { "from": "ParsleyForestMaze", "to": "Shovel", "kind": "contains", "fact_ids": ["gf1-5-2"] },
+    { "from": "ParsleyForestMaze", "to": "MazeGold", "kind": "contains", "fact_ids": ["neo2-11-9"] },
+    { "from": "ParsleyForestMaze", "to": "SacredTree", "kind": "leads_to", "fact_ids": ["gf1-5-3"] },
+    { "from": "SacredTree", "to": "Saladron", "kind": "contains", "fact_ids": ["gf1-5-3"] },
+    { "from": "Saladron", "to": "YamMedallion", "kind": "unlocks", "fact_ids": ["gf1-5-4"] },
+    { "from": "SacredTree", "to": "GrapeJuice", "kind": "contains", "fact_ids": ["gf1-5-5"] },
+    { "from": "SacredTree", "to": "ResistanceBase", "kind": "leads_to", "fact_ids": ["neo1-16-8"] },
+
+    { "from": "ResistanceBase", "to": "GeneralCantaloupe", "kind": "contains", "fact_ids": ["gf1-5-6"] },
+    { "from": "GeneralCantaloupe", "to": "ResistanceCrest", "kind": "unlocks", "fact_ids": ["gf1-5-6"] },
+    { "from": "ResistanceBase", "to": "Lisa", "kind": "contains", "fact_ids": ["neo1-17-5"] },
+    { "from": "Lisa", "to": "HiddenPhoto", "kind": "contains", "fact_ids": ["ra-comments-33-1"] },
+    { "from": "ResistanceBase", "to": "Grapy", "kind": "contains", "fact_ids": ["gf1-5-7"] },
+    { "from": "Grapy", "to": "CloverJuice", "kind": "unlocks", "fact_ids": ["gf1-5-7"] },
+    { "from": "ResistanceBase", "to": "ResistanceArmsRoom", "kind": "leads_to", "fact_ids": ["gf1-5-8"] },
+    { "from": "ResistanceArmsRoom", "to": "NutBomb", "kind": "contains", "fact_ids": ["gf1-5-8"] },
+    { "from": "ResistanceArmsRoom", "to": "BlackBean", "kind": "contains", "fact_ids": ["sw1-20-3"] },
+    { "from": "ResistanceBase", "to": "PeanutVillage", "kind": "leads_to", "fact_ids": ["gf1-5-9"] },
+
+    { "from": "PeanutVillage", "to": "PeanutPark", "kind": "leads_to", "fact_ids": ["neo1-18-3"] },
+    { "from": "PeanutPark", "to": "HudsonBeeStatue", "kind": "contains", "fact_ids": ["sw1-22-1"] },
+    { "from": "PeanutVillage", "to": "ConvenienceStore", "kind": "leads_to", "fact_ids": ["neo1-18-4"] },
+    { "from": "ConvenienceStore", "to": "Wordbook", "kind": "contains", "fact_ids": ["ra-comments-47-3"] },
+    { "from": "Wordbook", "to": "HudsonBeeStatue", "kind": "unlocks", "fact_ids": ["sw1-22-1"] },
+    { "from": "PeanutPark", "to": "HermitsHut", "kind": "leads_to", "fact_ids": ["neo1-18-4"] },
+    { "from": "HermitsHut", "to": "HermitShortcut", "kind": "contains", "fact_ids": ["ra-comments-37-1"] },
+    { "from": "HermitShortcut", "to": "CarrotPlateau", "kind": "leads_to", "fact_ids": ["ra-comments-37-1"] },
+    { "from": "CarrotPlateau", "to": "ConvenienceStore", "kind": "unlocks", "fact_ids": ["ra-comments-47-14"] },
+    { "from": "PeanutVillage", "to": "ChiefsHouse", "kind": "leads_to", "fact_ids": ["neo1-18-8"] },
+    { "from": "ChiefsHouse", "to": "Lamp", "kind": "contains", "fact_ids": ["ra-comments-47-6"] },
+    { "from": "Lamp", "to": "BanandaCave", "kind": "unlocks", "fact_ids": ["gf1-6-2"] },
+    { "from": "BanandaCave", "to": "Bananda", "kind": "contains", "fact_ids": ["gf1-6-3"] },
+    { "from": "Bananda", "to": "Nutty", "kind": "unlocks", "fact_ids": ["neo1-18-11"] },
+    { "from": "Nutty", "to": "Battery", "kind": "unlocks", "fact_ids": ["neo1-18-12", "ra-comments-47-9"] },
+    { "from": "HermitsHut", "to": "HermitMedicine", "kind": "contains", "fact_ids": ["neo1-18-13"] },
+    { "from": "BanandaCave", "to": "CaveCoins", "kind": "contains", "fact_ids": ["gf1-6-5"] },
+    { "from": "BanandaCave", "to": "DiceOMatic", "kind": "leads_to", "fact_ids": ["gf1-6-6", "neo1-18-14"] },
+    { "from": "YamMedallion", "to": "DiceOMatic", "kind": "unlocks", "fact_ids": ["sw1-23-2"] },
+    { "from": "DiceOMatic", "to": "DiceCockpit", "kind": "leads_to", "fact_ids": ["neo1-18-15"] },
+    { "from": "Battery", "to": "DiceCockpit", "kind": "unlocks", "fact_ids": ["neo1-18-15"] },
+    { "from": "DiceCockpit", "to": "CarrotPlateau", "kind": "leads_to", "fact_ids": ["neo1-18-16"] },
+    { "from": "CarrotPlateau", "to": "WarMelonArmy", "kind": "contains", "fact_ids": ["neo1-18-16"] },
+    { "from": "WarMelonArmy", "to": "PumpkinDiceOMatic", "kind": "leads_to", "fact_ids": ["neo1-18-17"] },
+    { "from": "PumpkinDiceOMatic", "to": "GiantTreeCh6", "kind": "leads_to", "fact_ids": ["neo1-19-1"] },
+    { "from": "GiantTreeCh6", "to": "ChameleonGrass", "kind": "contains", "fact_ids": ["gf1-6-8"] },
+    { "from": "GiantTreeCh6", "to": "SopvilleTown", "kind": "leads_to", "fact_ids": ["gf1-6-9", "sw1-26-1"] },
+
+    { "from": "SopvilleTown", "to": "SopvilleStore", "kind": "leads_to", "fact_ids": ["sw1-25-1"] },
+    { "from": "SopvilleStore", "to": "StoreBread", "kind": "contains", "fact_ids": ["ra-comments-51-3"] },
+    { "from": "SopvilleStore", "to": "StoreJuice", "kind": "contains", "fact_ids": ["ra-comments-51-3"] },
+    { "from": "SopvilleTown", "to": "YamAndAsparagus", "kind": "contains", "fact_ids": ["sw1-25-1"] },
+    { "from": "SopvilleTown", "to": "SopvilleBar", "kind": "leads_to", "fact_ids": ["gf1-7-2"] },
+    { "from": "SopvilleBar", "to": "RadishRon", "kind": "contains", "fact_ids": ["gf1-7-2"] },
+    { "from": "RadishRon", "to": "BarKey", "kind": "unlocks", "fact_ids": ["sw1-25-2"] },
+    { "from": "YamAndAsparagus", "to": "PeaStreet", "kind": "unlocks", "fact_ids": ["sw1-25-1"] },
+    { "from": "SopvilleTown", "to": "PeaStreet", "kind": "leads_to", "fact_ids": ["neo1-20-3"] },
+    { "from": "PeaStreet", "to": "OldLadyHouse", "kind": "leads_to", "fact_ids": ["neo1-20-4"] },
+    { "from": "PeaStreet", "to": "EP", "kind": "contains", "fact_ids": ["neo2-4-24"] },
+    { "from": "EP", "to": "EPShovel", "kind": "unlocks", "fact_ids": ["neo1-20-5", "neo2-15-6"] },
+    { "from": "PeaStreet", "to": "SecretPassageCh7", "kind": "leads_to", "fact_ids": ["neo1-20-8"] },
+    { "from": "EPShovel", "to": "SecretPassageCh7", "kind": "unlocks", "fact_ids": ["gf1-7-3"] },
+    { "from": "SecretPassageCh7", "to": "CastleStorage", "kind": "leads_to", "fact_ids": ["neo1-20-8", "sw1-27-1"] },
+
+    { "from": "CastleStorage", "to": "OilPotAndChain", "kind": "contains", "fact_ids": ["gf1-7-4"] },
+    { "from": "CastleStorage", "to": "Castle", "kind": "leads_to", "fact_ids": ["neo1-21-7"] },
+    { "from": "Castle", "to": "CastleDarkRoom", "kind": "leads_to", "fact_ids": ["neo2-17-2"] },
+    { "from": "Castle", "to": "CastleGarden", "kind": "leads_to", "fact_ids": ["neo1-21-7"] },
+    { "from": "CastleGarden", "to": "RearHallway", "kind": "leads_to", "fact_ids": ["gf1-8-2"] },
+    { "from": "RearHallway", "to": "CastleHallwayGuard", "kind": "contains", "fact_ids": ["gf1-8-2"] },
+    { "from": "RearHallway", "to": "PercyGamingTalk", "kind": "contains", "fact_ids": ["ra-comments-52-1"] },
+    { "from": "CastleHallwayGuard", "to": "CastleJailCell", "kind": "leads_to", "fact_ids": ["gf1-8-3"] },
+    { "from": "CastleJailCell", "to": "Caterpillar", "kind": "contains", "fact_ids": ["gf1-8-3"] },
+    { "from": "Castle", "to": "PrincessTomatoCell", "kind": "leads_to", "fact_ids": ["neo1-21-13"] },
+    { "from": "PrincessTomatoCell", "to": "PrincessTomato", "kind": "contains", "fact_ids": ["gf1-8-4"] },
+    { "from": "Castle", "to": "MainHall", "kind": "leads_to", "fact_ids": ["neo1-22-5"] },
+    { "from": "MainHall", "to": "EggplantSoldier", "kind": "contains", "fact_ids": ["gf1-8-5"] },
+    { "from": "EggplantSoldier", "to": "MinistersChamber", "kind": "leads_to", "fact_ids": ["sw1-28-6"] },
+    { "from": "MinistersChamber", "to": "CastleBasement", "kind": "leads_to", "fact_ids": ["neo1-22-9"] },
+    { "from": "CastleBasement", "to": "BabyMonster", "kind": "contains", "fact_ids": ["gf1-9-1"] },
+    { "from": "CastleBasement", "to": "MamaMonster", "kind": "contains", "fact_ids": ["gf1-9-2"] },
+    { "from": "CastleBasement", "to": "PapaMonster", "kind": "contains", "fact_ids": ["gf1-9-3"] },
+    { "from": "PapaMonster", "to": "MinisterPumpkin", "kind": "leads_to", "fact_ids": ["neo1-22-11"] },
+    { "from": "MinistersChamber", "to": "MinisterPumpkin", "kind": "contains", "fact_ids": ["gf1-9-4"] },
+    { "from": "MinisterPumpkin", "to": "CastleGarden", "kind": "leads_to", "fact_ids": ["gf1-9-5", "sw1-29-5"] },
+    { "from": "CastleGarden", "to": "CastleCourtyard", "kind": "leads_to", "fact_ids": ["sw1-29-5", "neo2-18-2"] },
+
+    { "from": "CastleCourtyard", "to": "JuniorPumpkin", "kind": "contains", "fact_ids": ["gf1-9-6"] },
+    { "from": "Caterpillar", "to": "JuniorPumpkin", "kind": "unlocks", "fact_ids": ["sw1-32-1"] },
+    { "from": "JuniorPumpkin", "to": "SaladKingdomVictory", "kind": "unlocks", "fact_ids": ["gf1-9-6", "neo2-18-5"] },
+    { "from": "SaladKingdomVictory", "to": "FingerWarsEndless", "kind": "leads_to", "fact_ids": ["ra-comments-65-1"] }
   ]
 }

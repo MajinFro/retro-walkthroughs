@@ -1,40 +1,141 @@
 {
-  "beginner_friendliness": 98,
+  "beginner_friendliness": 90,
+  "reviewed_for": "RA set revision: 98092 removed; 657641-657648 added; 98045, 98046, 98074 reworded",
   "issues": [
     {
       "id": "ISS-1",
       "severity": "critical",
-      "category": "accuracy",
+      "category": "route-accuracy",
       "status": "fixed",
-      "description": "Resolved 11 broken citation errors in Chapter 6 that referenced non-existent sw1-22-* fact IDs, remapping them to verified fact registry IDs in 05_verified.json (gf1-6-2, gf1-6-3, gf1-6-4, gf1-6-8, sw1-22-2, sw1-22-3, sw1-23-2)."
+      "file": "08_chapters/03.md",
+      "line": 60,
+      "description": "Chapter 3 had the player reuse the Bookshop key after the alarm recapture, but the key is gone then and must be found by CHECKing the Torture Room floor (ra-comments-21-3, neo2-9-20); without it the player is stuck or misses the Key item. Rewrote the chapter in the source order (neo2#9 and Aeravon's reported working order, ra-comments-21-11): File, Water, escape, donut, alarm, floor key, closet items, grenade, Sgt. Pepper, lantern."
     },
     {
       "id": "ISS-2",
       "severity": "major",
-      "category": "accuracy",
+      "category": "item-manifest",
       "status": "fixed",
-      "description": "Aligned command step phrasing and callout text across Chapters 00 through 09 to match cited fact vocabulary and key terms, reducing QA warnings from 62 to 0."
+      "file": "08_chapters/03.md",
+      "line": 14,
+      "description": "Penitentiary Produce: Water was listed but never taken in the steps, and Water/Paper/Bucket cited ra-comments-33-1 (the Lisa's-room photo fact). Added the TAKE Water step and re-cited the item table to ra-comments-21-x and neo2-9-14/15/16."
     },
     {
       "id": "ISS-3",
       "severity": "major",
-      "category": "route",
+      "category": "achievement-route",
       "status": "fixed",
-      "description": "Reconciled mutual exclusion routing between Chapter 2 item collection (achievement 98049) and Chapter 4/5 juice progression across a 2-playthrough strategy (primary no-passwords run skips juices; password replay collects them)."
+      "file": "08_chapters/03.md",
+      "line": 115,
+      "description": "Chapter 3 never said Penitentiary Produce pops at the start of Chapter 4 or gave the replay fallback the user chose. Added the Level 3 password, the start-of-Chapter-4 pop note, and 'replay Chapter 3 from its password' fallback; also noted Saladoria's Cornucopia pops as Chapter 3 starts (resolves the ch2 cross-chapter reference)."
     },
     {
       "id": "ISS-4",
-      "severity": "critical",
-      "category": "achievements",
+      "severity": "major",
+      "category": "playthrough",
       "status": "fixed",
-      "description": "Audited placement of all 52 achievements across Chapters 1-9; verified all 20 missables have preceding WARNING callouts and all 9 Points of No Return have preceding CAUTION callouts."
+      "file": "08_chapters/00_overview.md",
+      "line": 31,
+      "description": "Overview and Chapter 4 said 'once both Chapter 3 achievements have popped, start Chapter 4 from the password', but Penitentiary Produce only pops as Chapter 4 begins. Now: play into Chapter 4 until it pops, then reset and enter the commenter's no-Grape-Juice password."
     },
     {
       "id": "ISS-5",
-      "severity": "major",
+      "severity": "critical",
       "category": "accuracy",
       "status": "fixed",
-      "description": "Corrected Chapter 9 Junior Pumpkin battle mechanics to specify using the Caterpillar to frighten him rather than Nut Bomb."
+      "file": "08_chapters/08.md",
+      "line": 9,
+      "description": "Two leftover references to the removed no-passwords achievement (98092) in Chapter 8 (preparation and the Minister Pumpkin Point of No Return). Removed; the preparation line now says to note the Level 8 password because a loss is a game over."
+    },
+    {
+      "id": "ISS-6",
+      "severity": "major",
+      "category": "playthrough",
+      "status": "fixed",
+      "file": "08_chapters/10.md",
+      "line": 30,
+      "description": "Chapter 10's Cornucopia replay said to buy juices 'only on this separate replay', contradicting the user's main route (both juices bought in Chapter 2). Replaced with the ra-comments-1-9 note that only Chapter 2 needs redoing, added the Level 2/Level 3 passwords and the start-of-Chapter-4 pop note for the Penitentiary Produce replay."
+    },
+    {
+      "id": "ISS-7",
+      "severity": "major",
+      "category": "playthrough",
+      "status": "fixed",
+      "file": "08_chapters/04.md",
+      "line": 14,
+      "description": "Juice-password wording said only 'unconfirmed'. Overview, Ch2, Ch4, Ch5 and Ch10 now state plainly that the commenter passwords are unverified and that one commenter says passwords do not work for the juice achievements, with the new-game-without-juice fallback."
+    },
+    {
+      "id": "ISS-8",
+      "severity": "major",
+      "category": "formatting",
+      "status": "fixed",
+      "file": "08_chapters/07.md",
+      "line": 109,
+      "description": "The Cost of Higher Vegetation (657645) notes were indented four spaces after a blank line, so they rendered as a code block; achievement markers had stray leading spaces. Dedented and normalized."
+    },
+    {
+      "id": "ISS-9",
+      "severity": "major",
+      "category": "leaked-label",
+      "status": "fixed",
+      "file": "08_chapters/05.md",
+      "line": 12,
+      "description": "A writer note '[ACHIEVEMENT:98066 is on the line below at the trade itself.]' leaked into the Quit Your Wining... warning. Removed and replaced with the achievement condition."
+    },
+    {
+      "id": "ISS-10",
+      "severity": "minor",
+      "category": "commands",
+      "status": "fixed",
+      "file": "08_chapters/05.md",
+      "line": 69,
+      "description": "Crop Gun (657642) used EXAMINE, which is not a game command. Changed to CHECK (the game's examine command), with the commenter's wording noted."
+    },
+    {
+      "id": "ISS-11",
+      "severity": "minor",
+      "category": "achievement-route",
+      "status": "fixed",
+      "file": "08_chapters/07.md",
+      "line": 72,
+      "description": "Reworded 98045 (Octoberry on Saladoria or Sopville Main Street): Chapter 7 now says taking Octoberry's coin there also counts if it did not unlock in Chapter 2."
+    },
+    {
+      "id": "ISS-12",
+      "severity": "minor",
+      "category": "formatting",
+      "status": "fixed",
+      "file": "08_chapters/04.md",
+      "line": 222,
+      "description": "rw:qa counted extra Point of No Return callouts in ch4/ch6/ch8 because a WARNING sat within six lines of the CAUTION. Merged each WARNING's content into its CAUTION; PONR counts now match the roadmap."
+    },
+    {
+      "id": "ISS-13",
+      "severity": "minor",
+      "category": "route-accuracy",
+      "status": "fixed",
+      "file": "08_chapters/04.md",
+      "line": 151,
+      "description": "Point 9 spot-check of the directions-check flags: Parsley Forest maze (ch4 steps 28-58), Bananda's Cave pouch 5 and Dice-O-Matic routes (ch6 steps 67-84) match neo1#16/neo2#10/neo2#11/neo2#13/neo2#14 word for word in order, step counts and turns; flags were caused by truncated quotes in the checker. Ch8 maze legs follow neo2-16-31. No change needed."
+    },
+    {
+      "id": "ISS-14",
+      "severity": "minor",
+      "category": "accuracy",
+      "status": "open",
+      "file": "08_chapters/08.md",
+      "line": 57,
+      "description": "Melon's Secret Castle (657646): which hallway door is the 'Near Right' door is not in any extracted fact. The raw gf1 text places the Chamber Maid at the 'door on the near right', matching the guide's lower-right Locked Door where step 9 is done, so the instruction is correct; the 'Unable to verify' note is kept because no fact backs it."
+    },
+    {
+      "id": "ISS-15",
+      "severity": "minor",
+      "category": "verification",
+      "status": "fixed",
+      "file": "08_chapters",
+      "line": 0,
+      "description": "New achievements checked: 657641 (keep using LOOK on the statue before the town gate, missable warning present), 657642 (CHECK desk, CHECK picture, HIT picture), 657643 (HIT the Carrot Hermit), 657644 (flawless sequences for both Dice-O-Matic fights with missable warning and password before the lever), 657645 (give E.P. every gold piece one at a time), 657646 (Near Right door, talk to Percy), 657647 (8-throw pattern, game-over CAUTION and trigger warning before the fight), 657648 (GG62, 5 wins in a row, Chapter 10). Reworded 98046 (Soursop Wanderer) and 98074 (USE Medal on the door, enter the cockpit) are reflected. No trace of 98092 remains."
     }
   ]
 }

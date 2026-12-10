@@ -6,8 +6,8 @@
     "url": "https://retroachievements.org/game/1887",
     "kind": "ra-comments",
     "file": "ra-comments.txt",
-    "chars": 68085,
-    "collected_at": "2026-10-13T03:02:11.071Z"
+    "chars": 72640,
+    "collected_at": "2026-12-09T19:11:17.355Z"
   },
   {
     "id": "gf1",
@@ -53,5 +53,70 @@
     "file": "cgp1.txt",
     "chars": 2446,
     "collected_at": "2026-10-13T03:08:27.918896+00:00"
+  },
+  {
+    "id": "neo1",
+    "site": "Neoseeker",
+    "title": "Neoseeker FAQ/Walkthrough neo1",
+    "author": null,
+    "url": "https://www.neoseeker.com/princess-tomato-in-the-salad-kingdom/faqs/144699-princess-tomato-a.html",
+    "kind": "guide",
+    "file": "neo1.txt",
+    "chars": 51910,
+    "collected_at": "2026-12-09T19:29:48.721212+00:00",
+    "platform": {
+      "target": "nes",
+      "match": "multi",
+      "counts": {
+        "nes": 4,
+        "gba": 3,
+        "snes": 2,
+        "ps1": 2,
+        "ps2": 2,
+        "segacd": 1,
+        "xbox": 1
+      }
+    },
+    "use": true,
+    "decision": "user-approved"
+  },
+  {
+    "id": "neo2",
+    "site": "Neoseeker",
+    "title": "Neoseeker FAQ/Walkthrough neo2",
+    "author": null,
+    "url": "https://www.neoseeker.com/princess-tomato-in-the-salad-kingdom/faqs/112019-princess-tomato.html",
+    "kind": "guide",
+    "file": "neo2.txt",
+    "chars": 55010,
+    "collected_at": "2026-12-09T19:29:53.956986+00:00",
+    "platform": {
+      "target": "nes",
+      "match": "same",
+      "counts": {
+        "nes": 4
+      }
+    }
+  },
+  {
+    "id": "neo3",
+    "site": "Neoseeker",
+    "title": "Neoseeker FAQ/Walkthrough neo3",
+    "author": null,
+    "url": "https://www.neoseeker.com/princess-tomato-in-the-salad-kingdom/faqs/225063-princess-tomato-salad-kingdom.html",
+    "kind": "guide",
+    "file": "neo3.txt",
+    "chars": 37275,
+    "collected_at": "2026-12-09T19:29:59.163072+00:00",
+    "platform": {
+      "target": "nes",
+      "match": "multi",
+      "counts": {
+        "nes": 3,
+        "wii": 3
+      }
+    },
+    "use": false,
+    "decision": "user-declined"
   }
 ]

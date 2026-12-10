@@ -1,638 +1,141 @@
 {
   "format": "command_steps",
-  "playthroughs": 2,
-  "playthrough_notes": "Two playthroughs / chapter replay approach: Playthrough 1 is a clean no-passwords run covering 51 achievements without purchasing grape or clover juice in Chapter 2, culminating in One-Course Veggie Tale (98092). Playthrough 2 is a post-game Chapter 2 replay using password to purchase the juices and collect all items for Saladoria's Cornucopia (98049), safely avoiding the mutual exclusion / lockout conflict.",
-  "settings_notes": "Play on standard NES emulator settings with standard controls. Rock-Paper-Scissors direction controls: Up = Rock, Left = Scissors, Right = Paper. Look-Away controls: Up = Up, Down = Down, Left = Left, Right = Right.",
+  "playthroughs": 1,
+  "playthrough_notes": "One main run, Chapters 1 to 9, with chapter passwords allowed (the set no longer has a no-password achievement). Write down every chapter password the game shows. In Chapter 2 you collect every item, including the Grape Juice and the Clover Juice, for Saladoria's Cornucopia. That causes a lockout: carrying bought juice stops Mr. Leek giving his Grape Juice (With No Intent to Ferment) and can stop Grapy giving his Clover Juice (Quit Your Wining...). So once both Chapter 3 achievements have popped, start Chapter 4 from a commenter's password that has no Grape Juice and continue the run from there. Any chapter achievement that still does not pop is replayed from that chapter's password after the ending (Chapter 10), where you also enter the password GG62 for the Finger Wars endless mode (Salad Shooter).",
+  "settings_notes": "Play on standard NES emulator settings with standard controls. Rock-Paper-Scissors direction controls: Up = Rock, Left = Scissors, Right = Paper. Look-Away controls: Up = Up, Down = Down, Left = Left, Right = Right. Losing to Minister Pumpkin in Chapter 8 is a game over, so note the Chapter 8 password before that fight.",
+  "fact_ids": ["gf1-5-5", "ra-comments-3-4", "ra-comments-3-9", "ra-comments-16-20", "ra-comments-30-2", "ra-comments-34-1", "ra-comments-34-4", "ra-comments-4-1", "ra-comments-5-3", "ra-comments-65-1"],
   "missables": [
-    {
-      "achievement_id": 98041,
-      "label": "Diospyros Who?",
-      "deadline": "Before meeting Percy in Celery Forest",
-      "chapter": 1,
-      "fact_ids": [
-        "gf1-2-1",
-        "ra-comments-7-1"
-      ]
-    },
-    {
-      "achievement_id": 98043,
-      "label": "Harvesting Spinach Heights",
-      "deadline": "Before entering Saladoria Town Gate",
-      "chapter": 1,
-      "fact_ids": [
-        "gf1-2-1",
-        "gf1-2-3",
-        "gf1-2-6",
-        "ra-comments-11-1"
-      ]
-    },
-    {
-      "achievement_id": 98045,
-      "label": "Penny-Pinching Pavlova",
-      "deadline": "Before entering Bookshop and getting arrested",
-      "chapter": 2,
-      "fact_ids": [
-        "gf1-3-3",
-        "ra-comments-15-1"
-      ]
-    },
-    {
-      "achievement_id": 98049,
-      "label": "Saladoria's Cornucopia",
-      "deadline": "Chapter 2 completion (Replay Playthrough)",
-      "chapter": 2,
-      "fact_ids": [
-        "gf1-3-4",
-        "gf1-3-6",
-        "gf1-3-7",
-        "ra-comments-23-1"
-      ]
-    },
-    {
-      "achievement_id": 98053,
-      "label": "Abandoning All Common Scents",
-      "deadline": "Before escaping the police station",
-      "chapter": 3,
-      "fact_ids": [
-        "gf1-4-4",
-        "ra-comments-31-1"
-      ]
-    },
-    {
-      "achievement_id": 98054,
-      "label": "Penitentiary Produce",
-      "deadline": "Before leaving the police station",
-      "chapter": 3,
-      "fact_ids": [
-        "gf1-4-1",
-        "gf1-4-5",
-        "gf1-4-6",
-        "ra-comments-33-1"
-      ]
-    },
-    {
-      "achievement_id": 98059,
-      "label": "Natural-Grown Fighter",
-      "deadline": "During Farmie Finger Wars battle",
-      "chapter": 4,
-      "fact_ids": [
-        "gf1-5-1",
-        "ra-comments-42-1",
-        "ra-comments-44-1"
-      ]
-    },
-    {
-      "achievement_id": 98061,
-      "label": "Flat-Leaved Labyrinth Findings",
-      "deadline": "Before talking to Mr. Leek to end Chapter 4",
-      "chapter": 4,
-      "fact_ids": [
-        "gf1-4-8",
-        "gf1-5-2",
-        "gf1-5-4",
-        "ra-comments-48-1"
-      ]
-    },
-    {
-      "achievement_id": 98063,
-      "label": "Dressed for Success",
-      "deadline": "During Saladron Finger Wars battle",
-      "chapter": 4,
-      "fact_ids": [
-        "gf1-5-3",
-        "ra-comments-52-1"
-      ]
-    },
-    {
-      "achievement_id": 98064,
-      "label": "With No Intent to Ferment",
-      "deadline": "End of Chapter 4 (requires skipping Chapter 2 Grape Juice)",
-      "chapter": 4,
-      "fact_ids": [
-        "gf1-5-5",
-        "ra-comments-54-1"
-      ]
-    },
-    {
-      "achievement_id": 98066,
-      "label": "Quit Your Wining...",
-      "deadline": "Chapter 5 Resistance Base (trade Grape Juice to Grapy)",
-      "chapter": 5,
-      "fact_ids": [
-        "gf1-5-7",
-        "ra-comments-58-1"
-      ]
-    },
-    {
-      "achievement_id": 98067,
-      "label": "Legume-Laden Lieutenant",
-      "deadline": "Before leaving Resistance Base for Peanut Village",
-      "chapter": 5,
-      "fact_ids": [
-        "gf1-5-8",
-        "gf1-10-1",
-        "ra-comments-60-1"
-      ]
-    },
-    {
-      "achievement_id": 98071,
-      "label": "We're Rich! (In Vitamin B)",
-      "deadline": "Before leaving Bananda's Cave",
-      "chapter": 6,
-      "fact_ids": [
-        "gf1-6-5",
-        "ra-comments-68-1"
-      ]
-    },
-    {
-      "achievement_id": 98073,
-      "label": "The Hachisuke Code",
-      "deadline": "Before boarding the Dice-O-Matic",
-      "chapter": 6,
-      "fact_ids": [
-        "gf1-6-1",
-        "ra-comments-72-1"
-      ]
-    },
-    {
-      "achievement_id": 98076,
-      "label": "Picking a Peanut Peck",
-      "deadline": "Before boarding the Dice-O-Matic to end Chapter 6",
-      "chapter": 6,
-      "fact_ids": [
-        "gf1-6-2",
-        "gf1-6-4",
-        "gf1-6-8",
-        "ra-comments-78-1"
-      ]
-    },
-    {
-      "achievement_id": 98078,
-      "label": "A Fistful of Lettuce",
-      "deadline": "Before entering secret passage to end Chapter 7",
-      "chapter": 7,
-      "fact_ids": [
-        "gf1-7-1",
-        "gf1-7-2",
-        "ra-comments-82-1"
-      ]
-    },
-    {
-      "achievement_id": 98080,
-      "label": "Needy for Nutrients",
-      "deadline": "Before leaving Sopville Main Street / entering secret passage",
-      "chapter": 7,
-      "fact_ids": [
-        "gf1-7-1",
-        "ra-comments-85-1"
-      ]
-    },
-    {
-      "achievement_id": 98086,
-      "label": "Fight-or-Fillet Matriarch",
-      "deadline": "Before defeating Papa Monster and exiting Basement Maze",
-      "chapter": 8,
-      "fact_ids": [
-        "gf1-9-2",
-        "ra-comments-96-1"
-      ]
-    },
-    {
-      "achievement_id": 98089,
-      "label": "Grand Hall's Heaping Helpings",
-      "deadline": "Before fighting Minister Pumpkin",
-      "chapter": 8,
-      "fact_ids": [
-        "gf1-7-4",
-        "gf1-8-1",
-        "ra-comments-102-1"
-      ]
-    },
-    {
-      "achievement_id": 98092,
-      "label": "One-Course Veggie Tale",
-      "deadline": "Final battle / credits (must not enter any passwords across all 9 chapters)",
-      "chapter": 9,
-      "fact_ids": [
-        "gf1-9-6",
-        "ra-comments-107-1"
-      ]
-    }
+    { "achievement_id": 98041, "label": "Diospyros Who?", "deadline": "Before meeting Percy in Celery Forest", "chapter": 1, "fact_ids": ["ra-comments-6-1", "gf1-2-2"] },
+    { "achievement_id": 657641, "label": "Flowers for a Pink Lady", "deadline": "Before passing through the Saladoria town gate at the end of Chapter 1", "chapter": 1, "fact_ids": ["ra-comments-8-1", "ra-comments-8-2", "neo2-6-25", "neo2-11-6"] },
+    { "achievement_id": 98043, "label": "Harvesting Spinach Heights", "deadline": "Before entering Saladoria through the town gate", "chapter": 1, "fact_ids": ["gf1-9-7", "ra-comments-10-6", "ra-comments-10-10"] },
+    { "achievement_id": 98045, "label": "Penny-Pinching Pavlova", "deadline": "Octoberry appears on Main Street in Saladoria (Chapter 2) and again on Main Street in Sopville (Chapter 7); take the coin in either chapter", "chapter": 2, "fact_ids": ["sw1-11-4", "ra-comments-11-1", "ra-comments-11-2", "ra-comments-11-3", "neo2-15-14"] },
+    { "achievement_id": 98049, "label": "Saladoria's Cornucopia", "deadline": "Before trying to leave the Bookshop, which ends Chapter 2; both juices must be bought and still carried", "chapter": 2, "fact_ids": ["gf1-9-8", "ra-comments-16-12", "ra-comments-16-13", "ra-comments-16-20", "ra-comments-16-22"] },
+    { "achievement_id": 98053, "label": "Abandoning All Common Scents", "deadline": "Before escaping the police station", "chapter": 3, "fact_ids": ["gf1-4-4", "ra-comments-19-1", "ra-comments-19-2"] },
+    { "achievement_id": 98054, "label": "Penitentiary Produce", "deadline": "Before leaving the police station", "chapter": 3, "fact_ids": ["gf1-9-9", "ra-comments-21-11", "ra-comments-22-12"] },
+    { "achievement_id": 98059, "label": "Natural-Grown Fighter", "deadline": "During the Farmie Finger Wars battle", "chapter": 4, "fact_ids": ["gf1-5-1", "ra-comments-26-1", "ra-comments-26-4"] },
+    { "achievement_id": 98061, "label": "Flat-Leaved Labyrinth Findings", "deadline": "Before leaving the Parsley Forest maze", "chapter": 4, "fact_ids": ["gf1-5-2", "ra-comments-27-1", "ra-comments-27-13"] },
+    { "achievement_id": 98063, "label": "Dressed for Success", "deadline": "During the Saladron Finger Wars battle", "chapter": 4, "fact_ids": ["gf1-5-3", "ra-comments-29-4"] },
+    { "achievement_id": 98064, "label": "With No Intent to Ferment", "deadline": "End of Chapter 4; Mr. Leek only gives it when you carry no bought Grape Juice, so play Chapter 4 from the no-Grape-Juice password", "chapter": 4, "fact_ids": ["gf1-5-5", "ra-comments-30-1", "ra-comments-30-2", "ra-comments-30-3"] },
+    { "achievement_id": 98066, "label": "Quit Your Wining...", "deadline": "Chapter 5 Resistance Base; Grapy may refuse if you carry bought Clover Juice, so if it does not pop, replay Chapter 5 from the grape-juice-only password", "chapter": 5, "fact_ids": ["gf1-5-7", "ra-comments-34-1", "ra-comments-34-3", "ra-comments-34-4"] },
+    { "achievement_id": 98067, "label": "Legume-Laden Lieutenant", "deadline": "Before leaving the Resistance Base for Peanut Village", "chapter": 5, "fact_ids": ["sw1-20-3", "ra-comments-35-1", "ra-comments-35-3"] },
+    { "achievement_id": 98071, "label": "We're Rich! (In Vitamin B)", "deadline": "Before starting the Dice-O-Matic", "chapter": 6, "fact_ids": ["gf1-6-5", "sw1-23-1", "ra-comments-40-1"] },
+    { "achievement_id": 98073, "label": "The Hachisuke Code", "deadline": "Before boarding the Dice-O-Matic", "chapter": 6, "fact_ids": ["sw1-22-1", "ra-comments-42-2"] },
+    { "achievement_id": 657644, "label": "Once the Big Yam Is Mass Produced...", "deadline": "During the Dice-O-Matic battles at Carrot Plateau: losing a single point, even in the second fight, does not re-arm it when the game sends you back, so a lost point means replaying Chapter 6 from its password", "chapter": 6, "fact_ids": ["ra-comments-44-1", "ra-comments-44-2", "ra-comments-45-1", "ra-comments-45-3", "ra-comments-45-4"] },
+    { "achievement_id": 98076, "label": "Picking a Peanut Peck", "deadline": "Before using the Chameleon Grass at the Giant Tree to end Chapter 6", "chapter": 6, "fact_ids": ["gf1-10-2", "ra-comments-47-8", "ra-comments-47-13"] },
+    { "achievement_id": 98078, "label": "A Fistful of Lettuce", "deadline": "Before digging through the wall in the Passage to the Castle", "chapter": 7, "fact_ids": ["gf1-10-3", "ra-comments-51-3", "ra-comments-51-8"] },
+    { "achievement_id": 98080, "label": "Needy for Nutrients", "deadline": "Before entering the Passage to the Castle; arrive in Chapter 7 with 2 coins or farm Octoberry", "chapter": 7, "fact_ids": ["sw1-25-1", "ra-comments-48-1", "ra-comments-48-2", "ra-comments-48-7"] },
+    { "achievement_id": 98086, "label": "Fight-or-Fillet Matriarch", "deadline": "Before defeating Papa Monster and leaving the Basement Maze", "chapter": 8, "fact_ids": ["gf1-9-2", "ra-comments-58-1", "ra-comments-58-2"] },
+    { "achievement_id": 98089, "label": "Grand Hall's Heaping Helpings", "deadline": "Before escaping through the garden exit at the end of Chapter 8", "chapter": 8, "fact_ids": ["gf1-10-4", "neo2-17-6", "ra-comments-63-10"] }
   ],
   "ponr": [
-    {
-      "label": "Entering Saladoria Town Gate",
-      "chapter": 1,
-      "warning": "Passing through the gate into Saladoria ends Chapter 1 and permanently drops unnecessary items.",
-      "fact_ids": [
-        "gf1-2-8",
-        "sw1-9-7"
-      ]
-    },
-    {
-      "label": "Entering Saladoria Bookshop",
-      "chapter": 2,
-      "warning": "Exiting the bookshop triggers your arrest and immediately ends Chapter 2.",
-      "fact_ids": [
-        "gf1-3-8",
-        "sw1-11-8"
-      ]
-    },
-    {
-      "label": "Escaping Police Station with Lantern",
-      "chapter": 3,
-      "warning": "Blending into the guards with the lantern ends Chapter 3 permanently.",
-      "fact_ids": [
-        "gf1-4-6",
-        "sw1-14-5"
-      ]
-    },
-    {
-      "label": "Talking to Mr. Leek outside Sacred Tree",
-      "chapter": 4,
-      "warning": "Talking to Mr. Leek after reclaiming the Yam Medallion triggers the journey to Resistance Base and ends Chapter 4.",
-      "fact_ids": [
-        "gf1-5-5",
-        "sw1-18-3"
-      ]
-    },
-    {
-      "label": "Exiting Resistance Base for Peanut Village",
-      "chapter": 5,
-      "warning": "Leaving the base to Peanut Village permanently closes Chapter 5.",
-      "fact_ids": [
-        "gf1-5-9",
-        "sw1-20-3"
-      ]
-    },
-    {
-      "label": "Boarding the Dice-O-Matic Robot",
-      "chapter": 6,
-      "warning": "Starting the Dice-O-Matic robot battle permanently leaves Peanut Plateau and ends Chapter 6.",
-      "fact_ids": [
-        "gf1-6-6",
-        "sw1-23-2"
-      ]
-    },
-    {
-      "label": "Entering the Secret Underground Passage",
-      "chapter": 7,
-      "warning": "Digging and entering the secret passage ends Chapter 7 and transitions to Minister's Castle.",
-      "fact_ids": [
-        "gf1-7-3",
-        "sw1-25-3"
-      ]
-    },
-    {
-      "label": "Confronting Minister Pumpkin in his Chambers",
-      "chapter": 8,
-      "warning": "Entering Minister Pumpkin's chamber triggers the boss fight and subsequent castle escape, ending Chapter 8.",
-      "fact_ids": [
-        "gf1-9-4",
-        "sw1-29-4"
-      ]
-    },
-    {
-      "label": "Engaging Junior Pumpkin Finale",
-      "chapter": 9,
-      "warning": "Defeating Junior Pumpkin triggers the ending sequence and final victory.",
-      "fact_ids": [
-        "gf1-9-6",
-        "sw1-32-1"
-      ]
-    }
+    { "label": "Entering Saladoria through the town gate", "chapter": 1, "warning": "Passing through the gate into Saladoria ends Chapter 1; the Apple Statue and the Chapter 1 items can no longer be done.", "fact_ids": ["gf1-2-8", "sw1-9-7", "ra-comments-10-10"] },
+    { "label": "Leaving the Saladoria Bookshop", "chapter": 2, "warning": "Trying to leave the bookshop triggers your arrest and immediately ends Chapter 2.", "fact_ids": ["gf1-3-10", "neo2-7-24", "ra-comments-16-22"] },
+    { "label": "Escaping the police station with the lantern", "chapter": 3, "warning": "Blending in with the guards using the lantern ends Chapter 3.", "fact_ids": ["gf1-4-6", "gf1-4-7", "sw1-14-5"] },
+    { "label": "Talking to Mr. Leek outside the Sacred Tree", "chapter": 4, "warning": "Talking to Mr. Leek after reclaiming the Yam Medallion takes you to the Resistance Base and ends Chapter 4.", "fact_ids": ["gf1-5-5", "sw1-18-3", "neo1-16-9"] },
+    { "label": "Leaving the Resistance Base for Peanut Village", "chapter": 5, "warning": "Leaving the base for Peanut Village ends Chapter 5.", "fact_ids": ["gf1-5-9", "neo1-17-10"] },
+    { "label": "Starting the Dice-O-Matic", "chapter": 6, "warning": "Starting the Dice-O-Matic leads straight into the Carrot Plateau battles; Bananda's Cave cannot be revisited afterwards, and the Dice-O-Matic battles must be won without losing a point.", "fact_ids": ["gf1-6-6", "neo1-18-15", "ra-comments-45-4"] },
+    { "label": "Using the Chameleon Grass at the Giant Tree", "chapter": 6, "warning": "Disguising yourself as Farmies ends Chapter 6 and drops useless items.", "fact_ids": ["gf1-6-9", "neo1-19-4"] },
+    { "label": "Digging through the wall in the Passage to the Castle", "chapter": 7, "warning": "Using the shovel on the wall and moving through the door ends Chapter 7.", "fact_ids": ["gf1-7-3", "neo1-20-8"] },
+    { "label": "Fighting Minister Pumpkin", "chapter": 8, "warning": "Losing to Minister Pumpkin is a game over, and the flawless-win achievement needs the fight won without losing a point. Note the Chapter 8 password and finish every other Chapter 8 task first.", "fact_ids": ["gf1-9-4", "ra-comments-5-3", "ra-comments-60-3"] },
+    { "label": "Escaping through the castle garden", "chapter": 8, "warning": "Moving to the garden exit with Princess Tomato ends Chapter 8.", "fact_ids": ["gf1-9-5", "sw1-29-5"] },
+    { "label": "Using the caterpillar on Junior Pumpkin", "chapter": 9, "warning": "Using the caterpillar on Junior Pumpkin ends the game.", "fact_ids": ["gf1-9-6", "neo1-23-2"] }
   ],
   "chapters": [
     {
       "n": 1,
+      "game_chapter": 1,
       "title": "Salad Kingdom Outskirts & The Rescue of Percy",
-      "areas": [
-        "StartingRoad",
-        "CeleryForest",
-        "LakeQuench",
-        "ParsleyForestCh1",
-        "MelonPatch",
-        "SaladoriaGate"
-      ],
-      "achievement_ids": [
-        98041,
-        98042,
-        98043,
-        98044
-      ],
-      "fact_ids": [
-        "gf1-2-1",
-        "gf1-2-2",
-        "gf1-2-3",
-        "gf1-2-4",
-        "gf1-2-5",
-        "gf1-2-6",
-        "gf1-2-7",
-        "gf1-2-8",
-        "sw1-9-1",
-        "sw1-9-2",
-        "sw1-9-3",
-        "sw1-9-4",
-        "sw1-9-5",
-        "sw1-9-6",
-        "sw1-9-7",
-        "ra-comments-7-1",
-        "ra-comments-11-1"
-      ],
-      "notes": "Do not miss the Diospyros command before meeting Percy, and collect all 5 items before entering the gate."
+      "areas": ["Level1", "StartingRoad", "CeleryForest", "SpinachHeightsCrossroads", "LakeQuench", "AppleStatue", "ParsleyForestCh1", "MelonPatch", "SaladoriaGate"],
+      "achievement_ids": [98041, 98042, 657641, 98043, 98044],
+      "fact_ids": ["neo1-3-2", "gf1-2-1", "gf1-2-2", "gf1-2-3", "gf1-2-4", "gf1-2-5", "gf1-2-6", "gf1-2-7", "gf1-2-8", "gf1-9-7", "sw1-9-1", "sw1-9-3", "sw1-9-6", "sw1-9-7", "neo1-12-13", "neo1-12-14", "neo1-12-15", "neo2-6-25", "neo2-6-26", "ra-comments-6-1", "ra-comments-8-1", "ra-comments-8-2", "ra-comments-10-4", "ra-comments-10-6", "ra-comments-10-9", "ra-comments-10-10"],
+      "notes": "Use the Diospyros command before meeting Percy. At the Apple Statue (reached from Lake Quench), keep looking at the statue and repeating commands until the apple turns red, before you enter Saladoria; it can be done before Percy joins, and the flower is not needed for it. Collect all 5 Chapter 1 items (and refill the water) before entering the gate. Keep the Lake Quench gold: it is exchanged for coins in Chapter 2."
     },
     {
       "n": 2,
+      "game_chapter": 2,
       "title": "Saladoria City Investigation & The Arrest",
-      "areas": [
-        "OrangePark",
-        "MainStreet",
-        "SaladoriaPharmacy",
-        "SaladoriaBookshop",
-        "SaladoriaRestroom",
-        "CoffeeShop",
-        "GeneralStoreCh2"
-      ],
-      "achievement_ids": [
-        98045,
-        98046,
-        98047,
-        98048,
-        98049,
-        98050
-      ],
-      "fact_ids": [
-        "gf1-3-1",
-        "gf1-3-2",
-        "gf1-3-3",
-        "gf1-3-4",
-        "gf1-3-5",
-        "gf1-3-6",
-        "gf1-3-7",
-        "gf1-3-8",
-        "gf1-3-9",
-        "gf1-3-10",
-        "sw1-11-1",
-        "sw1-11-2",
-        "sw1-11-3",
-        "sw1-11-4",
-        "sw1-11-5",
-        "sw1-11-6",
-        "sw1-11-7",
-        "sw1-11-8",
-        "ra-comments-15-1",
-        "ra-comments-23-1"
-      ],
-      "notes": "On Run 1: DO NOT buy juices. Catch Octoberry on Main Street for coin 98045. On Run 2: Buy juices for 98049."
+      "areas": ["Level2", "Saladoria", "OrangePark", "MainStreet", "GeneralStoreCh2", "Deli", "CoffeeShop", "SaladoriaRestroom", "SaladoriaPharmacy", "SaladoriaBookshop"],
+      "achievement_ids": [98045, 98046, 98047, 98048, 98049, 98050],
+      "fact_ids": ["gf1-3-1", "gf1-3-2", "gf1-3-3", "gf1-3-4", "gf1-3-5", "gf1-3-6", "gf1-3-7", "gf1-3-8", "gf1-3-9", "gf1-3-10", "gf1-9-8", "sw1-11-2", "sw1-11-3", "sw1-11-4", "sw1-11-5", "sw1-11-7", "sw1-11-8", "neo1-13-12", "neo2-7-14", "neo2-8-3", "neo2-8-5", "ra-comments-11-1", "ra-comments-11-2", "ra-comments-11-3", "ra-comments-16-1", "ra-comments-16-2", "ra-comments-16-3", "ra-comments-16-4", "ra-comments-16-5", "ra-comments-16-6", "ra-comments-16-7", "ra-comments-16-8", "ra-comments-16-9", "ra-comments-16-10", "ra-comments-16-11", "ra-comments-16-12", "ra-comments-16-13", "ra-comments-16-14", "ra-comments-16-15", "ra-comments-16-16", "ra-comments-16-17", "ra-comments-16-18", "ra-comments-16-22"],
+      "notes": "Collect every Chapter 2 item before trying to leave the Bookshop, including both juices from the Juice Shop, a Clover, a second coffee and a second sandwich (Saladoria's Cornucopia pops at the start of Chapter 3). Clovers from the Mountains sell to Mr. Pear for extra coins. Exchange your gold for coins at the Antique Shop first, since Octoberry only appears after that; then take his coin on Main Street (Penny-Pinching Pavlova; he also appears on Sopville's Main Street in Chapter 7). Give the sandwich to the crying boy in Orange Park so the Soursop Wanderer wakes, then talk to him. Leave Chapter 2 with at least 2 coins for Needy for Nutrients in Chapter 7. If Cornucopia does not pop at the start of Chapter 3, replay Chapter 2 from its password after the ending."
     },
     {
       "n": 3,
+      "game_chapter": 3,
       "title": "Police Station Incarceration & Escape",
-      "areas": [
-        "HoldingCell",
-        "InterrogationRoom",
-        "TortureRoom",
-        "PoliceHallway",
-        "PoliceCloset"
-      ],
-      "achievement_ids": [
-        98051,
-        98052,
-        98053,
-        98054,
-        98055
-      ],
-      "fact_ids": [
-        "gf1-4-1",
-        "gf1-4-2",
-        "gf1-4-3",
-        "gf1-4-4",
-        "gf1-4-5",
-        "gf1-4-6",
-        "gf1-4-7",
-        "sw1-14-1",
-        "sw1-14-2",
-        "sw1-14-3",
-        "sw1-14-4",
-        "sw1-14-5",
-        "ra-comments-31-1",
-        "ra-comments-33-1"
-      ],
-      "notes": "Trigger the alarm button outside cell for 98053 before finishing the escape."
+      "areas": ["Level3", "HoldingCell", "InterrogationRoom", "TortureRoom", "PoliceHallway", "PoliceCloset"],
+      "achievement_ids": [98051, 98052, 98053, 98054, 98055],
+      "fact_ids": ["gf1-4-1", "gf1-4-2", "gf1-4-3", "gf1-4-4", "gf1-4-5", "gf1-4-6", "gf1-4-7", "gf1-9-9", "sw1-14-1", "sw1-14-2", "sw1-14-3", "sw1-14-4", "sw1-14-5", "ra-comments-19-1", "ra-comments-19-2", "ra-comments-19-4", "ra-comments-21-3", "ra-comments-21-11", "ra-comments-22-12"],
+      "notes": "Hit the alarm outside the cell until it rings to be recaptured (Abandoning All Common Scents), then check the Torture Room floor for the key and escape again. Collect every Chapter 3 item before using the lantern. Penitentiary Produce should pop with The Scallion Redemption as Chapter 3 ends. If it does not, carry on and replay Chapter 3 from its password after the ending. Write down the Chapter 4 password the game shows, but start Chapter 4 from the no-Grape-Juice password instead (see Chapter 4)."
     },
     {
       "n": 4,
+      "game_chapter": 4,
       "title": "Spinach Heights, Parsley Forest Maze & Saladron",
-      "areas": [
-        "SpinachHeightsCrossroads",
-        "MoleHole",
-        "ParsleyForestStream",
-        "ParsleyForestMaze",
-        "SacredTree"
-      ],
-      "achievement_ids": [
-        98056,
-        98057,
-        98058,
-        98059,
-        98060,
-        98061,
-        98062,
-        98063,
-        98064
-      ],
-      "fact_ids": [
-        "gf1-4-8",
-        "gf1-4-9",
-        "gf1-4-10",
-        "gf1-5-1",
-        "gf1-5-2",
-        "gf1-5-3",
-        "gf1-5-4",
-        "gf1-5-5",
-        "sw1-17-1",
-        "sw1-17-2",
-        "sw1-17-3",
-        "sw1-17-4",
-        "sw1-18-1",
-        "sw1-18-2",
-        "sw1-18-3",
-        "ra-comments-42-1",
-        "ra-comments-44-1",
-        "ra-comments-48-1",
-        "ra-comments-52-1",
-        "ra-comments-54-1"
-      ],
-      "notes": "Flawless Farmie (Right then Down), all maze items, flawless Saladron (Left only), and receive Grape Juice from Mr. Leek."
+      "areas": ["Level4", "SpinachHeightsCrossroads", "LakeQuench", "MelonPatch", "ForestShack", "ParsleyForestStream", "ParsleyForestMaze", "SacredTree"],
+      "achievement_ids": [98056, 98057, 98058, 98059, 98060, 98061, 98062, 98063, 98064],
+      "fact_ids": ["gf1-4-8", "gf1-4-9", "gf1-4-10", "gf1-5-1", "gf1-5-2", "gf1-5-3", "gf1-5-4", "gf1-5-5", "gf1-9-10", "sw1-17-1", "sw1-17-2", "sw1-17-3", "sw1-17-4", "sw1-18-1", "sw1-18-2", "sw1-18-3", "neo2-11-6", "neo2-11-9", "neo2-11-10", "neo2-11-11", "ra-comments-30-1", "ra-comments-30-2", "ra-comments-25-1", "ra-comments-26-1", "ra-comments-26-2", "ra-comments-26-4", "ra-comments-27-1", "ra-comments-27-13", "ra-comments-28-1", "ra-comments-29-4", "ra-comments-30-3"],
+      "notes": "Start this chapter from the commenter's password for Chapter 4 without Grape Juice, M F H M 6 K K M N K 3, only after both Chapter 3 achievements have popped: Mr. Leek only gives his Grape Juice (With No Intent to Ferment) when you carry none. Flawless Farmie (Right, then Down), every item in the Parsley Forest maze including all the pouches, flawless Saladron (Left only), and receive the Grape Juice from Mr. Leek. Keep the three pieces of maze gold: together with the five in Bananda's Cave and the Old Lady's piece, they pay E.P. in Chapter 7."
     },
     {
       "n": 5,
+      "game_chapter": 5,
       "title": "The Resistance Headquarters",
-      "areas": [
-        "ResistanceBase",
-        "ResistanceArmsRoom"
-      ],
-      "achievement_ids": [
-        98065,
-        98066,
-        98067,
-        98068
-      ],
-      "fact_ids": [
-        "gf1-5-6",
-        "gf1-5-7",
-        "gf1-5-8",
-        "gf1-5-9",
-        "gf1-10-1",
-        "sw1-20-1",
-        "sw1-20-2",
-        "sw1-20-3",
-        "ra-comments-58-1",
-        "ra-comments-60-1"
-      ],
-      "notes": "Trade grape juice to Grapy for clover juice, and equip both Nut Bomb and Black Bean in arms room."
+      "areas": ["Level5", "ResistanceBase", "ResistanceArmsRoom"],
+      "achievement_ids": [98065, 657642, 98066, 98067, 98068],
+      "fact_ids": ["gf1-5-6", "gf1-5-7", "gf1-5-8", "gf1-5-9", "gf1-10-1", "sw1-20-1", "sw1-20-2", "sw1-20-3", "neo1-17-5", "neo1-17-7", "ra-comments-33-1", "ra-comments-33-2", "ra-comments-34-1", "ra-comments-34-3", "ra-comments-34-4", "ra-comments-35-1"],
+      "notes": "In Lisa's room, examine the desk, then the picture, then hit the picture for the hidden photo (Crop Gun). Trade the Grape Juice to Grapy for the Clover Juice; if Quit Your Wining... does not pop, replay Chapter 5 after the ending from the commenter's grape-juice-only password Z % H F B C G J J P J 5 D T 6. Take both the Nut Bomb and the Black Bean in the Arms Room."
     },
     {
       "n": 6,
+      "game_chapter": 6,
       "title": "Peanut Village, Bananda's Cave & The Dice-O-Matic",
-      "areas": [
-        "PeanutVillage",
-        "ChiefsHouse",
-        "BanandaCave",
-        "PeanutPark",
-        "HermitsHut",
-        "GiantTreeCh6"
-      ],
-      "achievement_ids": [
-        98069,
-        98070,
-        98071,
-        98072,
-        98073,
-        98074,
-        98075,
-        98076,
-        98077
-      ],
-      "fact_ids": [
-        "gf1-6-1",
-        "gf1-6-2",
-        "gf1-6-3",
-        "gf1-6-4",
-        "gf1-6-5",
-        "gf1-6-6",
-        "gf1-6-7",
-        "gf1-6-8",
-        "gf1-6-9",
-        "sw1-22-1",
-        "sw1-22-2",
-        "sw1-22-3",
-        "sw1-23-1",
-        "sw1-23-2",
-        "sw1-23-3",
-        "ra-comments-68-1",
-        "ra-comments-72-1",
-        "ra-comments-76-1",
-        "ra-comments-78-1"
-      ],
-      "notes": "Collect all 5 cave coin pouches, decipher Bee statue with Wordbook, collect all 12 items, defeat War Melons with Down Right Right Left."
+      "areas": ["Level6", "PeanutVillage", "PeanutPark", "ConvenienceStore", "HermitsHut", "CarrotPlateau", "ChiefsHouse", "BanandaCave", "DiceCockpit", "GiantTreeCh6"],
+      "achievement_ids": [98069, 98070, 98071, 98072, 98073, 657643, 98074, 657644, 98075, 98076, 98077],
+      "fact_ids": ["gf1-6-1", "gf1-6-2", "gf1-6-3", "gf1-6-4", "gf1-6-5", "gf1-6-6", "gf1-6-7", "gf1-6-8", "gf1-6-9", "gf1-10-2", "sw1-22-1", "sw1-22-2", "sw1-22-3", "sw1-23-1", "sw1-23-2", "sw1-23-3", "neo1-18-15", "neo1-18-16", "neo1-18-17", "ra-comments-37-1", "ra-comments-40-1", "ra-comments-42-2", "ra-comments-44-1", "ra-comments-44-2", "ra-comments-45-1", "ra-comments-45-3", "ra-comments-45-4", "ra-comments-45-5", "ra-comments-47-8", "ra-comments-47-13", "ra-comments-47-14"],
+      "notes": "At Carrot the Hermit's Home, use HIT on the hermit to find the shortcut to Carrot Plateau (Express Root). Collect all 5 gold pouches in Bananda's Cave and keep them for E.P. Buy the Wordbook and read the Hudson Bee statue. Unlock the Dice-O-Matic door with the Yam Medallion and enter it. Win both Dice-O-Matic battles without losing a point: War Melon Army Down, Right, Right, Left; Minister Pumpkin's Dice-O-Matic Right, Right, Down, Left, Right, Right, Right, Right. If you lose any point, losing sends you back but does not re-arm the flawless achievement: replay Chapter 6 from its password. Collect all 12 Chapter 6 items before using the Chameleon Grass."
     },
     {
       "n": 7,
+      "game_chapter": 7,
       "title": "Sopville Infiltration & Secret Passage",
-      "areas": [
-        "SopvilleTown",
-        "SopvilleStore",
-        "SopvilleBar",
-        "OldLadyHouse",
-        "PeaStreet",
-        "SecretPassageCh7"
-      ],
-      "achievement_ids": [
-        98078,
-        98079,
-        98080
-      ],
-      "fact_ids": [
-        "gf1-7-1",
-        "gf1-7-2",
-        "gf1-7-3",
-        "gf1-7-4",
-        "sw1-25-1",
-        "sw1-25-2",
-        "sw1-25-3",
-        "ra-comments-82-1",
-        "ra-comments-85-1"
-      ],
-      "notes": "Feed bread to Yam and juice to Asparagus, collect all 9 chapter items including shovel and bar key."
+      "areas": ["Level7", "SopvilleTown", "SopvilleBar", "PeaStreet"],
+      "achievement_ids": [98078, 98079, 98080, 657645],
+      "fact_ids": ["gf1-7-1", "gf1-7-2", "gf1-7-3", "gf1-10-3", "sw1-25-1", "sw1-25-2", "sw1-25-3", "neo1-20-3", "neo1-20-4", "neo1-20-5", "neo1-20-8", "neo2-15-5", "neo2-15-6", "neo2-15-12", "neo2-15-14", "ra-comments-1-10", "ra-comments-48-1", "ra-comments-48-2", "ra-comments-48-7", "ra-comments-49-1", "ra-comments-49-3", "ra-comments-49-4", "ra-comments-51-3", "ra-comments-51-4", "ra-comments-51-5", "ra-comments-51-7", "ra-comments-51-10", "ra-comments-51-12"],
+      "notes": "Buy the bread and the juice and give them to Yam and Asparagus; farm Octoberry on Main Street for coins if you arrived with fewer than 2 (alternating between the shop, Main Street and the bar works best), and take his coin here if Penny-Pinching Pavlova is still missing. Give the medicine to the Old Lady and take the gold from her floor. Then give E.P. all of your gold one piece at a time: the college line and The Cost of Higher Vegetation come after the 7th or 8th piece, and the shovel after the last. Collect all Chapter 7 items, including Ron's key, before digging through the passage wall."
     },
     {
       "n": 8,
+      "game_chapter": 8,
       "title": "Minister's Castle, Monster Maze & Princess Tomato",
-      "areas": [
-        "CastleBasement",
-        "CastleStorage",
-        "CastleDarkRoom",
-        "CastleGarden",
-        "PrincessTomatoCell",
-        "MinistersChamber"
-      ],
-      "achievement_ids": [
-        98081,
-        98082,
-        98083,
-        98084,
-        98085,
-        98086,
-        98087,
-        98088,
-        98089,
-        98090
-      ],
-      "fact_ids": [
-        "gf1-8-1",
-        "gf1-8-2",
-        "gf1-8-3",
-        "gf1-8-4",
-        "gf1-8-5",
-        "gf1-9-1",
-        "gf1-9-2",
-        "gf1-9-3",
-        "gf1-9-4",
-        "gf1-9-5",
-        "sw1-28-1",
-        "sw1-28-2",
-        "sw1-28-3",
-        "sw1-28-4",
-        "sw1-28-5",
-        "sw1-28-6",
-        "sw1-29-1",
-        "sw1-29-2",
-        "sw1-29-3",
-        "sw1-29-4",
-        "sw1-29-5",
-        "ra-comments-96-1",
-        "ra-comments-100-1",
-        "ra-comments-102-1"
-      ],
-      "notes": "Defeat Mama Monster in maze dead end, collect all 12 items, execute 8-move pattern against Minister Pumpkin."
+      "areas": ["Level8", "Castle", "CastleStorage", "CastleDarkRoom", "CastleGarden", "RearHallway", "CastleJailCell", "PrincessTomatoCell", "MainHall", "MinistersChamber", "CastleBasement"],
+      "achievement_ids": [98081, 98082, 657646, 98083, 98084, 98085, 98086, 98087, 98088, 657647, 98089, 98090],
+      "fact_ids": ["gf1-7-4", "gf1-8-1", "gf1-8-2", "gf1-8-3", "gf1-8-4", "gf1-8-5", "gf1-9-1", "gf1-9-2", "gf1-9-3", "gf1-9-4", "gf1-9-5", "gf1-10-4", "sw1-28-1", "sw1-28-2", "sw1-28-3", "sw1-28-4", "sw1-28-5", "sw1-28-6", "sw1-29-1", "sw1-29-2", "sw1-29-3", "sw1-29-4", "sw1-29-5", "neo1-5-1", "ra-comments-1-3", "ra-comments-1-11", "ra-comments-4-3", "ra-comments-4-4", "ra-comments-5-3", "ra-comments-5-4", "ra-comments-52-1", "ra-comments-56-1", "ra-comments-58-1", "ra-comments-58-2", "ra-comments-59-1", "ra-comments-59-3", "ra-comments-60-3", "ra-comments-61-2", "ra-comments-63-1", "ra-comments-63-2", "ra-comments-63-3", "ra-comments-63-4", "ra-comments-63-9", "ra-comments-63-10", "ra-comments-63-13"],
+      "notes": "In the hallway, move to the Near Right door and talk to Percy (Melon's Secret Castle). Defeat Mama Monster in the maze, collect all 12 Chapter 8 items, and note the Chapter 8 password before Minister Pumpkin. Beat Minister Pumpkin without losing a point with Paper, Paper, Rock, Scissors, Rock, Scissors, Scissors, Paper (inputs Right, Right, Up, Left, Up, Left, Left, Right): this one fight earns both Squashing the Monarchy and Pumpkin Chunkin Contest, and a loss is a game over."
     },
     {
       "n": 9,
+      "game_chapter": 9,
       "title": "Courtyard Climax & Salad Kingdom Liberation",
-      "areas": [
-        "CastleCourtyard"
-      ],
-      "achievement_ids": [
-        98091,
-        98092
-      ],
-      "fact_ids": [
-        "gf1-9-6",
-        "sw1-32-1",
-        "ra-comments-107-1"
-      ],
-      "notes": "Defeat Junior Pumpkin with Nut Bomb and win game without passwords for One-Course Veggie Tale."
+      "areas": ["Level9", "CastleCourtyard"],
+      "achievement_ids": [98091],
+      "fact_ids": ["gf1-9-6", "sw1-32-1", "neo1-23-1", "neo1-23-2", "neo2-18-5", "neo2-5-7", "ra-comments-64-2"],
+      "notes": "Defeat Junior Pumpkin in Finger Wars (losing here is not a game over), then use the caterpillar on him to end the game."
+    },
+    {
+      "n": 10,
+      "title": "Post-Game: Finger Wars Endless Mode and Password Clean-Up",
+      "areas": ["FingerWarsEndless"],
+      "achievement_ids": [657648],
+      "fact_ids": ["ra-comments-65-1", "ra-comments-1-2", "ra-comments-4-1", "ra-comments-4-5", "ra-comments-16-20", "ra-comments-30-1", "ra-comments-30-2", "ra-comments-34-4"],
+      "notes": "After the ending, enter the password GG62 and win 5 Finger Wars battles in a row in the endless mode for Salad Shooter. Optional clean-up, only for chapter achievements that did not pop in the main run: replay that chapter from the password you wrote down at its start (Saladoria's Cornucopia: Chapter 2; Penitentiary Produce: Chapter 3; With No Intent to Ferment: Chapter 4 from M F H M 6 K K M N K 3; Quit Your Wining...: Chapter 5 from Z % H F B C G J J P J 5 D T 6). If the juice passwords do not work, the juice achievements need a new game up to Chapter 5 without buying any juice."
     }
+  ],
+  "unverifiable_achievement_ids": [],
+  "open_questions": [
+    { "question": "Does Penitentiary Produce depend on Chapter 2 items or on skipping the juices?", "guidance": "Commenters disagree: some say it only popped after a full Chapter 2 bag, one says it may fail for players going for the juice achievements, others got it without a full bag after an update. Play the main route normally (full Chapter 2 bag, every Chapter 3 item); if it does not pop, replay Chapter 3 from its password after the ending.", "chapters": [2, 3, 10] },
+    { "question": "Does E.P. need 7 or 8 pieces of gold for The Cost of Higher Vegetation?", "guidance": "Commenters report both. Carry all 3 maze pieces and all 5 cave pieces into Chapter 7, add the Old Lady's piece, and give E.P. every piece one at a time.", "chapters": [4, 6, 7] },
+    { "question": "Can a chapter password restore the two juice achievements?", "guidance": "Buying the juices for Saladoria's Cornucopia stops Mr. Leek giving his Grape Juice, and Grapy is reported to refuse when you bought Clover Juice (another commenter says he still rewards bought Grape Juice). One commenter says passwords do not restore these two achievements; others posted a no-Grape-Juice Chapter 4 password and a grape-juice-only Chapter 5 password. Start Chapter 4 from the Chapter 4 password; if Quit Your Wining... does not pop, replay Chapter 5 from its password; if the passwords fail, play a new game to Chapter 5 without buying any juice.", "chapters": [2, 3, 4, 5, 10] },
+    { "question": "Does Needy for Nutrients need the bread and juice given, or only bought?", "guidance": "Some players got it just for buying them. Buy both and give them to Yam and Asparagus.", "chapters": [7] }
   ]
 }

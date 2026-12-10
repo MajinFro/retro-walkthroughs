@@ -1,0 +1,44 @@
+{
+  "1": [
+    "WARNING: ch#:#: no factual overlap with cited facts \"\""
+  ],
+  "2": [
+    "WARNING: ch#:#: no factual overlap with cited facts \"\""
+  ],
+  "4": [
+    "WARNING: ch#:#: no factual overlap with cited facts \"\"",
+    "WARNING: ch#:#: directions check: The quotes cut off after 'turn right and MOVE' and never state going forward once.",
+    "WARNING: ch#:#: directions check: No quote states turning left twice and going forward once, as the quotes cut off earlier in the maze.",
+    "WARNING: ch#:#: directions check: No quote states turning left and going forward twice, as the quotes cut off earlier in the maze.",
+    "WARNING: ch#:#: directions check: No quote states turning left and going forward three times, as the quotes cut off earlier in the maze.",
+    "WARNING: ch#:#: directions check: No quote states turning right and going forward two times, as the quotes cut off earlier in the maze.",
+    "WARNING: ch#:#: directions check: No quote states turning left and going forward three times to reach the Entrance \"\", as the quotes cut off earlier in the maze.",
+    "WARNING: ch#:#: uncited statement: \"\"",
+    "WARNING: ch#: # \"\" callout\"\" but the roadmap lists # for this chapter"
+  ],
+  "5": [],
+  "6": [
+    "WARNING: ch#:#: no factual overlap with cited facts \"\"",
+    "WARNING: ch#:#: directions check: Neither quote states moving forward five times after turning right once again or reaching the Dice-O-Matic Entrance, as both quotes cut off before those details.",
+    "WARNING: ch#:#: directions check: The quotes do not state to turn left and move forward once \"\".",
+    "WARNING: ch#: # \"\" callout\"\" but the roadmap lists # for this chapter"
+  ],
+  "7": [
+    "WARNING: ch#:#: no factual overlap with cited facts \"\""
+  ],
+  "8": [
+    "WARNING: ch#:#: no factual overlap with cited facts \"\"",
+    "WARNING: ch#:#: directions check: No quote states that the Near Right door in the hallway is the lower-right door of the First Hall or mentions Percy's gaming exploits.",
+    "WARNING: ch#:#: directions check: The quotes cut off after 'turn left' and do not state moving forward twice, the First Hole, or the voice asking about the Baby Monster.",
+    "WARNING: ch#:#: directions check: No quote states turning right and moving forward six times to the Second Hole or what it says.",
+    "WARNING: ch#:#: directions check: No quote states turning right, moving eight screens forward, turning right, and moving forward three times to the Third Hole or what it tells you.",
+    "WARNING: ch#:#: directions check: No quote states turning left, moving forward six times, turning left, and moving forward seven times.",
+    "WARNING: ch#: # \"\" callout\"\" but the roadmap lists # for this chapter"
+  ],
+  "9": [
+    "WARNING: ch#:#: no factual overlap with cited facts \"\""
+  ],
+  "overview": [
+    "WARNING: overview:#: no factual overlap with cited facts \"\""
+  ]
+}

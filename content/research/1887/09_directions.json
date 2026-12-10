@@ -1,0 +1,104 @@
+{
+  "generated_at": "2026-12-10T01:12:33.982Z",
+  "chapters": {
+    "1": {
+      "hash": "87b6a5d27b0a",
+      "findings": []
+    },
+    "2": {
+      "hash": "8e203f6f878d",
+      "findings": []
+    },
+    "4": {
+      "hash": "e4b1481a3455",
+      "findings": [
+        {
+          "line": 151,
+          "text": "42. **MOVE** → Turn right and go forward once",
+          "issue": "The quotes are truncated at 'turn right and MOVE forwar' and do not state the step count 'once'."
+        },
+        {
+          "line": 156,
+          "text": "44. **MOVE** → Turn left twice and go forward once",
+          "issue": "None of the quotes state the route action to turn left twice and go forward once."
+        },
+        {
+          "line": 157,
+          "text": "45. **MOVE** → Turn left and go forward twice",
+          "issue": "None of the quotes state the route action to turn left and go forward twice."
+        },
+        {
+          "line": 158,
+          "text": "46. **MOVE** → Turn left and go forward three times",
+          "issue": "None of the quotes state the route action to turn left and go forward three times."
+        },
+        {
+          "line": 159,
+          "text": "47. **MOVE** → Turn right and go forward two times",
+          "issue": "None of the quotes state the route action to turn right and go forward two times."
+        },
+        {
+          "line": 160,
+          "text": "48. **MOVE** → Turn left and go forward three times to reach the Entrance, a scary tree",
+          "issue": "None of the quotes state turning left and going forward three times or reaching the Entrance, a scary tree."
+        }
+      ]
+    },
+    "5": {
+      "hash": "c9e3a6090f16",
+      "findings": []
+    },
+    "6": {
+      "hash": "86cd467224e3",
+      "findings": [
+        {
+          "line": 244,
+          "text": "84. Turn right and MOVE forward five times, then turn right once again and MOVE forward five times to reach the Dice-O-M",
+          "issue": "The quotes are truncated before stating the second step count of five times or the destination Dice-O-Matic Entrance."
+        },
+        {
+          "line": 228,
+          "text": "75. Turn left, MOVE forward seven more times, turn left, then MOVE forward once and **TAKE** the gold (✅ Gold 5/5)",
+          "issue": "The quotes end at 'turn left, MOVE forward seven mo' and do not state the added actions to turn left, move forward once, and take the gold."
+        }
+      ]
+    },
+    "7": {
+      "hash": "d9d6742c4d23",
+      "findings": []
+    },
+    "8": {
+      "hash": "bcdfa7a4d19b",
+      "findings": [
+        {
+          "line": 272,
+          "text": "78. **MOVE** → from the Baby Monster: turn right twice, forward eight times, turn right, forward three times, turn left,",
+          "issue": "The quotes cut off after 'turn left' and do not state moving forward twice to reach the First Hole."
+        },
+        {
+          "line": 273,
+          "text": "79. **MOVE** → turn right, forward six times to the **Second Hole**, which says you are on the right track",
+          "issue": "No quote states turning right and moving forward six times to reach the Second Hole."
+        },
+        {
+          "line": 274,
+          "text": "80. **MOVE** → turn right, move eight screens forward, turn right, forward three times to the **Third Hole**, which tell",
+          "issue": "No quote states turning right, moving eight screens forward, turning right, and moving forward three times to reach the Third Hole."
+        },
+        {
+          "line": 281,
+          "text": "81. **MOVE** → turn left, forward six times, turn left, forward seven times",
+          "issue": "No quote states turning left, moving forward six times, turning left, and moving forward seven times."
+        }
+      ]
+    },
+    "9": {
+      "hash": "2d4082b5423f",
+      "findings": []
+    },
+    "10": {
+      "hash": "7e51d5fcf7cd",
+      "findings": []
+    }
+  }
+}

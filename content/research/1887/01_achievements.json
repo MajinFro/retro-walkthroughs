@@ -14,11 +14,12 @@
       "description": "Use a peculiarly-named command before meeting the character it belongs to",
       "points": 1,
       "trueRatio": 1,
-      "badgeName": "107562",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107562.png",
+      "badgeName": "750162",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750162.png",
       "type": "missable",
-      "displayOrder": 0,
-      "numAwarded": 1540
+      "displayOrder": 1,
+      "numAwarded": 1583,
+      "dateCreated": "2020-02-09 15:37:51"
     },
     {
       "id": 98042,
@@ -26,23 +27,25 @@
       "description": "Meet Percy, the baby persimmon",
       "points": 2,
       "trueRatio": 2,
-      "badgeName": "106583",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106583.png",
+      "badgeName": "750163",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750163.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 1839
+      "displayOrder": 2,
+      "numAwarded": 1889,
+      "dateCreated": "2020-02-09 15:37:56"
     },
     {
-      "id": 98043,
-      "title": "Harvesting Spinach Heights",
-      "description": "Collect every item in Chapter 1",
-      "points": 5,
-      "trueRatio": 7,
-      "badgeName": "106582",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106582.png",
-      "type": "missable",
-      "displayOrder": 0,
-      "numAwarded": 863
+      "id": 657641,
+      "title": "Flowers for a Pink Lady",
+      "description": "Turn the Apple Statue in the Shrine red before entering Saladoria",
+      "points": 3,
+      "trueRatio": 61,
+      "badgeName": "750213",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750213.png",
+      "type": null,
+      "displayOrder": 3,
+      "numAwarded": 36,
+      "dateCreated": "2026-12-03 03:38:26"
     },
     {
       "id": 98044,
@@ -50,35 +53,51 @@
       "description": "Arrive at Saladoria and complete Chapter 1",
       "points": 5,
       "trueRatio": 5,
-      "badgeName": "106581",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106581.png",
+      "badgeName": "750165",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750165.png",
       "type": "progression",
-      "displayOrder": 0,
-      "numAwarded": 1617
+      "displayOrder": 4,
+      "numAwarded": 1670,
+      "dateCreated": "2020-02-09 15:38:11"
+    },
+    {
+      "id": 98043,
+      "title": "Harvesting Spinach Heights",
+      "description": "Collect every item in Chapter 1",
+      "points": 5,
+      "trueRatio": 7,
+      "badgeName": "750164",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750164.png",
+      "type": "missable",
+      "displayOrder": 5,
+      "numAwarded": 894,
+      "dateCreated": "2020-02-09 15:38:05"
     },
     {
       "id": 98045,
       "title": "Penny-Pinching Pavlova",
-      "description": "Receive a coin from an Octoberry on the main street of Saladoria",
+      "description": "Receive a coin from an Octoberry on the main street of Saladoria or Sopville",
       "points": 2,
       "trueRatio": 2,
-      "badgeName": "106647",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106647.png",
+      "badgeName": "750166",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750166.png",
       "type": "missable",
-      "displayOrder": 0,
-      "numAwarded": 1149
+      "displayOrder": 6,
+      "numAwarded": 1212,
+      "dateCreated": "2020-02-09 15:38:20"
     },
     {
       "id": 98046,
       "title": "The Lost Mujdei Minister",
-      "description": "Meet the Garlic Wanderer at Orange Park",
+      "description": "Meet the Soursop Wanderer at Orange Park",
       "points": 2,
       "trueRatio": 2,
-      "badgeName": "106678",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106678.png",
+      "badgeName": "750167",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750167.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 1392
+      "displayOrder": 7,
+      "numAwarded": 1411,
+      "dateCreated": "2020-02-09 15:38:24"
     },
     {
       "id": 98047,
@@ -86,11 +105,12 @@
       "description": "Receive aspirin from Mr. Fig at the pharmacy",
       "points": 3,
       "trueRatio": 3,
-      "badgeName": "106679",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106679.png",
+      "badgeName": "750168",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750168.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 1387
+      "displayOrder": 8,
+      "numAwarded": 1403,
+      "dateCreated": "2020-02-09 15:38:28"
     },
     {
       "id": 98048,
@@ -98,23 +118,12 @@
       "description": "Enter the Saladoria bookshop",
       "points": 3,
       "trueRatio": 3,
-      "badgeName": "106680",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106680.png",
+      "badgeName": "750169",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750169.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 1383
-    },
-    {
-      "id": 98049,
-      "title": "Saladoria's Cornucopia",
-      "description": "Collect every item in Chapter 2",
-      "points": 10,
-      "trueRatio": 20,
-      "badgeName": "106682",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106682.png",
-      "type": "missable",
-      "displayOrder": 0,
-      "numAwarded": 491
+      "displayOrder": 9,
+      "numAwarded": 1398,
+      "dateCreated": "2020-02-09 15:38:33"
     },
     {
       "id": 98050,
@@ -122,11 +131,25 @@
       "description": "Get kidnapped by the Farmies and complete Chapter 2",
       "points": 10,
       "trueRatio": 11,
-      "badgeName": "106681",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106681.png",
+      "badgeName": "750171",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750171.png",
       "type": "progression",
-      "displayOrder": 0,
-      "numAwarded": 1358
+      "displayOrder": 10,
+      "numAwarded": 1372,
+      "dateCreated": "2020-02-09 15:38:50"
+    },
+    {
+      "id": 98049,
+      "title": "Saladoria's Cornucopia",
+      "description": "Collect every item in Chapter 2",
+      "points": 10,
+      "trueRatio": 20,
+      "badgeName": "750170",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750170.png",
+      "type": "missable",
+      "displayOrder": 11,
+      "numAwarded": 499,
+      "dateCreated": "2020-02-09 15:38:46"
     },
     {
       "id": 98051,
@@ -134,11 +157,12 @@
       "description": "Escape from the holding cell and be brought to the interrogation room",
       "points": 2,
       "trueRatio": 2,
-      "badgeName": "106683",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106683.png",
+      "badgeName": "750172",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750172.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 1345
+      "displayOrder": 12,
+      "numAwarded": 1357,
+      "dateCreated": "2020-02-09 15:38:55"
     },
     {
       "id": 98052,
@@ -146,11 +170,12 @@
       "description": "Escape from Sgt. Pepper's torture room",
       "points": 2,
       "trueRatio": 2,
-      "badgeName": "106686",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106686.png",
+      "badgeName": "750173",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750173.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 1344
+      "displayOrder": 13,
+      "numAwarded": 1356,
+      "dateCreated": "2020-02-09 15:39:00"
     },
     {
       "id": 98053,
@@ -158,23 +183,12 @@
       "description": "Trigger the alarm outside of the jail cell",
       "points": 3,
       "trueRatio": 4,
-      "badgeName": "106687",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106687.png",
+      "badgeName": "750174",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750174.png",
       "type": "missable",
-      "displayOrder": 0,
-      "numAwarded": 694
-    },
-    {
-      "id": 98054,
-      "title": "Penitentiary Produce",
-      "description": "Collect every item in Chapter 3",
-      "points": 10,
-      "trueRatio": 13,
-      "badgeName": "106691",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106691.png",
-      "type": "missable",
-      "displayOrder": 0,
-      "numAwarded": 914
+      "displayOrder": 14,
+      "numAwarded": 703,
+      "dateCreated": "2020-02-09 15:39:05"
     },
     {
       "id": 98055,
@@ -182,11 +196,25 @@
       "description": "Escape from the police station and complete Chapter 3",
       "points": 10,
       "trueRatio": 11,
-      "badgeName": "106688",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106688.png",
+      "badgeName": "750176",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750176.png",
       "type": "progression",
-      "displayOrder": 0,
-      "numAwarded": 1350
+      "displayOrder": 15,
+      "numAwarded": 1362,
+      "dateCreated": "2020-02-09 15:39:21"
+    },
+    {
+      "id": 98054,
+      "title": "Penitentiary Produce",
+      "description": "Collect every item in Chapter 3",
+      "points": 10,
+      "trueRatio": 13,
+      "badgeName": "750175",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750175.png",
+      "type": "missable",
+      "displayOrder": 16,
+      "numAwarded": 928,
+      "dateCreated": "2020-02-09 15:39:16"
     },
     {
       "id": 98056,
@@ -194,11 +222,12 @@
       "description": "Learn some important info by helping out a friendly mole",
       "points": 3,
       "trueRatio": 3,
-      "badgeName": "106694",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106694.png",
+      "badgeName": "750177",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750177.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 1344
+      "displayOrder": 17,
+      "numAwarded": 1358,
+      "dateCreated": "2020-02-09 15:39:25"
     },
     {
       "id": 98057,
@@ -206,11 +235,12 @@
       "description": "Cross the river towards Parsley Forest",
       "points": 3,
       "trueRatio": 3,
-      "badgeName": "106696",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106696.png",
+      "badgeName": "750178",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750178.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 1342
+      "displayOrder": 18,
+      "numAwarded": 1356,
+      "dateCreated": "2020-02-09 15:39:33"
     },
     {
       "id": 98058,
@@ -218,35 +248,25 @@
       "description": "Win the Finger Wars battle against the Farmie",
       "points": 3,
       "trueRatio": 3,
-      "badgeName": "106702",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106702.png",
+      "badgeName": "750179",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750179.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 1340
+      "displayOrder": 19,
+      "numAwarded": 1354,
+      "dateCreated": "2020-02-09 15:39:38"
     },
     {
       "id": 98059,
       "title": "Natural-Grown Fighter",
-      "description": "Win the Finger Wars battle against the Farmie without making any mistakes",
+      "description": "Win the Finger Wars battle against the Farmie without losing a point",
       "points": 3,
       "trueRatio": 3,
-      "badgeName": "106703",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106703.png",
+      "badgeName": "750180",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750180.png",
       "type": "missable",
-      "displayOrder": 0,
-      "numAwarded": 1142
-    },
-    {
-      "id": 98060,
-      "title": "The Roots of the Operation",
-      "description": "Head for the Resistance base and complete Chapter 4",
-      "points": 10,
-      "trueRatio": 11,
-      "badgeName": "106929",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106929.png",
-      "type": "progression",
-      "displayOrder": 0,
-      "numAwarded": 1332
+      "displayOrder": 20,
+      "numAwarded": 1149,
+      "dateCreated": "2020-02-09 15:39:44"
     },
     {
       "id": 98061,
@@ -254,11 +274,12 @@
       "description": "Collect every item in Parsley Forest",
       "points": 5,
       "trueRatio": 6,
-      "badgeName": "106932",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106932.png",
+      "badgeName": "750182",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750182.png",
       "type": "missable",
-      "displayOrder": 0,
-      "numAwarded": 965
+      "displayOrder": 21,
+      "numAwarded": 979,
+      "dateCreated": "2020-02-09 15:40:40"
     },
     {
       "id": 98062,
@@ -266,23 +287,25 @@
       "description": "Win the Finger Wars battle against Saladron",
       "points": 3,
       "trueRatio": 3,
-      "badgeName": "106909",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106909.png",
+      "badgeName": "750183",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750183.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 1339
+      "displayOrder": 22,
+      "numAwarded": 1353,
+      "dateCreated": "2020-02-09 15:40:46"
     },
     {
       "id": 98063,
       "title": "Dressed for Success",
-      "description": "Win the Finger Wars battle against Saladron without making any mistakes",
+      "description": "Win the Finger Wars battle against Saladron without losing a point",
       "points": 3,
       "trueRatio": 3,
-      "badgeName": "106908",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106908.png",
+      "badgeName": "750184",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750184.png",
       "type": "missable",
-      "displayOrder": 0,
-      "numAwarded": 1235
+      "displayOrder": 23,
+      "numAwarded": 1249,
+      "dateCreated": "2020-02-09 15:40:50"
     },
     {
       "id": 98064,
@@ -290,11 +313,25 @@
       "description": "Receive the Grape Juice from Mr. Leek",
       "points": 3,
       "trueRatio": 4,
-      "badgeName": "106934",
-      "badgeUrl": "https://media.retroachievements.org/Badge/106934.png",
+      "badgeName": "750185",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750185.png",
       "type": "missable",
-      "displayOrder": 0,
-      "numAwarded": 690
+      "displayOrder": 24,
+      "numAwarded": 697,
+      "dateCreated": "2020-02-09 15:40:55"
+    },
+    {
+      "id": 98060,
+      "title": "The Roots of the Operation",
+      "description": "Head for the Resistance base and complete Chapter 4",
+      "points": 10,
+      "trueRatio": 11,
+      "badgeName": "750181",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750181.png",
+      "type": "progression",
+      "displayOrder": 25,
+      "numAwarded": 1346,
+      "dateCreated": "2020-02-09 15:40:36"
     },
     {
       "id": 98065,
@@ -302,11 +339,25 @@
       "description": "Receive the Crest of the Resistance from General Cantaloupe",
       "points": 3,
       "trueRatio": 6,
-      "badgeName": "107028",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107028.png",
+      "badgeName": "750186",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750186.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 492
+      "displayOrder": 26,
+      "numAwarded": 501,
+      "dateCreated": "2020-02-09 15:40:59"
+    },
+    {
+      "id": 657642,
+      "title": "Crop Gun",
+      "description": "Find the hidden photo in Lisa's room",
+      "points": 2,
+      "trueRatio": 71,
+      "badgeName": "750214",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750214.png",
+      "type": null,
+      "displayOrder": 27,
+      "numAwarded": 21,
+      "dateCreated": "2026-12-03 03:38:27"
     },
     {
       "id": 98066,
@@ -314,11 +365,12 @@
       "description": "Receive the Clover Juice from Grapy",
       "points": 3,
       "trueRatio": 6,
-      "badgeName": "107526",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107526.png",
+      "badgeName": "750187",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750187.png",
       "type": "missable",
-      "displayOrder": 0,
-      "numAwarded": 432
+      "displayOrder": 28,
+      "numAwarded": 441,
+      "dateCreated": "2020-02-09 15:41:03"
     },
     {
       "id": 98067,
@@ -326,23 +378,38 @@
       "description": "Equip yourself with the Nut Bomb and the Black Bean in the Arms Room",
       "points": 3,
       "trueRatio": 6,
-      "badgeName": "107030",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107030.png",
+      "badgeName": "750188",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750188.png",
       "type": "missable",
-      "displayOrder": 0,
-      "numAwarded": 443
+      "displayOrder": 29,
+      "numAwarded": 454,
+      "dateCreated": "2020-02-09 15:41:07"
     },
     {
       "id": 98068,
       "title": "Silage Settlement",
       "description": "Head off to Peanut Village and complete Chapter 5",
       "points": 10,
-      "trueRatio": 20,
-      "badgeName": "107035",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107035.png",
+      "trueRatio": 21,
+      "badgeName": "750189",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750189.png",
       "type": "progression",
-      "displayOrder": 0,
-      "numAwarded": 486
+      "displayOrder": 30,
+      "numAwarded": 495,
+      "dateCreated": "2020-02-09 15:41:13"
+    },
+    {
+      "id": 657643,
+      "title": "Express Root",
+      "description": "Find the shortcut from the Carrot Hermit's Hut back to Carrot Plateau",
+      "points": 2,
+      "trueRatio": 71,
+      "badgeName": "750215",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750215.png",
+      "type": null,
+      "displayOrder": 31,
+      "numAwarded": 22,
+      "dateCreated": "2026-12-03 03:38:27"
     },
     {
       "id": 98069,
@@ -350,11 +417,12 @@
       "description": "Enter Bananda's cave",
       "points": 3,
       "trueRatio": 6,
-      "badgeName": "107167",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107167.png",
+      "badgeName": "750190",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750190.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 466
+      "displayOrder": 32,
+      "numAwarded": 475,
+      "dateCreated": "2020-02-09 15:41:18"
     },
     {
       "id": 98070,
@@ -362,11 +430,12 @@
       "description": "Win the... \"battle\" against Bananda",
       "points": 2,
       "trueRatio": 4,
-      "badgeName": "107168",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107168.png",
+      "badgeName": "750191",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750191.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 465
+      "displayOrder": 33,
+      "numAwarded": 474,
+      "dateCreated": "2020-02-09 15:42:32"
     },
     {
       "id": 98071,
@@ -374,11 +443,12 @@
       "description": "Collect every coin in Bananda's cave",
       "points": 5,
       "trueRatio": 11,
-      "badgeName": "107171",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107171.png",
+      "badgeName": "750192",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750192.png",
       "type": "missable",
-      "displayOrder": 0,
-      "numAwarded": 431
+      "displayOrder": 34,
+      "numAwarded": 440,
+      "dateCreated": "2020-02-09 15:42:38"
     },
     {
       "id": 98072,
@@ -386,11 +456,12 @@
       "description": "Receive the battery from the Peanut Village chief for rescuing Nutty",
       "points": 2,
       "trueRatio": 4,
-      "badgeName": "107169",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107169.png",
+      "badgeName": "750193",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750193.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 463
+      "displayOrder": 35,
+      "numAwarded": 472,
+      "dateCreated": "2020-02-09 15:42:42"
     },
     {
       "id": 98073,
@@ -398,23 +469,25 @@
       "description": "Decipher the text on the Hudson Bee statue in Peanut Park",
       "points": 2,
       "trueRatio": 4,
-      "badgeName": "107170",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107170.png",
+      "badgeName": "750194",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750194.png",
       "type": "missable",
-      "displayOrder": 0,
-      "numAwarded": 447
+      "displayOrder": 36,
+      "numAwarded": 456,
+      "dateCreated": "2020-02-09 15:42:46"
     },
     {
       "id": 98074,
       "title": "Get in the Robot, Percy!",
-      "description": "Unlock the door to the Dice-O-Matic",
+      "description": "Unlock the door and enter the Dice-O-Matic",
       "points": 2,
       "trueRatio": 4,
-      "badgeName": "107172",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107172.png",
+      "badgeName": "750195",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750195.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 462
+      "displayOrder": 37,
+      "numAwarded": 471,
+      "dateCreated": "2020-02-09 15:42:50"
     },
     {
       "id": 98075,
@@ -422,23 +495,25 @@
       "description": "Defeat the War Melon Army and Minister Pumpkin's Dice-O-Matic",
       "points": 5,
       "trueRatio": 10,
-      "badgeName": "107178",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107178.png",
+      "badgeName": "750196",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750196.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 461
+      "displayOrder": 38,
+      "numAwarded": 470,
+      "dateCreated": "2020-02-09 15:42:54"
     },
     {
-      "id": 98076,
-      "title": "Picking a Peanut Peck",
-      "description": "Collect every item in Chapter 6",
+      "id": 657644,
+      "title": "Once the Big Yam Is Mass Produced...",
+      "description": "Win the Finger Wars battles against all of the Dice-O-Matics without losing a point",
       "points": 5,
-      "trueRatio": 10,
-      "badgeName": "107181",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107181.png",
+      "trueRatio": 187,
+      "badgeName": "750216",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750216.png",
       "type": "missable",
-      "displayOrder": 0,
-      "numAwarded": 457
+      "displayOrder": 39,
+      "numAwarded": 20,
+      "dateCreated": "2026-12-03 03:38:28"
     },
     {
       "id": 98077,
@@ -446,35 +521,25 @@
       "description": "Arrive at Sopville and complete Chapter 6",
       "points": 10,
       "trueRatio": 21,
-      "badgeName": "107180",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107180.png",
+      "badgeName": "750198",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750198.png",
       "type": "progression",
-      "displayOrder": 0,
-      "numAwarded": 458
+      "displayOrder": 40,
+      "numAwarded": 467,
+      "dateCreated": "2020-02-09 15:43:09"
     },
     {
-      "id": 98078,
-      "title": "A Fistful of Lettuce",
-      "description": "Collect every item in Chapter 7",
+      "id": 98076,
+      "title": "Picking a Peanut Peck",
+      "description": "Collect every item in Chapter 6",
       "points": 5,
-      "trueRatio": 11,
-      "badgeName": "107563",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107563.png",
+      "trueRatio": 10,
+      "badgeName": "750197",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750197.png",
       "type": "missable",
-      "displayOrder": 0,
-      "numAwarded": 396
-    },
-    {
-      "id": 98079,
-      "title": "Right of Passage",
-      "description": "Arrive at the secret entrance and complete Chapter 7",
-      "points": 10,
-      "trueRatio": 22,
-      "badgeName": "107279",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107279.png",
-      "type": "progression",
-      "displayOrder": 0,
-      "numAwarded": 445
+      "displayOrder": 41,
+      "numAwarded": 466,
+      "dateCreated": "2020-02-09 15:43:04"
     },
     {
       "id": 98080,
@@ -482,11 +547,64 @@
       "description": "Give the bread to Yam and the juice to Asparagus on the main street of Sopville",
       "points": 5,
       "trueRatio": 13,
-      "badgeName": "107281",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107281.png",
+      "badgeName": "750201",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750201.png",
       "type": "missable",
-      "displayOrder": 0,
-      "numAwarded": 348
+      "displayOrder": 42,
+      "numAwarded": 359,
+      "dateCreated": "2020-02-09 15:43:40"
+    },
+    {
+      "id": 657645,
+      "title": "The Cost of Higher Vegetation",
+      "description": "Give E.P. enough gold to afford college",
+      "points": 2,
+      "trueRatio": 75,
+      "badgeName": "750217",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750217.png",
+      "type": null,
+      "displayOrder": 43,
+      "numAwarded": 20,
+      "dateCreated": "2026-12-03 03:38:28"
+    },
+    {
+      "id": 98079,
+      "title": "Right of Passage",
+      "description": "Arrive at the secret entrance and complete Chapter 7",
+      "points": 10,
+      "trueRatio": 22,
+      "badgeName": "750200",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750200.png",
+      "type": "progression",
+      "displayOrder": 44,
+      "numAwarded": 456,
+      "dateCreated": "2020-02-09 15:43:24"
+    },
+    {
+      "id": 98078,
+      "title": "A Fistful of Lettuce",
+      "description": "Collect every item in Chapter 7",
+      "points": 5,
+      "trueRatio": 11,
+      "badgeName": "750199",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750199.png",
+      "type": "missable",
+      "displayOrder": 45,
+      "numAwarded": 406,
+      "dateCreated": "2020-02-09 15:43:19"
+    },
+    {
+      "id": 657646,
+      "title": "Melon's Secret Castle",
+      "description": "Hear about Percy's gaming exploits",
+      "points": 1,
+      "trueRatio": 35,
+      "badgeName": "750218",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750218.png",
+      "type": null,
+      "displayOrder": 46,
+      "numAwarded": 21,
+      "dateCreated": "2026-12-03 03:38:29"
     },
     {
       "id": 98081,
@@ -494,11 +612,12 @@
       "description": "Save Percy from drowning in the garden pool",
       "points": 3,
       "trueRatio": 6,
-      "badgeName": "107525",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107525.png",
+      "badgeName": "750202",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750202.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 441
+      "displayOrder": 47,
+      "numAwarded": 452,
+      "dateCreated": "2020-02-09 15:43:44"
     },
     {
       "id": 98082,
@@ -506,11 +625,12 @@
       "description": "Subdue the guard in the castle's rear hallway",
       "points": 3,
       "trueRatio": 6,
-      "badgeName": "107524",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107524.png",
+      "badgeName": "750203",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750203.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 441
+      "displayOrder": 48,
+      "numAwarded": 452,
+      "dateCreated": "2020-02-09 15:43:48"
     },
     {
       "id": 98083,
@@ -518,11 +638,12 @@
       "description": "Meet the real Princess Tomato, in the flesh",
       "points": 3,
       "trueRatio": 6,
-      "badgeName": "107527",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107527.png",
+      "badgeName": "750204",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750204.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 440
+      "displayOrder": 49,
+      "numAwarded": 451,
+      "dateCreated": "2020-02-09 15:43:52"
     },
     {
       "id": 98084,
@@ -530,11 +651,12 @@
       "description": "Win a Finger Wars battle against the guard and enter Minister Pumpkin's chamber",
       "points": 3,
       "trueRatio": 6,
-      "badgeName": "107528",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107528.png",
+      "badgeName": "750205",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750205.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 440
+      "displayOrder": 50,
+      "numAwarded": 451,
+      "dateCreated": "2020-02-09 15:43:56"
     },
     {
       "id": 98085,
@@ -542,11 +664,12 @@
       "description": "Say hello to the Baby Monster",
       "points": 3,
       "trueRatio": 6,
-      "badgeName": "107553",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107553.png",
+      "badgeName": "750206",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750206.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 436
+      "displayOrder": 51,
+      "numAwarded": 448,
+      "dateCreated": "2020-02-09 15:44:00"
     },
     {
       "id": 98086,
@@ -554,11 +677,12 @@
       "description": "Win a Finger Wars battle against the Mama Monster",
       "points": 3,
       "trueRatio": 7,
-      "badgeName": "107554",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107554.png",
+      "badgeName": "750207",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750207.png",
       "type": "missable",
-      "displayOrder": 0,
-      "numAwarded": 394
+      "displayOrder": 52,
+      "numAwarded": 405,
+      "dateCreated": "2020-02-09 15:44:05"
     },
     {
       "id": 98087,
@@ -566,11 +690,12 @@
       "description": "Win the Finger Wars battle against the Papa Monster",
       "points": 3,
       "trueRatio": 6,
-      "badgeName": "107555",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107555.png",
+      "badgeName": "750208",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750208.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 438
+      "displayOrder": 53,
+      "numAwarded": 450,
+      "dateCreated": "2020-02-09 15:44:09"
     },
     {
       "id": 98088,
@@ -578,23 +703,25 @@
       "description": "Win the Finger Wars battle against Minister Pumpkin",
       "points": 3,
       "trueRatio": 7,
-      "badgeName": "107556",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107556.png",
+      "badgeName": "750209",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750209.png",
       "type": null,
-      "displayOrder": 0,
-      "numAwarded": 416
+      "displayOrder": 54,
+      "numAwarded": 428,
+      "dateCreated": "2020-02-09 15:44:19"
     },
     {
-      "id": 98089,
-      "title": "Grand Hall's Heaping Helpings",
-      "description": "Collect every item in Chapter 8",
-      "points": 5,
-      "trueRatio": 11,
-      "badgeName": "107564",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107564.png",
-      "type": "missable",
-      "displayOrder": 0,
-      "numAwarded": 403
+      "id": 657647,
+      "title": "Pumpkin Chunkin Contest",
+      "description": "Win the Finger Wars battle against Minster Pumpkin without losing a point",
+      "points": 10,
+      "trueRatio": 375,
+      "badgeName": "750219",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750219.png",
+      "type": null,
+      "displayOrder": 55,
+      "numAwarded": 20,
+      "dateCreated": "2026-12-03 03:38:29"
     },
     {
       "id": 98090,
@@ -602,11 +729,25 @@
       "description": "Escape from Minister Pumpkin's castle and complete Chapter 8",
       "points": 10,
       "trueRatio": 23,
-      "badgeName": "107557",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107557.png",
+      "badgeName": "750211",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750211.png",
       "type": "progression",
-      "displayOrder": 0,
-      "numAwarded": 417
+      "displayOrder": 56,
+      "numAwarded": 429,
+      "dateCreated": "2020-02-09 15:44:28"
+    },
+    {
+      "id": 98089,
+      "title": "Grand Hall's Heaping Helpings",
+      "description": "Collect every item in Chapter 8",
+      "points": 5,
+      "trueRatio": 11,
+      "badgeName": "750210",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750210.png",
+      "type": "missable",
+      "displayOrder": 57,
+      "numAwarded": 415,
+      "dateCreated": "2020-02-09 15:44:24"
     },
     {
       "id": 98091,
@@ -614,23 +755,25 @@
       "description": "Defeat Junior Pumpkin and restore order to the Salad Kingdom once and for all!",
       "points": 10,
       "trueRatio": 23,
-      "badgeName": "107560",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107560.png",
+      "badgeName": "750212",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750212.png",
       "type": "win_condition",
-      "displayOrder": 0,
-      "numAwarded": 417
+      "displayOrder": 58,
+      "numAwarded": 429,
+      "dateCreated": "2020-02-09 15:44:32"
     },
     {
-      "id": 98092,
-      "title": "One-Course Veggie Tale",
-      "description": "Complete all 9 chapters and beat the game without using any passwords",
-      "points": 25,
-      "trueRatio": 63,
-      "badgeName": "107561",
-      "badgeUrl": "https://media.retroachievements.org/Badge/107561.png",
-      "type": "missable",
-      "displayOrder": 0,
-      "numAwarded": 367
+      "id": 657648,
+      "title": "Salad Shooter",
+      "description": "Win against 5 opponents in a row in the Finger Wars endless mode. Access with password: GG62",
+      "points": 5,
+      "trueRatio": 178,
+      "badgeName": "750220",
+      "badgeUrl": "https://media.retroachievements.org/Badge/750220.png",
+      "type": null,
+      "displayOrder": 59,
+      "numAwarded": 21,
+      "dateCreated": "2026-12-03 03:38:29"
     }
   ]
 }

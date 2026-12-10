@@ -1,31 +1,65 @@
-# Princess Tomato in the Salad Kingdom — Walkthrough Overview
+# Princess Tomato in the Salad Kingdom: Walkthrough Overview
 
-Princess Tomato in the Salad Kingdom is an adventure game developed and published by Hudson Soft for the Nintendo Entertainment System [[sw1-1-1]]. Players control Sir Cucumber on an epic journey to rescue Princess Tomato from Minister Pumpkin and restore the Salad Kingdom [[sw1-2-1]].
+### Premise
 
-## Two-Playthrough Strategy & Mutual Exclusion
+You travel through the Salad Kingdom to reach Princess Tomato and defeat Minister Pumpkin, then escape with her [[gf1-9-4, gf1-9-5, sw1-29-5]]. Saving the Princess is not quite the end, because Junior Pumpkin still holds the Turnip Emblem and claims the right to rule [[neo1-23-2]]. Percy is your companion along the way, and using the Percy command can get you a helpful hint [[gf1-2-8]].
 
-For your first playthrough do not buy any juices in chapter 2; buying them locks you out of future achievements [[ra-comments-1-1]].
+The set has 59 achievements worth 260 points.
 
-- **Playthrough 1 (Primary Hardcore Run — No Passwords):** Complete Chapters 1 through 9 from start to finish without using any passwords to earn One-Course Veggie Tale (98092) [[ra-comments-107-1]]. During this run in Chapter 2, you **MUST NOT** buy Grape Juice or Clover Juice [[ra-comments-1-1]]. Skipping these juices allows you to receive Grape Juice from Mr. Leek in Chapter 4 and trade it for Clover Juice in Chapter 5 [[ra-comments-54-1, ra-comments-58-1]]. Be extremely cautious during the Minister Pumpkin boss battle in Chapter 8, as defeat causes an immediate game over that invalidates the no-passwords run [[ra-comments-1-2]].
-- **Playthrough 2 (Post-Game Password Cleanup):** After defeating the final boss and earning the no-passwords achievement, enter the Chapter 2 password to reload Saladoria [[ra-comments-23-1]]. On this replay, purchase both Grape Juice and Clover Juice at the store to earn the Chapter 2 item collection achievement [[ra-comments-23-1]].
+### How the game plays
 
-## Core Controls & Finger Wars Combat
+The game plays much like a text adventure, with the command buttons lined up along both sides of the screen [[sw1-3-1]]. Use Move to go to a nearby place, Look to view your surroundings and Check to examine something closely [[cgp1-1-1]].
 
-Commands line both sides of the screen: Move to a destination, Look for details, and Check for hidden objects [[sw1-3-1, cgp1-1-1]].
+- **Repeat your actions.** If you are stuck, go through Check and Talk several times, because some characters need 5 or 6 conversations before the next event happens [[ra-comments-5-1]].
+- **Try every command.** There are 16 action types, and something new may only happen after you repeat an interaction [[ra-comments-1-13]].
+- **Take what you find.** Seeing an item is not always enough: with Octoberry's coin, for example, you have to TAKE it after checking the street [[ra-comments-11-3]].
+- **Manage your bag.** If Percy says you are carrying too much, DUMP useless items, which can happen in any chapter [[neo2-6-29]]. Check the chapter's item list before dumping anything, since some achievement items have no use, such as the Black Bean [[ra-comments-35-1]].
 
-Finger Wars combat directions are standardized [[ra-comments-100-1]]:
+### Finger Wars
 
-- **Rock-Paper-Scissors Throw:** Press **UP** for Rock, **LEFT** for Scissors, and **RIGHT** for Paper [[ra-comments-100-1]].
-- **Look-Away Phase:** Press up to pick rock, then press down to look down matching the enemy direction [[ra-comments-42-1]].
+Finger Wars starts like Rock-Paper-Scissors. The round winner then points in a direction, trying to match where the loser will look [[neo1-16-1]]. If the loser looks another way, the round starts over [[neo1-16-1]]. You win by removing all of your opponent's icons and then winning once more [[neo1-16-1]].
 
-## Chapter Flow
+- **Throws:** Press Up for Rock, Left for Scissors and Right for Paper [[ra-comments-61-1]].
+- **Directions:** Press the matching direction on the control pad, such as Down against an opponent who always looks down [[gf1-5-1]].
 
-1. **Chapter 1:** Salad Kingdom Outskirts & The Rescue of Percy [[sw1-9-1]]
-2. **Chapter 2:** Saladoria City Investigation & The Arrest [[sw1-11-1]]
-3. **Chapter 3:** Police Station Incarceration & Escape [[sw1-14-1]]
-4. **Chapter 4:** Spinach Heights, Parsley Forest Maze & Saladron [[sw1-17-1]]
-5. **Chapter 5:** The Resistance Headquarters [[sw1-20-1]]
-6. **Chapter 6:** Peanut Village, Bananda's Cave & The Dice-O-Matic [[sw1-22-1]]
-7. **Chapter 7:** Sopville Infiltration & Secret Passage [[sw1-25-1]]
-8. **Chapter 8:** Minister's Castle, Monster Maze & Princess Tomato [[sw1-28-1]]
-9. **Chapter 9:** Courtyard Climax & Salad Kingdom Liberation [[sw1-32-1]]
+### The 100% plan
+
+You need one main run through Chapters 1 to 9, followed by a short post-game visit. Chapter passwords are allowed, so write down every one the game shows you.
+
+**1. Chapter 2: collect everything.** Gather every item, including the Grape Juice and Clover Juice from the Juice Shop [[ra-comments-16-12, ra-comments-16-13]]. The chapter ends when you try to leave the bookstore after getting the key, so finish your collecting before then [[ra-comments-16-22]].
+
+**2. Chapter 3: collect all 8 items.** Carry your full bag on and collect every Chapter 3 item [[gf1-9-9]]. Saladoria's Cornucopia pops as Chapter 3 starts, and Penitentiary Produce pops as Chapter 4 starts [[ra-comments-16-1, ra-comments-21-9]].
+
+**3. Chapter 4: switch to a juice-free password.** Mr. Leek only gives you his Grape Juice if you are not carrying bought Grape Juice, and his juice is what With No Intent to Ferment needs [[gf1-5-5, ra-comments-30-1]]. Once Penitentiary Produce has popped at the start of Chapter 4, reset and start Chapter 4 again with this commenter's password, which has no Grape Juice [[ra-comments-30-2]]:
+
+`M F H M 6 K K M N K 3` [[ra-comments-30-2]]
+
+**4. Chapter 5 and onward: continue the run.** Give Mr. Leek's Grape Juice to Grapy to receive Clover Juice for Quit Your Wining... [[sw1-20-2]].
+
+**5. After the ending: clean up.** Replay any chapter whose achievement did not pop, using that chapter's password.
+
+- Chapter 10 is the post-game.
+- Enter password GG62 for endless Finger Wars (Salad Shooter).
+
+> [!CAUTION]
+> Losing to Minister Pumpkin in Chapter 8 is a game over [[ra-comments-5-3]]. Write down your Chapter 8 password before that fight [[ra-comments-5-3]].
+
+### Unconfirmed points
+
+**Penitentiary Produce.** It is unconfirmed whether this depends on your Chapter 2 items or on skipping the juices. Play the main route with a full Chapter 2 bag and every Chapter 3 item [[gf1-9-8, gf1-9-9]]. If it has not popped once Chapter 4 begins, replay Chapter 3 from its password after the ending.
+
+**The juice achievements.** The two commenter passwords below are unverified, and one commenter says passwords do not work for the juice achievements at all [[ra-comments-3-9]]. Reports also differ on Grapy: one says he gives no reward if you bought Clover Juice, while another says he still rewards bought juice [[ra-comments-34-1, ra-comments-34-3]].
+
+If Quit Your Wining... does not pop, replay Chapter 5 with this grape-juice-only password [[ra-comments-34-4]]:
+
+`Z % H F B C G J J P J 5 D T 6` [[ra-comments-34-4]]
+
+If With No Intent to Ferment or Quit Your Wining... still does not pop, start a new game and play to Chapter 5 without buying either juice [[ra-comments-3-9, ra-comments-34-1]].
+
+**The Cost of Higher Vegetation.** Whether E.P. needs 7 or 8 pieces of gold is unconfirmed. Bring all the maze gold, all five cave pouches and the Old Lady's coin into your Chapter 7 total [[gf1-5-2, gf1-6-5, gf1-10-3]]. Give E.P. every piece, one at a time.
+
+**Needy for Nutrients.** It is unconfirmed whether buying the bread and juice is enough. Buy both, then give the bread to Yam and the juice to Asparagus [[sw1-25-1]].
+
+### Hardcore Mode
+
+Hardcore Mode turns off save states, rewinds and cheats. Use the game's own chapter passwords to return to earlier chapters.

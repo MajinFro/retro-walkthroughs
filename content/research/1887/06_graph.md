@@ -1,341 +1,436 @@
 # Knowledge graph — game 1887
 
-Nodes: 106 · Edges: 105
+Nodes: 136 · Edges: 138
 
 ## Progression flow
 
 ```mermaid
 flowchart TD
+  Level1["Level 1"]
   StartingRoad["Starting Road"]
   CeleryForest["Celery Forest"]
+  SpinachHeightsCrossroads["Spinach Heights"]
   LakeQuench["Lake Quench"]
-  ParsleyForestCh1["Parsley Forest Bush"]
+  AppleStatue["Shrine"]
+  ParsleyForestCh1["Fence"]
   MelonPatch["Melon Patch"]
-  SaladoriaGate["Saladoria Town Gate"]
+  SaladoriaGate["Town Gate"]
+  Level2["Level 2"]
+  Saladoria["Saladoria"]
   OrangePark["Orange Park"]
   MainStreet["Main Street"]
-  SaladoriaPharmacy["Saladoria Pharmacy"]
-  SaladoriaBookshop["Saladoria Bookshop"]
-  SaladoriaRestroom["Restroom"]
+  GeneralStoreCh2["Antique Shop"]
+  Deli["Deli"]
   CoffeeShop["Coffee Shop"]
-  GeneralStoreCh2["General Store (Ch 2)"]
-  HoldingCell["Police Holding Cell"]
-  InterrogationRoom["Interrogation Room"]
+  SaladoriaRestroom["Cabaret Celery"]
+  SaladoriaPharmacy["Pharmacy"]
+  SaladoriaBookshop["Bookshop"]
+  Level3["Level 3"]
+  HoldingCell["Jail Cell"]
+  InterrogationRoom["Police Station"]
   TortureRoom["Torture Room"]
-  PoliceHallway["Police Station Hallway"]
-  PoliceCloset["Police Station Closet"]
-  SpinachHeightsCrossroads["Spinach Heights Crossroads"]
-  MoleHole["Melon Patch Mole Hole"]
-  ParsleyForestStream["Parsley Forest Stream"]
+  PoliceHallway["Hallway"]
+  PoliceCloset["Storage Room"]
+  Level4["Level 4"]
+  ForestShack["Forest Shack"]
+  ParsleyForestStream["Stream"]
   Farmie{{"⚔ Farmie Guard"}}
-  ParsleyForestMaze["Parsley Forest Maze"]
-  SacredTree["Sacred Tree Lair"]
+  ParsleyForestMaze["Parsley Forest"]
+  SacredTree["Sacred Tree"]
   Saladron{{"⚔ Saladron"}}
+  Level5["Level 5"]
   ResistanceBase["Resistance Base"]
-  ResistanceArmsRoom["Resistance Arms Room"]
-  PeanutVillage["Peanut Village Plateau"]
-  ChiefsHouse["Village Chief's House"]
+  ResistanceArmsRoom["Arms Room"]
+  Level6["Level 6"]
+  PeanutVillage["Peanut Village"]
+  PeanutPark["Peanut Park"]
+  ConvenienceStore["Convenience Store"]
+  CarrotPlateau["Carrot Plateau"]
+  HermitsHut["Hermit's House"]
+  ChiefsHouse["Chief's House"]
   BanandaCave["Bananda's Cave"]
   Bananda{{"⚔ Bananda"}}
-  PeanutPark["Peanut Park"]
-  HudsonBeeStatue["Hudson Bee Statue"]
-  HermitsHut["Hermit's Hut"]
-  GiantTreeCh6["Giant Tree (Ch 6)"]
   DiceOMatic{{"⚔ Dice-O-Matic Robot"}}
+  DiceCockpit["Dice-O-Matic Cockpit"]
   WarMelonArmy{{"⚔ War Melon Army"}}
-  SopvilleTown["Sopville Town"]
+  PumpkinDiceOMatic{{"⚔ Minister Pumpkin's Dice-O-Matic"}}
+  GiantTreeCh6["Giant Tree"]
+  Level7["Level 7"]
+  SopvilleTown["Sopville"]
   SopvilleStore["Sopville General Store"]
   SopvilleBar["Sopville Bar"]
-  OldLadyHouse["Old Lady's House"]
   PeaStreet["Pea Street"]
-  SecretPassageCh7["Secret Underground Passage"]
-  CastleBasement["Castle Basement Maze"]
+  OldLadyHouse["Old Lady's House"]
+  SecretPassageCh7["Passage to the Castle"]
+  Level8["Level 8"]
+  Castle["Castle"]
+  CastleStorage["Castle Storage Room"]
+  CastleDarkRoom["Dark Room"]
+  CastleGarden["Castle Garden"]
+  RearHallway["Rear Hallway"]
+  CastleHallwayGuard{{"⚔ Castle Hallway Guard"}}
+  CastleJailCell["Castle Jail Cell"]
+  PrincessTomatoCell["Princess Bedroom"]
+  MainHall["Main Hall"]
+  EggplantSoldier{{"⚔ Eggplant Soldier"}}
+  MinistersChamber["Minister's Bedroom"]
+  CastleBasement["Basement Maze"]
   MamaMonster{{"⚔ Mama Monster"}}
   PapaMonster{{"⚔ Papa Monster"}}
-  CastleStorage["Castle Storage Room"]
-  CastleDarkRoom["Castle Dark Room"]
-  CastleGarden["Castle Garden and Pool"]
-  CastleHallwayGuard{{"⚔ Castle Hallway Guard"}}
-  PrincessTomatoCell["Princess Tomato's Cell"]
-  MinistersChamber["Minister's Chamber"]
   MinisterPumpkin{{"⚔ Minister Pumpkin"}}
-  CastleCourtyard["Castle Courtyard Finale"]
+  Level9["Level 9"]
+  CastleCourtyard["Heroes' Celebration"]
   JuniorPumpkin{{"⚔ Junior Pumpkin"}}
+  FingerWarsEndless["Finger Wars endless mode"]
   StartingRoad --> CeleryForest
-  CeleryForest --> LakeQuench
-  CeleryForest --> ParsleyForestCh1
+  CeleryForest --> SpinachHeightsCrossroads
+  SpinachHeightsCrossroads --> LakeQuench
+  LakeQuench --> AppleStatue
+  SpinachHeightsCrossroads --> ParsleyForestCh1
   ParsleyForestCh1 --> MelonPatch
-  MelonPatch --> SaladoriaGate
+  SpinachHeightsCrossroads --> SaladoriaGate
   SaladoriaGate --> OrangePark
   OrangePark --> MainStreet
-  MainStreet --> SaladoriaPharmacy
-  MainStreet --> SaladoriaRestroom
-  MainStreet --> CoffeeShop
   MainStreet --> GeneralStoreCh2
-  MainStreet --> SaladoriaBookshop
+  GeneralStoreCh2 --> Deli
+  MainStreet --> CoffeeShop
+  MainStreet --> SaladoriaRestroom
+  SaladoriaRestroom --> SaladoriaPharmacy
+  OrangePark --> SaladoriaBookshop
   SaladoriaBookshop --> HoldingCell
   HoldingCell --> InterrogationRoom
   InterrogationRoom --> TortureRoom
   TortureRoom --> PoliceHallway
   PoliceHallway --> PoliceCloset
-  PoliceHallway --> SpinachHeightsCrossroads
-  SpinachHeightsCrossroads --> MoleHole
-  SpinachHeightsCrossroads --> ParsleyForestStream
+  PoliceCloset --> SpinachHeightsCrossroads
+  SpinachHeightsCrossroads --> ForestShack
+  ForestShack --> ParsleyForestStream
   Farmie --> ParsleyForestMaze
   ParsleyForestMaze --> SacredTree
   SacredTree --> ResistanceBase
   ResistanceBase --> ResistanceArmsRoom
   ResistanceBase --> PeanutVillage
-  PeanutVillage --> ChiefsHouse
-  PeanutVillage --> BanandaCave
   PeanutVillage --> PeanutPark
-  PeanutVillage --> HermitsHut
-  PeanutVillage --> GiantTreeCh6
-  GiantTreeCh6 --> DiceOMatic
-  DiceOMatic --> SopvilleTown
+  PeanutVillage --> ConvenienceStore
+  PeanutPark --> HermitsHut
+  PeanutVillage --> ChiefsHouse
+  BanandaCave --> DiceOMatic
+  DiceOMatic --> DiceCockpit
+  DiceCockpit --> CarrotPlateau
+  WarMelonArmy --> PumpkinDiceOMatic
+  PumpkinDiceOMatic --> GiantTreeCh6
+  GiantTreeCh6 --> SopvilleTown
   SopvilleTown --> SopvilleStore
   SopvilleTown --> SopvilleBar
-  SopvilleTown --> OldLadyHouse
   SopvilleTown --> PeaStreet
-  SopvilleTown --> SecretPassageCh7
-  SecretPassageCh7 --> CastleBasement
-  CastleBasement --> CastleStorage
-  CastleBasement --> CastleDarkRoom
-  CastleBasement --> CastleGarden
-  CastleGarden --> CastleHallwayGuard
-  CastleHallwayGuard --> PrincessTomatoCell
-  PrincessTomatoCell --> MinistersChamber
-  MinistersChamber --> CastleCourtyard
+  PeaStreet --> OldLadyHouse
+  PeaStreet --> SecretPassageCh7
+  SecretPassageCh7 --> CastleStorage
+  CastleStorage --> Castle
+  Castle --> CastleDarkRoom
+  Castle --> CastleGarden
+  CastleGarden --> RearHallway
+  CastleHallwayGuard --> CastleJailCell
+  Castle --> PrincessTomatoCell
+  Castle --> MainHall
+  EggplantSoldier --> MinistersChamber
+  MinistersChamber --> CastleBasement
+  PapaMonster --> MinisterPumpkin
+  MinisterPumpkin --> CastleGarden
+  CastleGarden --> CastleCourtyard
   classDef ponr fill:#7f1d1d,stroke:#f87171,color:#fff;
   classDef boss fill:#4c1d95,stroke:#a78bfa,color:#fff;
-  class Farmie,Saladron,Bananda,DiceOMatic,WarMelonArmy,MamaMonster,PapaMonster,CastleHallwayGuard,MinisterPumpkin,JuniorPumpkin boss;
+  class Farmie,Saladron,Bananda,DiceOMatic,WarMelonArmy,PumpkinDiceOMatic,CastleHallwayGuard,EggplantSoldier,MamaMonster,PapaMonster,MinisterPumpkin,JuniorPumpkin boss;
 ```
 
 ## Chapter 1: Salad Kingdom Outskirts & The Rescue of Percy
 
 ```mermaid
 flowchart TD
+  Level1["Level 1"]
   StartingRoad["Starting Road"]
   CeleryForest["Celery Forest"]
+  SpinachHeightsCrossroads["Spinach Heights"]
   LakeQuench["Lake Quench"]
-  ParsleyForestCh1["Parsley Forest Bush"]
+  AppleStatue["Shrine"]
+  ParsleyForestCh1["Fence"]
   MelonPatch["Melon Patch"]
-  SaladoriaGate["Saladoria Town Gate"]
+  SaladoriaGate["Town Gate"]
   Farmie{{"⚔ Farmie Guard"}}
   Saladron{{"⚔ Saladron"}}
   Bananda{{"⚔ Bananda"}}
   DiceOMatic{{"⚔ Dice-O-Matic Robot"}}
   WarMelonArmy{{"⚔ War Melon Army"}}
+  PumpkinDiceOMatic{{"⚔ Minister Pumpkin's Dice-O-Matic"}}
+  CastleHallwayGuard{{"⚔ Castle Hallway Guard"}}
+  EggplantSoldier{{"⚔ Eggplant Soldier"}}
   MamaMonster{{"⚔ Mama Monster"}}
   PapaMonster{{"⚔ Papa Monster"}}
-  CastleHallwayGuard{{"⚔ Castle Hallway Guard"}}
   MinisterPumpkin{{"⚔ Minister Pumpkin"}}
   JuniorPumpkin{{"⚔ Junior Pumpkin"}}
   StartingRoad --> CeleryForest
-  CeleryForest --> LakeQuench
-  CeleryForest --> ParsleyForestCh1
+  CeleryForest --> SpinachHeightsCrossroads
+  SpinachHeightsCrossroads --> LakeQuench
+  LakeQuench --> AppleStatue
+  SpinachHeightsCrossroads --> ParsleyForestCh1
   ParsleyForestCh1 --> MelonPatch
-  MelonPatch --> SaladoriaGate
+  SpinachHeightsCrossroads --> SaladoriaGate
+  WarMelonArmy --> PumpkinDiceOMatic
+  PapaMonster --> MinisterPumpkin
   classDef ponr fill:#7f1d1d,stroke:#f87171,color:#fff;
   classDef boss fill:#4c1d95,stroke:#a78bfa,color:#fff;
-  class Farmie,Saladron,Bananda,DiceOMatic,WarMelonArmy,MamaMonster,PapaMonster,CastleHallwayGuard,MinisterPumpkin,JuniorPumpkin boss;
+  class Farmie,Saladron,Bananda,DiceOMatic,WarMelonArmy,PumpkinDiceOMatic,CastleHallwayGuard,EggplantSoldier,MamaMonster,PapaMonster,MinisterPumpkin,JuniorPumpkin boss;
 ```
 
 ## Chapter 2: Saladoria City Investigation & The Arrest
 
 ```mermaid
 flowchart TD
+  Level2["Level 2"]
+  Saladoria["Saladoria"]
   OrangePark["Orange Park"]
   MainStreet["Main Street"]
-  SaladoriaPharmacy["Saladoria Pharmacy"]
-  SaladoriaBookshop["Saladoria Bookshop"]
-  SaladoriaRestroom["Restroom"]
+  GeneralStoreCh2["Antique Shop"]
+  Deli["Deli"]
   CoffeeShop["Coffee Shop"]
-  GeneralStoreCh2["General Store (Ch 2)"]
+  SaladoriaRestroom["Cabaret Celery"]
+  SaladoriaPharmacy["Pharmacy"]
+  SaladoriaBookshop["Bookshop"]
   Farmie{{"⚔ Farmie Guard"}}
   Saladron{{"⚔ Saladron"}}
   Bananda{{"⚔ Bananda"}}
   DiceOMatic{{"⚔ Dice-O-Matic Robot"}}
   WarMelonArmy{{"⚔ War Melon Army"}}
+  PumpkinDiceOMatic{{"⚔ Minister Pumpkin's Dice-O-Matic"}}
+  CastleHallwayGuard{{"⚔ Castle Hallway Guard"}}
+  EggplantSoldier{{"⚔ Eggplant Soldier"}}
   MamaMonster{{"⚔ Mama Monster"}}
   PapaMonster{{"⚔ Papa Monster"}}
-  CastleHallwayGuard{{"⚔ Castle Hallway Guard"}}
   MinisterPumpkin{{"⚔ Minister Pumpkin"}}
   JuniorPumpkin{{"⚔ Junior Pumpkin"}}
   OrangePark --> MainStreet
-  MainStreet --> SaladoriaPharmacy
-  MainStreet --> SaladoriaRestroom
-  MainStreet --> CoffeeShop
   MainStreet --> GeneralStoreCh2
-  MainStreet --> SaladoriaBookshop
+  GeneralStoreCh2 --> Deli
+  MainStreet --> CoffeeShop
+  MainStreet --> SaladoriaRestroom
+  SaladoriaRestroom --> SaladoriaPharmacy
+  OrangePark --> SaladoriaBookshop
+  WarMelonArmy --> PumpkinDiceOMatic
+  PapaMonster --> MinisterPumpkin
   classDef ponr fill:#7f1d1d,stroke:#f87171,color:#fff;
   classDef boss fill:#4c1d95,stroke:#a78bfa,color:#fff;
-  class Farmie,Saladron,Bananda,DiceOMatic,WarMelonArmy,MamaMonster,PapaMonster,CastleHallwayGuard,MinisterPumpkin,JuniorPumpkin boss;
+  class Farmie,Saladron,Bananda,DiceOMatic,WarMelonArmy,PumpkinDiceOMatic,CastleHallwayGuard,EggplantSoldier,MamaMonster,PapaMonster,MinisterPumpkin,JuniorPumpkin boss;
 ```
 
 ## Chapter 3: Police Station Incarceration & Escape
 
 ```mermaid
 flowchart TD
-  HoldingCell["Police Holding Cell"]
-  InterrogationRoom["Interrogation Room"]
+  Level3["Level 3"]
+  HoldingCell["Jail Cell"]
+  InterrogationRoom["Police Station"]
   TortureRoom["Torture Room"]
-  PoliceHallway["Police Station Hallway"]
-  PoliceCloset["Police Station Closet"]
+  PoliceHallway["Hallway"]
+  PoliceCloset["Storage Room"]
   Farmie{{"⚔ Farmie Guard"}}
   Saladron{{"⚔ Saladron"}}
   Bananda{{"⚔ Bananda"}}
   DiceOMatic{{"⚔ Dice-O-Matic Robot"}}
   WarMelonArmy{{"⚔ War Melon Army"}}
+  PumpkinDiceOMatic{{"⚔ Minister Pumpkin's Dice-O-Matic"}}
+  CastleHallwayGuard{{"⚔ Castle Hallway Guard"}}
+  EggplantSoldier{{"⚔ Eggplant Soldier"}}
   MamaMonster{{"⚔ Mama Monster"}}
   PapaMonster{{"⚔ Papa Monster"}}
-  CastleHallwayGuard{{"⚔ Castle Hallway Guard"}}
   MinisterPumpkin{{"⚔ Minister Pumpkin"}}
   JuniorPumpkin{{"⚔ Junior Pumpkin"}}
   HoldingCell --> InterrogationRoom
   InterrogationRoom --> TortureRoom
   TortureRoom --> PoliceHallway
   PoliceHallway --> PoliceCloset
+  WarMelonArmy --> PumpkinDiceOMatic
+  PapaMonster --> MinisterPumpkin
   classDef ponr fill:#7f1d1d,stroke:#f87171,color:#fff;
   classDef boss fill:#4c1d95,stroke:#a78bfa,color:#fff;
-  class Farmie,Saladron,Bananda,DiceOMatic,WarMelonArmy,MamaMonster,PapaMonster,CastleHallwayGuard,MinisterPumpkin,JuniorPumpkin boss;
+  class Farmie,Saladron,Bananda,DiceOMatic,WarMelonArmy,PumpkinDiceOMatic,CastleHallwayGuard,EggplantSoldier,MamaMonster,PapaMonster,MinisterPumpkin,JuniorPumpkin boss;
 ```
 
 ## Chapter 4: Spinach Heights, Parsley Forest Maze & Saladron
 
 ```mermaid
 flowchart TD
-  SpinachHeightsCrossroads["Spinach Heights Crossroads"]
-  MoleHole["Melon Patch Mole Hole"]
-  ParsleyForestStream["Parsley Forest Stream"]
+  SpinachHeightsCrossroads["Spinach Heights"]
+  LakeQuench["Lake Quench"]
+  MelonPatch["Melon Patch"]
+  Level4["Level 4"]
+  ForestShack["Forest Shack"]
+  ParsleyForestStream["Stream"]
   Farmie{{"⚔ Farmie Guard"}}
-  ParsleyForestMaze["Parsley Forest Maze"]
-  SacredTree["Sacred Tree Lair"]
+  ParsleyForestMaze["Parsley Forest"]
+  SacredTree["Sacred Tree"]
   Saladron{{"⚔ Saladron"}}
   Bananda{{"⚔ Bananda"}}
   DiceOMatic{{"⚔ Dice-O-Matic Robot"}}
   WarMelonArmy{{"⚔ War Melon Army"}}
+  PumpkinDiceOMatic{{"⚔ Minister Pumpkin's Dice-O-Matic"}}
+  CastleHallwayGuard{{"⚔ Castle Hallway Guard"}}
+  EggplantSoldier{{"⚔ Eggplant Soldier"}}
   MamaMonster{{"⚔ Mama Monster"}}
   PapaMonster{{"⚔ Papa Monster"}}
-  CastleHallwayGuard{{"⚔ Castle Hallway Guard"}}
   MinisterPumpkin{{"⚔ Minister Pumpkin"}}
   JuniorPumpkin{{"⚔ Junior Pumpkin"}}
-  SpinachHeightsCrossroads --> MoleHole
-  SpinachHeightsCrossroads --> ParsleyForestStream
+  SpinachHeightsCrossroads --> LakeQuench
+  SpinachHeightsCrossroads --> ForestShack
+  ForestShack --> ParsleyForestStream
   Farmie --> ParsleyForestMaze
   ParsleyForestMaze --> SacredTree
+  WarMelonArmy --> PumpkinDiceOMatic
+  PapaMonster --> MinisterPumpkin
   classDef ponr fill:#7f1d1d,stroke:#f87171,color:#fff;
   classDef boss fill:#4c1d95,stroke:#a78bfa,color:#fff;
-  class Farmie,Saladron,Bananda,DiceOMatic,WarMelonArmy,MamaMonster,PapaMonster,CastleHallwayGuard,MinisterPumpkin,JuniorPumpkin boss;
+  class Farmie,Saladron,Bananda,DiceOMatic,WarMelonArmy,PumpkinDiceOMatic,CastleHallwayGuard,EggplantSoldier,MamaMonster,PapaMonster,MinisterPumpkin,JuniorPumpkin boss;
 ```
 
 ## Chapter 5: The Resistance Headquarters
 
 ```mermaid
 flowchart TD
+  Level5["Level 5"]
   ResistanceBase["Resistance Base"]
-  ResistanceArmsRoom["Resistance Arms Room"]
+  ResistanceArmsRoom["Arms Room"]
   Bananda{{"⚔ Bananda"}}
   DiceOMatic{{"⚔ Dice-O-Matic Robot"}}
   WarMelonArmy{{"⚔ War Melon Army"}}
+  PumpkinDiceOMatic{{"⚔ Minister Pumpkin's Dice-O-Matic"}}
+  CastleHallwayGuard{{"⚔ Castle Hallway Guard"}}
+  EggplantSoldier{{"⚔ Eggplant Soldier"}}
   MamaMonster{{"⚔ Mama Monster"}}
   PapaMonster{{"⚔ Papa Monster"}}
-  CastleHallwayGuard{{"⚔ Castle Hallway Guard"}}
   MinisterPumpkin{{"⚔ Minister Pumpkin"}}
   JuniorPumpkin{{"⚔ Junior Pumpkin"}}
   ResistanceBase --> ResistanceArmsRoom
+  WarMelonArmy --> PumpkinDiceOMatic
+  PapaMonster --> MinisterPumpkin
   classDef ponr fill:#7f1d1d,stroke:#f87171,color:#fff;
   classDef boss fill:#4c1d95,stroke:#a78bfa,color:#fff;
-  class Bananda,DiceOMatic,WarMelonArmy,MamaMonster,PapaMonster,CastleHallwayGuard,MinisterPumpkin,JuniorPumpkin boss;
+  class Bananda,DiceOMatic,WarMelonArmy,PumpkinDiceOMatic,CastleHallwayGuard,EggplantSoldier,MamaMonster,PapaMonster,MinisterPumpkin,JuniorPumpkin boss;
 ```
 
 ## Chapter 6: Peanut Village, Bananda's Cave & The Dice-O-Matic
 
 ```mermaid
 flowchart TD
-  PeanutVillage["Peanut Village Plateau"]
-  ChiefsHouse["Village Chief's House"]
+  Level6["Level 6"]
+  PeanutVillage["Peanut Village"]
+  PeanutPark["Peanut Park"]
+  ConvenienceStore["Convenience Store"]
+  CarrotPlateau["Carrot Plateau"]
+  HermitsHut["Hermit's House"]
+  ChiefsHouse["Chief's House"]
   BanandaCave["Bananda's Cave"]
   Bananda{{"⚔ Bananda"}}
-  PeanutPark["Peanut Park"]
-  HermitsHut["Hermit's Hut"]
-  GiantTreeCh6["Giant Tree (Ch 6)"]
   DiceOMatic{{"⚔ Dice-O-Matic Robot"}}
+  DiceCockpit["Dice-O-Matic Cockpit"]
   WarMelonArmy{{"⚔ War Melon Army"}}
+  PumpkinDiceOMatic{{"⚔ Minister Pumpkin's Dice-O-Matic"}}
+  GiantTreeCh6["Giant Tree"]
+  CastleHallwayGuard{{"⚔ Castle Hallway Guard"}}
+  EggplantSoldier{{"⚔ Eggplant Soldier"}}
   MamaMonster{{"⚔ Mama Monster"}}
   PapaMonster{{"⚔ Papa Monster"}}
-  CastleHallwayGuard{{"⚔ Castle Hallway Guard"}}
   MinisterPumpkin{{"⚔ Minister Pumpkin"}}
   JuniorPumpkin{{"⚔ Junior Pumpkin"}}
-  PeanutVillage --> ChiefsHouse
-  PeanutVillage --> BanandaCave
   PeanutVillage --> PeanutPark
-  PeanutVillage --> HermitsHut
-  PeanutVillage --> GiantTreeCh6
-  GiantTreeCh6 --> DiceOMatic
+  PeanutVillage --> ConvenienceStore
+  PeanutPark --> HermitsHut
+  PeanutVillage --> ChiefsHouse
+  BanandaCave --> DiceOMatic
+  DiceOMatic --> DiceCockpit
+  DiceCockpit --> CarrotPlateau
+  WarMelonArmy --> PumpkinDiceOMatic
+  PumpkinDiceOMatic --> GiantTreeCh6
+  PapaMonster --> MinisterPumpkin
   classDef ponr fill:#7f1d1d,stroke:#f87171,color:#fff;
   classDef boss fill:#4c1d95,stroke:#a78bfa,color:#fff;
-  class Bananda,DiceOMatic,WarMelonArmy,MamaMonster,PapaMonster,CastleHallwayGuard,MinisterPumpkin,JuniorPumpkin boss;
+  class Bananda,DiceOMatic,WarMelonArmy,PumpkinDiceOMatic,CastleHallwayGuard,EggplantSoldier,MamaMonster,PapaMonster,MinisterPumpkin,JuniorPumpkin boss;
 ```
 
 ## Chapter 7: Sopville Infiltration & Secret Passage
 
 ```mermaid
 flowchart TD
-  SopvilleTown["Sopville Town"]
-  SopvilleStore["Sopville General Store"]
+  Level7["Level 7"]
+  SopvilleTown["Sopville"]
   SopvilleBar["Sopville Bar"]
-  OldLadyHouse["Old Lady's House"]
   PeaStreet["Pea Street"]
-  SecretPassageCh7["Secret Underground Passage"]
+  CastleHallwayGuard{{"⚔ Castle Hallway Guard"}}
+  EggplantSoldier{{"⚔ Eggplant Soldier"}}
   MamaMonster{{"⚔ Mama Monster"}}
   PapaMonster{{"⚔ Papa Monster"}}
-  CastleHallwayGuard{{"⚔ Castle Hallway Guard"}}
   MinisterPumpkin{{"⚔ Minister Pumpkin"}}
   JuniorPumpkin{{"⚔ Junior Pumpkin"}}
-  SopvilleTown --> SopvilleStore
   SopvilleTown --> SopvilleBar
-  SopvilleTown --> OldLadyHouse
   SopvilleTown --> PeaStreet
-  SopvilleTown --> SecretPassageCh7
+  PapaMonster --> MinisterPumpkin
   classDef ponr fill:#7f1d1d,stroke:#f87171,color:#fff;
   classDef boss fill:#4c1d95,stroke:#a78bfa,color:#fff;
-  class MamaMonster,PapaMonster,CastleHallwayGuard,MinisterPumpkin,JuniorPumpkin boss;
+  class CastleHallwayGuard,EggplantSoldier,MamaMonster,PapaMonster,MinisterPumpkin,JuniorPumpkin boss;
 ```
 
 ## Chapter 8: Minister's Castle, Monster Maze & Princess Tomato
 
 ```mermaid
 flowchart TD
-  CastleBasement["Castle Basement Maze"]
+  Level8["Level 8"]
+  Castle["Castle"]
+  CastleStorage["Castle Storage Room"]
+  CastleDarkRoom["Dark Room"]
+  CastleGarden["Castle Garden"]
+  RearHallway["Rear Hallway"]
+  CastleHallwayGuard{{"⚔ Castle Hallway Guard"}}
+  CastleJailCell["Castle Jail Cell"]
+  PrincessTomatoCell["Princess Bedroom"]
+  MainHall["Main Hall"]
+  EggplantSoldier{{"⚔ Eggplant Soldier"}}
+  MinistersChamber["Minister's Bedroom"]
+  CastleBasement["Basement Maze"]
   MamaMonster{{"⚔ Mama Monster"}}
   PapaMonster{{"⚔ Papa Monster"}}
-  CastleStorage["Castle Storage Room"]
-  CastleDarkRoom["Castle Dark Room"]
-  CastleGarden["Castle Garden and Pool"]
-  CastleHallwayGuard{{"⚔ Castle Hallway Guard"}}
-  PrincessTomatoCell["Princess Tomato's Cell"]
-  MinistersChamber["Minister's Chamber"]
   MinisterPumpkin{{"⚔ Minister Pumpkin"}}
   JuniorPumpkin{{"⚔ Junior Pumpkin"}}
-  CastleBasement --> CastleStorage
-  CastleBasement --> CastleDarkRoom
-  CastleBasement --> CastleGarden
-  CastleGarden --> CastleHallwayGuard
-  CastleHallwayGuard --> PrincessTomatoCell
-  PrincessTomatoCell --> MinistersChamber
+  CastleStorage --> Castle
+  Castle --> CastleDarkRoom
+  Castle --> CastleGarden
+  CastleGarden --> RearHallway
+  CastleHallwayGuard --> CastleJailCell
+  Castle --> PrincessTomatoCell
+  Castle --> MainHall
+  EggplantSoldier --> MinistersChamber
+  MinistersChamber --> CastleBasement
+  PapaMonster --> MinisterPumpkin
+  MinisterPumpkin --> CastleGarden
   classDef ponr fill:#7f1d1d,stroke:#f87171,color:#fff;
   classDef boss fill:#4c1d95,stroke:#a78bfa,color:#fff;
-  class MamaMonster,PapaMonster,CastleHallwayGuard,MinisterPumpkin,JuniorPumpkin boss;
+  class CastleHallwayGuard,EggplantSoldier,MamaMonster,PapaMonster,MinisterPumpkin,JuniorPumpkin boss;
 ```
 
 ## Chapter 9: Courtyard Climax & Salad Kingdom Liberation
 
 ```mermaid
 flowchart TD
-  CastleCourtyard["Castle Courtyard Finale"]
+  Level9["Level 9"]
+  CastleCourtyard["Heroes' Celebration"]
   JuniorPumpkin{{"⚔ Junior Pumpkin"}}
   classDef ponr fill:#7f1d1d,stroke:#f87171,color:#fff;
   classDef boss fill:#4c1d95,stroke:#a78bfa,color:#fff;
   class JuniorPumpkin boss;
+```
+
+## Chapter 10: Post-Game: Finger Wars Endless Mode and Password Clean-Up
+
+```mermaid
+flowchart TD
+  FingerWarsEndless["Finger Wars endless mode"]
+  classDef ponr fill:#7f1d1d,stroke:#f87171,color:#fff;
+  classDef boss fill:#4c1d95,stroke:#a78bfa,color:#fff;
 ```
