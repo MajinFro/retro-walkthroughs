@@ -5,12 +5,19 @@
  * No summarizing, no interpretation: chunk text is the verbatim source text.
  *
  *   npx tsx scripts/pipeline/chunk-sources.ts <gameId> [--rechunk <source_id|all>]
+ *
+ * A source whose file changed since it was chunked (e.g. ra-comments.txt after rw:fetch picks up a
+ * set revision) is re-split automatically; the facts and skips citing its old chunks move to
+ * 04_facts/_stale/ so rw:extract reads the new chunks.
  */
 import fs from "node:fs";
 import path from "node:path";
 import {
   type Chunk,
+  type Fact,
   type SourceEntry,
+  EOL,
+  ensureDir,
   exists,
   flag,
   gameIdArg,
@@ -20,7 +27,9 @@ import {
   readJsonl,
   readText,
   requireFile,
+  sourceChangedSince,
   writeJsonl,
+  writeText,
   readUsedSources,
 } from "./lib.ts";
 
@@ -200,9 +209,44 @@ const P = paths(id);
 requireFile(P.sourcesManifest, "run Stage 1 (npm run rw:fetch) and Stage 2 (rw:collect) first");
 const manifest = readUsedSources(P.sourcesManifest);
 
+/**
+ * Re-splitting a source renumbers its chunks, so facts and _skipped.txt entries that cite the old
+ * chunk ids would point at different text. Move them to 04_facts/_stale/ (loadFacts reads only the
+ * top level), so rw:extract re-reads the new chunks and nothing cites a chunk id by accident.
+ */
+function retireSource(sourceId: string): string {
+  const stamp = new Date().toISOString().replace(/[:.]/g, "-");
+  const staleDir = path.join(P.factsDir, "_stale");
+  const cites = (f: Fact) => (f.evidence ?? []).some((e) => e.chunk_id.split("#")[0] === sourceId);
+  const retired: Fact[] = [];
+  if (exists(P.factsDir)) {
+    for (const name of fs.readdirSync(P.factsDir).filter((n) => n.endsWith(".jsonl"))) {
+      const file = path.join(P.factsDir, name);
+      const facts = readJsonl<Fact>(file);
+      const keep = facts.filter((f) => !cites(f));
+      if (keep.length === facts.length) continue;
+      retired.push(...facts.filter(cites));
+      if (keep.length) writeJsonl(file, keep);
+      else fs.rmSync(file);
+    }
+  }
+  const skipFile = path.join(P.factsDir, "_skipped.txt");
+  const skipLines = exists(skipFile) ? readText(skipFile).split(/\r?\n/).filter((l) => l.trim()) : [];
+  const isOurs = (l: string) => l.trim().split(/\s+/)[0].split("#")[0] === sourceId;
+  const retiredSkips = skipLines.filter(isOurs);
+  if (retiredSkips.length) writeText(skipFile, skipLines.filter((l) => !isOurs(l)).join(EOL) + EOL);
+  if (retired.length || retiredSkips.length) {
+    ensureDir(staleDir);
+    if (retired.length) writeJsonl(path.join(staleDir, `${sourceId}_${stamp}.jsonl`), retired);
+    if (retiredSkips.length) writeText(path.join(staleDir, `${sourceId}_${stamp}_skipped.txt`), retiredSkips.join(EOL) + EOL);
+  }
+  return `retired ${retired.length} fact(s) and ${retiredSkips.length} skip(s) to ${path.relative(P.root, staleDir)}`;
+}
+
 // Re-chunking a source renumbers its chunks and breaks every fact that cites them.
 // Keep the existing chunks of any source that facts or _skipped.txt already reference,
-// unless --rechunk <source_id|all> is given.
+// unless the source file changed since it was chunked, or --rechunk <source_id|all> is given;
+// then re-split it and retire the facts and skips that cite its old chunks.
 const rechunk = flag("rechunk");
 const previous = exists(P.chunks) ? readJsonl<Chunk>(P.chunks) : [];
 const referenced = new Set<string>([
@@ -217,13 +261,19 @@ for (const src of manifest) {
     console.warn(`! source file missing for ${src.id}: ${src.file}`);
     continue;
   }
+  const text = readText(f);
   const kept = previous.filter((c) => c.source_id === src.id);
-  if (kept.length && referenced.has(src.id) && rechunk !== src.id && rechunk !== "all") {
-    console.log(`${src.id.padEnd(12)} ${String(kept.length).padStart(4)} chunks  (kept: facts reference these chunk ids; --rechunk ${src.id} re-splits and invalidates them)`);
-    all.push(...kept);
-    continue;
+  if (kept.length && referenced.has(src.id)) {
+    const forced = rechunk === src.id || rechunk === "all";
+    const changed = forced ? null : sourceChangedSince(kept, text);
+    if (!forced && !changed) {
+      console.log(`${src.id.padEnd(12)} ${String(kept.length).padStart(4)} chunks  (kept: facts reference these chunk ids; --rechunk ${src.id} re-splits and invalidates them)`);
+      all.push(...kept);
+      continue;
+    }
+    console.log(`${src.id.padEnd(12)} ${forced ? "--rechunk given" : `source changed since it was chunked (${changed})`}: re-splitting; ${retireSource(src.id)}`);
   }
-  const c = src.kind === "ra-comments" ? chunkRaComments(src, readText(f)) : chunkSource(src, readText(f));
+  const c = src.kind === "ra-comments" ? chunkRaComments(src, text) : chunkSource(src, text);
   const maps = c.filter((x) => x.has_ascii_map).length;
   const sections = new Set(c.map((x) => x.section)).size;
   console.log(`${src.id.padEnd(12)} ${String(c.length).padStart(4)} chunks  ${String(sections).padStart(4)} sections  ${String(maps).padStart(3)} w/ ASCII maps  (${src.site}: ${src.title})`);

@@ -492,6 +492,26 @@ export function loadSkipped(factsDir: string): Map<string, string> {
   return m;
 }
 
+/**
+ * Why a source's existing chunks no longer describe its file, or null when they still do: each
+ * chunk's text must still sit at its recorded lines, and every non-blank, non-separator line must
+ * belong to a chunk. A re-fetch (rw:fetch rewrites ra-comments.txt on every set revision) fails
+ * this; a change to the chunking rules alone does not, so facts are not thrown away for that.
+ */
+export function sourceChangedSince(chunks: Chunk[], text: string): string | null {
+  const isSep = (l: string) => /^\s*([=\-*~#_+])\1{7,}\s*$/.test(l);
+  const lines = text.split(/\r?\n/);
+  const covered = new Uint8Array(lines.length);
+  for (const c of chunks) {
+    if (c.line_end > lines.length) return `${c.chunk_id} ends at line ${c.line_end}, past the end of the file (${lines.length})`;
+    const body = lines.slice(c.line_start - 1, c.line_end).join("\n").replace(/^\s+|\s+$/g, "");
+    if (body !== c.text) return `${c.chunk_id} no longer matches lines ${c.line_start}-${c.line_end}`;
+    covered.fill(1, c.line_start - 1, c.line_end);
+  }
+  const miss = lines.findIndex((l, i) => !covered[i] && l.trim() && !isSep(l));
+  return miss >= 0 ? `line ${miss + 1} is new text that no chunk covers` : null;
+}
+
 export interface SourceProgress {
   total: number;
   done: number;

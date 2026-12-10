@@ -33,6 +33,7 @@ import {
   readJsonl,
   readText,
   readActivity,
+  sourceChangedSince,
   fmtDuration,
   type ActivityRow,
 } from "./lib.ts";
@@ -78,8 +79,16 @@ const lateNote = late ? `${late.ids.length} achievement(s) added in a later set 
 // 3
 const chunks = exists(P.chunks) ? readJsonl<Chunk>(P.chunks) : [];
 const chunkSrcs = new Set(chunks.map((c) => c.source_id));
-const stale = sources.some((s) => !chunkSrcs.has(s.id));
-rows.push(["3 Chunks", chunks.length && !stale ? "✅" : chunks.length ? "🟡" : "⬜", chunks.length ? `${chunks.length} chunks${stale ? " — new sources not chunked yet" : ""}` : ""]);
+const unchunked = sources.filter((s) => !chunkSrcs.has(s.id)).map((s) => s.id);
+// a source whose file changed after chunking (rw:fetch rewrites ra-comments.txt on a set revision):
+// rw:chunk re-splits it and retires the facts that cite its old chunks
+const changedSrcs = sources
+  .filter((s) => chunkSrcs.has(s.id) && exists(path.join(P.sourcesDir, s.file)))
+  .filter((s) => sourceChangedSince(chunks.filter((c) => c.source_id === s.id), readText(path.join(P.sourcesDir, s.file))))
+  .map((s) => s.id);
+const stale = unchunked.length > 0 || changedSrcs.length > 0;
+const staleNote = [unchunked.length ? `new sources not chunked yet: ${unchunked.join(", ")}` : "", changedSrcs.length ? `changed since chunking: ${changedSrcs.join(", ")}` : ""].filter(Boolean).join(" · ");
+rows.push(["3 Chunks", chunks.length && !stale ? "✅" : chunks.length ? "🟡" : "⬜", chunks.length ? `${chunks.length} chunks${stale ? ` — ${staleNote}` : ""}` : ""]);
 if (!chunks.length || stale) setNext(`npm run rw:chunk -- ${id}`);
 
 // 4
