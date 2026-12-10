@@ -56,7 +56,7 @@ const DEFAULT_MODELS: Record<Backend, Record<Tier, string>> = {
   "claude-cli": { extract: "haiku", write: "sonnet" },
   anthropic: { extract: "claude-haiku-5-5", write: "claude-sonnet-5-5" },
   gemini: { extract: "gemini-flash-latest", write: "gemini-pro-latest" },
-  agy: { extract: "gemini-3.8-flash-medium", write: "gemini-3.8-flash-medium" },
+  agy: { extract: "gemini-4-neon-medium", write: "gemini-4-neon-medium" },
 };
 
 let cliAvailable: boolean | undefined;
