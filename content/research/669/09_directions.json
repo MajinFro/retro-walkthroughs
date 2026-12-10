@@ -1,0 +1,370 @@
+{
+  "generated_at": "2026-12-10T20:13:40.132Z",
+  "chapters": {
+    "1": {
+      "hash": "d3ba3c598da3",
+      "findings": [
+        {
+          "line": 250,
+          "text": "9. **Room 9.** Go through the locked door and watch for the Razor Trap. Let it strike, then slip past as it retracts. Go",
+          "issue": "Adds a fallback route to head back west from Room 8 to Room 7 (the 20 Rupee room) and go north if Room 8 has no way on, which no quote states."
+        },
+        {
+          "line": 82,
+          "text": "1. After Marin finishes talking, press Left or Right to hop out of bed .",
+          "issue": "No quote for step 1 mentions Marin talking or pressing Left or Right to hop out of bed."
+        },
+        {
+          "line": 92,
+          "text": "3. Keep going south to the shore. One guide says to go south four times . Another says to head south for three more scre",
+          "issue": "No quote for step 5 mentions continuing south to an Octorok screen after reaching Toronbo Shores."
+        },
+        {
+          "line": 95,
+          "text": "6. Approach the sword. Hoot the owl swoops down and tells you to go north to the Mysterious Forest .",
+          "issue": "No quote for step 8 mentions the owl telling you to go north to the Mysterious Forest."
+        }
+      ]
+    },
+    "2": {
+      "hash": "ba47630ee279",
+      "findings": [
+        {
+          "line": 363,
+          "text": "Go east from Room 7 and open the chest for the third **Small Key**, watching for the Mini-Moldorm and Sparks .",
+          "issue": "The step specifies going east from Room 7, whereas the quotes only say to go east to Room 8 without mentioning Room 7."
+        },
+        {
+          "line": 371,
+          "text": "Go through the passage, head left and climb the ladder . Go up the hall, avoid the Razor Traps and open the chest for **",
+          "issue": "The step adds the action 'Go through the passage', which is not stated in any of the quotes."
+        },
+        {
+          "line": 381,
+          "text": "3. Go up the stairs and west, and open the chest for the **Nightmare's Key** .",
+          "issue": "The step says to open a chest for the Nightmare's Key, whereas the quotes only say to find the Nightmare's Key without mentioning a chest."
+        },
+        {
+          "line": 412,
+          "text": "1. From the cave entrance, go north one screen . Another guide's directions are from the Tail Key chest: one screen east",
+          "issue": "The step refers to the 'Tail Key chest', whereas the quotes only say 'where you picked up the Tail Key' without mentioning a chest."
+        },
+        {
+          "line": 65,
+          "text": "3. **Second room:** four Moblins fire arrows . Use Whirling Blade Attacks to clear them quickly, then head east .",
+          "issue": "The step tells you to head east after clearing the second room, which no quote mentions."
+        },
+        {
+          "line": 196,
+          "text": "These stairs connect to Room 22 through a tunnel of Piranha Plants, but you cannot reach them yet . Another guide's rout",
+          "issue": "The step adds that the alternate route goes north after the winged heart, which no quote mentions."
+        }
+      ]
+    },
+    "3": {
+      "hash": "a9c0a076dca5",
+      "findings": [
+        {
+          "line": 369,
+          "text": "Go back into Key Cavern and open every chest still closed from the table above: the Room 3 decoy, Rooms 4, 5, 8 and 16, ",
+          "issue": "The step states the Compass is in Room 23, whereas the quotes only say to go west from Room 22 for the Compass without giving that room number."
+        },
+        {
+          "line": 83,
+          "text": "5. **#9, rock puzzle:** Jump the pit and go up the steps. Push the north rock into the pit, continue west and come back ",
+          "issue": "The step adds the route action 'continue west and come back around', which none of its quotes state."
+        },
+        {
+          "line": 124,
+          "text": "1. Go back south and east to the castle entrance and go inside .",
+          "issue": "The step adds the directions 'Go back south and east to the castle entrance', which none of its quotes state."
+        },
+        {
+          "line": 129,
+          "text": "1. Go north, then east into the next room .",
+          "issue": "The step adds the directions 'Go north, then east into the next room', which none of its quotes state."
+        },
+        {
+          "line": 140,
+          "text": "1. Go back up the steps and east, following the path out onto the roof .",
+          "issue": "The step adds 'Go back up the steps and east', which none of its quotes state."
+        },
+        {
+          "line": 141,
+          "text": "2. Enter the door to the right, next to the larger door .",
+          "issue": "The step specifies entering the door 'to the right', which neither quote states."
+        }
+      ]
+    },
+    "4": {
+      "hash": "c1bdf0c40a1e",
+      "findings": [
+        {
+          "line": 75,
+          "text": "4. Take her back to Animal Village through Mabe Village and the warp. A shortcut exists east of Marin's spot with a Boot",
+          "issue": "The step adds taking Marin back to Animal Village via the warp, which no quote for this step mentions."
+        },
+        {
+          "line": 116,
+          "text": "1. Warp from Animal Village to Ukuku Prairie. Go north a screen, climb the steps, lift the stone and go north two screen",
+          "issue": "The step adds warping from Animal Village to Ukuku Prairie, which neither quote states."
+        },
+        {
+          "line": 144,
+          "text": "1. Warp back to Animal Village .",
+          "issue": "None of the quotes instruct warping back to Animal Village."
+        },
+        {
+          "line": 185,
+          "text": "1. **Room 1:** Save here, then go north to Room 2 .",
+          "issue": "The step adds Room 1 and instructs saving there, neither of which is stated in the quotes."
+        },
+        {
+          "line": 186,
+          "text": "2. **Room 2, then Room 5:** Take the walkway in Room 2 as far east as possible and open the chest for the **Stone Slab**",
+          "issue": "The step adds Room 5, which no quote mentions."
+        },
+        {
+          "line": 187,
+          "text": "3. **Room 9:** Go north along the high path and open the chest for the **Map** .",
+          "issue": "The step specifies Room 9 for the Map chest, which no quote mentions."
+        },
+        {
+          "line": 196,
+          "text": "12. **Room 14:** Head west and beat the twin Zols. A key drops downstairs, and you fetch it once you can swim .",
+          "issue": "The step adds that you fetch the dropped key once you can swim, which neither quote mentions."
+        },
+        {
+          "line": 211,
+          "text": "20. **Room 14, then Room 9:** Swim east through the water from the room south of the tiles. In Room 9, go down the stair",
+          "issue": "The step puts diving for the fallen Small Key before jumping onto the platform above the spikes, whereas the quote puts the spikes platform before entering the next room to dive for the key."
+        },
+        {
+          "line": 213,
+          "text": "22. **Room 13:** South of the pit room, swim to the chest for **50 rupees** . The warp to the mini-boss room is a way to",
+          "issue": "The step locates the alternate 50-rupee chest east and north of the later swim-switch room, which no quote mentions."
+        }
+      ]
+    },
+    "5": {
+      "hash": "f2daa2c842d3",
+      "findings": [
+        {
+          "line": 360,
+          "text": "1. Go two screens south of the Animal Village entrance, passing a telephone booth. Directions here disagree, with 1 scre",
+          "issue": "No quote gives 1 screen south of the Animal Village entrance; the first quote says two screens south (one screen south of the telephone booth) and the other quote is an unrelated route from the Seashell Shrine."
+        },
+        {
+          "line": 364,
+          "text": "5. Go down. Move left and up through the first room to avoid the invisible enemies .",
+          "issue": "The quotes do not mention going down or moving through a first room, instead starting inside the cave with the magnifying glass in the center of that room."
+        },
+        {
+          "line": 162,
+          "text": "2. Head south 2 screens and right one . Directions through this area disagree, and one gives only 1 screen down, so adju",
+          "issue": "The step claims another guide gives only 1 screen south to the pits and advises adjusting by one screen, but no quote gives a 1-screen-south route from the ladder to the pits (the other cited quote is a different route from the Seashell Shr"
+        },
+        {
+          "line": 241,
+          "text": "18. **Room 22:** In the next room, Hookshot to the chest for a **Small Key** .",
+          "issue": "No quote for this step identifies the room as Room 22."
+        },
+        {
+          "line": 261,
+          "text": "24. **Room 12 to Room 29 to Room 30:** Return to Room 12, go west to Room 29, then north to Room 30. Dive in the center ",
+          "issue": "No quote for this step states that the alternate path starts from the Gohma room."
+        },
+        {
+          "line": 262,
+          "text": "25. **Room 31:** Swim the side-view passage past the Bloopers, which can hurt you even on the sea floor . Climb the ladd",
+          "issue": "No quote for this step identifies the room as Room 31."
+        }
+      ]
+    },
+    "6": {
+      "hash": "4ef36feed8eb",
+      "findings": [
+        {
+          "line": 42,
+          "text": "1. Go east in the Tal Tal Heights area to a river, Hookshot across, and go around to the Raft Shop (map square P4) . Ano",
+          "issue": "The step says another guide takes the warp to the area near Angler's Tunnel, whereas no quote mentions a warp."
+        },
+        {
+          "line": 182,
+          "text": "3. **Room 3** → Go through the upper door that opens and open the chest for **50 Rupees** . Then go back to Room 2 .",
+          "issue": "The step tells the player to go back to Room 2, which no quote states."
+        },
+        {
+          "line": 183,
+          "text": "4. **Room 5** → Take the left upper path, then go north and west to the room with a Shy-Guy and a crystal ball. Drop a b",
+          "issue": "The step adds taking the left upper path and says the block raises you and that the upper-right block leads toward the other side of the next room, none of which is stated in the quotes."
+        },
+        {
+          "line": 191,
+          "text": "12. **Room 14** → Beat the Wizzrobes for a **Small Key** that drops from the ceiling . The blocks should be lowered here",
+          "issue": "The step adds the condition and action that the blocks should be lowered here and to hit the crystal again and return if they are not, which no quote for this step states."
+        },
+        {
+          "line": 199,
+          "text": "20. **Room 18** → Go back up to Room 10 and throw the statue at the door . If a block guards the chest, hit the crystal ",
+          "issue": "Adds Room 18 and specifies that the crystal ball stairs are in the compass room, neither of which appears in the quotes."
+        },
+        {
+          "line": 203,
+          "text": "The stairs behind the 100-Rupee chest in Room 18 lead to an island in the Rapids Ride. The chest there holds **Secret Se",
+          "issue": "Adds Room 18 and identifies the item as Secret Seashell #22, neither of which is stated in the quotes."
+        },
+        {
+          "line": 213,
+          "text": "1. **Room 19** → From the entrance, go east. Throw aside the statues on the conveyor floor and watch for the Blade Traps",
+          "issue": "Adds Room 19 and the action to throw aside statues on the conveyor floor, neither of which is in the quotes."
+        },
+        {
+          "line": 215,
+          "text": "3. **Room 21** → Go up. Pick up a statue and throw it at the **east** door . Leave the north keyhole door for now .",
+          "issue": "Adds Room 21 and specifies that the keyhole door is the north door, neither of which is stated in the quotes."
+        },
+        {
+          "line": 216,
+          "text": "4. **Room 22** → Beat the Wizzrobes; a well-timed bomb can take out three of the four .",
+          "issue": "Names Room 22, which no quote mentions."
+        },
+        {
+          "line": 217,
+          "text": "5. **South of Room 22** → Beat the Stars, go up the west staircase, jump onto the blocks, trigger the Razor Trap, jump o",
+          "issue": "Locates the step as South of Room 22, which no quote states."
+        },
+        {
+          "line": 218,
+          "text": "6. **Room 33** → Jump down and head north to the damp, shallow-water tunnel. Avoid the Spark and open the chest at the n",
+          "issue": "Names Room 33, which no quote mentions."
+        },
+        {
+          "line": 219,
+          "text": "7. **Room 21 again** → Go back south and unlock the north door .",
+          "issue": "Specifies unlocking the north door, whereas the quotes only say to unlock the door without giving its direction."
+        },
+        {
+          "line": 228,
+          "text": "13. **North of Room 27** → Grab the winged Bombs and throw the big statue at the door .",
+          "issue": "Adds the location North of Room 27, which no quote mentions."
+        },
+        {
+          "line": 237,
+          "text": "19. **South of Room 28** → The snakes come in pairs. Drop bombs in front of them so they eat them; each takes about **th",
+          "issue": "Adds Room 28, a warning to mind the holes, and a reference to a timed achievement, none of which appear in the quotes."
+        },
+        {
+          "line": 245,
+          "text": "If it has not unlocked, check the chest table, including the island chest behind Room 18 .",
+          "issue": "Adds a condition about something not unlocking, a chest table, and an island chest behind Room 18, none of which appear in the quotes."
+        },
+        {
+          "line": 250,
+          "text": "23. **Back to Room 27** → Lift the left statue and take the stairs again .",
+          "issue": "Names Room 27, which no quote mentions."
+        }
+      ]
+    },
+    "7": {
+      "hash": "bad00d3f7c52",
+      "findings": [
+        {
+          "line": 192,
+          "text": "2. **Next room:** Jump the spikes, dodge the Blade Trap and continue east .",
+          "issue": "The step says to jump spikes, dodge a Blade Trap, and continue east, none of which appear in its quotes."
+        },
+        {
+          "line": 194,
+          "text": "4. **Room 5:** The Mirror Shield chest is blocked for now, so continue north .",
+          "issue": "No quote states that the Mirror Shield chest in Room 5 is blocked or to continue north from Room 5."
+        },
+        {
+          "line": 221,
+          "text": "25. **Room 30:** Go back to the tile room. When the tiles stop, drop through the westernmost hole and go north to the ch",
+          "issue": "The step labels the item Secret Seashell #25 and drops the quote's condition that the chest holds 20 Rupees if you have the L-2 Sword."
+        },
+        {
+          "line": 66,
+          "text": "9. Go **left**, to the next screen . This one sits next to a pit .",
+          "issue": "No quote states that the 9th sign sits next to a pit."
+        },
+        {
+          "line": 68,
+          "text": "11. Go **right**, to the next screen . This sign is next to a rock .",
+          "issue": "No quote states that the 11th sign leads to the next screen or sits next to a rock."
+        },
+        {
+          "line": 70,
+          "text": "13. Go **left**, to the next screen .",
+          "issue": "No quote mentions step 13 or going left to the next screen."
+        },
+        {
+          "line": 71,
+          "text": "14. The last sign reads \"GREAT! YOU DID IT!\" and points **right** to your reward .",
+          "issue": "No quote mentions the 14th sign, its text, or pointing right to a reward."
+        },
+        {
+          "line": 231,
+          "text": "29. **Room 34:** Clear the Sparks with the Boomerang, push the two blocks together, and open the chest for the **Nightma",
+          "issue": "The step turns the conditional 'If you have the Boomerang, use it to get rid of the Sparks beforehand' into an unconditional instruction to clear the Sparks with the Boomerang (and specifies 'two' blocks when the quotes only say 'the blocks"
+        }
+      ]
+    },
+    "8": {
+      "hash": "cd9805679589",
+      "findings": [
+        {
+          "line": 109,
+          "text": "1. **First room (start).** Save here before you move on. This is the reload point for the timed run and the Hot Head att",
+          "issue": "The step instructs saving in the first room as a reload point for a timed run and Hot Head attempt, none of which appear in the quotes."
+        },
+        {
+          "line": 135,
+          "text": "9. **Room 10 (west): chest.** The chest only holds an enemy, but open it, because *I Like Turtles* asks for every chest ",
+          "issue": "The step instructs opening the chest because 'I Like Turtles' asks for every chest, which no quote states (and one quote says to keep moving)."
+        },
+        {
+          "line": 159,
+          "text": "21. **Room 23.** In the side-view screen, Hookshot to the Bowser statues and continue through .",
+          "issue": "The step places the side-view Bowser statue screen inside Room 23, whereas the quotes place Room 23 after the end of the side-scrolling screen."
+        },
+        {
+          "line": 257,
+          "text": "5. Do not move your character, even when he starts bouncing around the room .",
+          "issue": "The quotes say to sidestep Hot Head if he comes close when he starts bouncing around the room, and only say not to move until the heart lands on you."
+        }
+      ]
+    },
+    "9": {
+      "hash": "e4e799c3a647",
+      "findings": [
+        {
+          "line": 35,
+          "text": "2. From Richard's house, go east, north three times, east, north twice, east, south, east, and north to the mansion . St",
+          "issue": "The step tells the player to stop outside the mansion, whereas the quotes direct the player to the Seashell Shrine and say to enter it."
+        }
+      ]
+    },
+    "10": {
+      "hash": "7462d9fd168e",
+      "findings": [
+        {
+          "line": 92,
+          "text": "7. After he leaves, go up the stairs to the Wind Fish's Egg .",
+          "issue": "The step adds the condition \"After he leaves,\" which neither quote mentions."
+        },
+        {
+          "line": 149,
+          "text": "- Near a wall, walking parallel to that wall keeps the diagonal pieces from hitting you .",
+          "issue": "The quotes only say to walk parallel to the wall if Agahnim shoots crosses and never mention \"diagonal pieces.\""
+        },
+        {
+          "line": 174,
+          "text": "5. When he throws his weapon, get out of its path, then hit him with three more spins . You can finish him before his se",
+          "issue": "The step adds that you can finish him before his second bat attack, which none of the quotes state."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,971 @@
+{
+  "format": "prose",
+  "true_100_criteria": {
+    "genre": "Action-Adventure",
+    "categories": [
+      {
+        "name": "Instruments of the Sirens",
+        "description": "All eight instruments, one at the end of each of the eight dungeons.",
+        "tracked_per_chapter": true
+      },
+      {
+        "name": "Heart Containers and Pieces of Heart",
+        "description": "All 8 boss Heart Containers and all 12 Pieces of Heart, for 14 hearts in total.",
+        "tracked_per_chapter": true
+      },
+      {
+        "name": "Secret Seashells",
+        "description": "All 26 Secret Seashells, including the Seashell Mansion prizes for exactly 5 and exactly 10 shells, then the Level 2 Sword for 20 or more. Shell numbers follow the guide by Dev (Shell #1 to #26).",
+        "tracked_per_chapter": true
+      },
+      {
+        "name": "Dungeon chests",
+        "description": "Every treasure chest in all eight dungeons.",
+        "tracked_per_chapter": true
+      },
+      {
+        "name": "Items, upgrades and side quests",
+        "description": "Shovel and Bow bought from the Town Tool Shop, the trading sequence to the Magnifying Lens, the Boomerang, all three Ocarina songs and all three Mad Batter capacity upgrades. This is the original Game Boy release: it has no Color Dungeon, no photo album and no tunics, so none of those are part of 100%.",
+        "tracked_per_chapter": true
+      }
+    ],
+    "chapter_checkpoints": [
+      "instruments",
+      "hearts",
+      "secret seashells",
+      "dungeon chests",
+      "upgrades and songs"
+    ]
+  },
+  "playthroughs": 1,
+  "playthrough_notes": "Every achievement fits in one deathless playthrough. A Dream Come True needs the game finished with zero deaths, so from the first minute treat every death as a reset: turn the game off without saving and reload. Choosing to save and continue after a death records it. Save in the first room of each dungeon on your first visit, before you touch any other room: the timed dungeon achievements count that first visit, and the boss challenges cannot be refought once you save after a failed attempt, so reset and reload instead. Never take the Seashell Mansion's sword until you hold all 26 Secret Seashells. Steal from the shop only once, at the very end, and never walk into the shop again afterwards.",
+  "settings_notes": "Hardcore mode. Play the US (English) version: a commenter reports that Bottle Blast does not unlock in the German version. Leaderboards must be enabled to see the optional kill counter used for Careful Planning Pays Off.",
+  "fact_ids": [
+    "ra-comments-1-2",
+    "ra-comments-3-6",
+    "ra-comments-16-4",
+    "ra-comments-2-8",
+    "ra-comments-2-1",
+    "ra-comments-50-1",
+    "ra-comments-40-7",
+    "gf1-38-2",
+    "gf1-36-3",
+    "gf5-108-1"
+  ],
+  "counter_totals": {
+    "Instruments": 8,
+    "Heart Containers": 8,
+    "Pieces of Heart": 12,
+    "Secret Seashells": 26,
+    "Mad Batter Upgrades": 3,
+    "Ocarina Songs": 3
+  },
+  "missables": [
+    {
+      "achievement_id": 1750,
+      "label": "A Dream Come True (no deaths all game)",
+      "deadline": "The whole game: one death that you save over ends it",
+      "chapter": 10,
+      "fact_ids": [
+        "ra-comments-16-1",
+        "ra-comments-3-6",
+        "ra-comments-16-4",
+        "gf5-108-1",
+        "gf1-17-7"
+      ]
+    },
+    {
+      "achievement_id": 647854,
+      "label": "Tail Blazer (Tail Cave under 3:30)",
+      "deadline": "Your first visit to Tail Cave; save in the first room before entering any other room",
+      "chapter": 1,
+      "fact_ids": [
+        "ra-comments-41-2",
+        "ra-comments-41-1"
+      ]
+    },
+    {
+      "achievement_id": 647895,
+      "label": "Whack-a-Tail (Moldorm, no damage, two swings at most)",
+      "deadline": "The Moldorm fight; it cannot be refought",
+      "chapter": 1,
+      "fact_ids": [
+        "ra-comments-2-8"
+      ]
+    },
+    {
+      "achievement_id": 647670,
+      "label": "Buy the Shovel",
+      "deadline": "Buy it with Rupees; never steal it",
+      "chapter": 2,
+      "fact_ids": [
+        "checklist-items-4-23",
+        "gf1-35-1",
+        "ra-comments-19-7"
+      ]
+    },
+    {
+      "achievement_id": 647855,
+      "label": "Got Through the Grotto (Bottle Grotto under 5:00)",
+      "deadline": "Your first clear of Bottle Grotto",
+      "chapter": 2,
+      "fact_ids": [
+        "ra-comments-42-1"
+      ]
+    },
+    {
+      "achievement_id": 647896,
+      "label": "Bottle Blast (Genie, no damage, only Bombs and Power Bracelet)",
+      "deadline": "The Genie fight; it cannot be refought",
+      "chapter": 2,
+      "fact_ids": [
+        "ra-comments-2-8",
+        "ra-comments-50-3",
+        "ra-comments-50-7"
+      ]
+    },
+    {
+      "achievement_id": 647667,
+      "label": "Seashell Mansion with exactly 5 shells",
+      "deadline": "Before you pick up a sixth Secret Seashell",
+      "chapter": 3,
+      "fact_ids": [
+        "gf1-51-6",
+        "gf5-93-1",
+        "gf5-107-2"
+      ]
+    },
+    {
+      "achievement_id": 647668,
+      "label": "Seashell Mansion with exactly 10 shells",
+      "deadline": "Before you pick up an eleventh Secret Seashell",
+      "chapter": 3,
+      "fact_ids": [
+        "gf1-51-11",
+        "gf5-107-2"
+      ]
+    },
+    {
+      "achievement_id": 647856,
+      "label": "Just a Key and I'll Do This in No Time (Key Cavern under 6:00)",
+      "deadline": "Your first clear of Key Cavern",
+      "chapter": 3,
+      "fact_ids": [
+        "ra-comments-43-1"
+      ]
+    },
+    {
+      "achievement_id": 647897,
+      "label": "Two for One (Slime Eyes, no damage, final blow to both halves in one swing)",
+      "deadline": "The Slime Eyes fight; it cannot be refought",
+      "chapter": 3,
+      "fact_ids": [
+        "ra-comments-2-8",
+        "ra-comments-51-6",
+        "ra-comments-51-2"
+      ]
+    },
+    {
+      "achievement_id": 647857,
+      "label": "It's Link's Tunnel's Now (Angler's Tunnel under 6:30)",
+      "deadline": "Your first clear of Angler's Tunnel",
+      "chapter": 4,
+      "fact_ids": [
+        "ra-comments-44-1",
+        "ra-comments-44-3"
+      ]
+    },
+    {
+      "achievement_id": 647898,
+      "label": "Keep Swimming (Angler Fish, no damage, hits only while bricks are on screen)",
+      "deadline": "The Angler Fish fight; it cannot be refought",
+      "chapter": 4,
+      "fact_ids": [
+        "ra-comments-2-8",
+        "ra-comments-52-3"
+      ]
+    },
+    {
+      "achievement_id": 647671,
+      "label": "Buy the Bow",
+      "deadline": "Buy it for 980 Rupees before you steal anything; never steal it",
+      "chapter": 5,
+      "fact_ids": [
+        "gf1-34-3",
+        "ra-comments-19-8",
+        "ra-comments-50-12"
+      ]
+    },
+    {
+      "achievement_id": 647858,
+      "label": "Maw-Dropper (Catfish's Maw under 8:00)",
+      "deadline": "Your first clear of Catfish's Maw",
+      "chapter": 5,
+      "fact_ids": [
+        "ra-comments-45-1",
+        "ra-comments-45-4"
+      ]
+    },
+    {
+      "achievement_id": 647899,
+      "label": "Come Out and Play! (Slime Eel, Hookshot used no more than twice)",
+      "deadline": "The Slime Eel fight; it cannot be refought",
+      "chapter": 5,
+      "fact_ids": [
+        "ra-comments-2-8",
+        "ra-comments-53-1",
+        "ra-comments-53-6"
+      ]
+    },
+    {
+      "achievement_id": 647859,
+      "label": "Face It, You Can't Catch Me (Face Shrine under 9:00)",
+      "deadline": "Your first clear of Face Shrine",
+      "chapter": 6,
+      "fact_ids": [
+        "ra-comments-46-1"
+      ]
+    },
+    {
+      "achievement_id": 647900,
+      "label": "Let's Save a Few Tiles (Facade, no damage, floor not fully destroyed)",
+      "deadline": "The Facade fight; it cannot be refought",
+      "chapter": 6,
+      "fact_ids": [
+        "ra-comments-2-8"
+      ]
+    },
+    {
+      "achievement_id": 647669,
+      "label": "Shell #23 needs the Flying Rooster",
+      "deadline": "Before you finish Eagle's Tower: the Flying Rooster does not come back with you afterwards",
+      "chapter": 7,
+      "fact_ids": [
+        "gf4-54-1",
+        "gf1-52-9",
+        "gf5-107-1",
+        "gf5-100-1"
+      ]
+    },
+    {
+      "achievement_id": 647860,
+      "label": "Speedy Climb (Eagle's Tower under 7:00)",
+      "deadline": "Your first clear of Eagle's Tower",
+      "chapter": 7,
+      "fact_ids": [
+        "ra-comments-47-6",
+        "ra-comments-47-7",
+        "ra-comments-47-5"
+      ]
+    },
+    {
+      "achievement_id": 647901,
+      "label": "Hook, Line and Sinker (Evil Eagle, no damage, only Hookshot and shield equipped)",
+      "deadline": "The Evil Eagle fight; it cannot be refought",
+      "chapter": 7,
+      "fact_ids": [
+        "ra-comments-2-8",
+        "gf5-52-4"
+      ]
+    },
+    {
+      "achievement_id": 647861,
+      "label": "The Tale of the Turtle and the Boy from Koholint (Turtle Rock under 8:30)",
+      "deadline": "Your first clear of Turtle Rock",
+      "chapter": 8,
+      "fact_ids": [
+        "ra-comments-48-1"
+      ]
+    },
+    {
+      "achievement_id": 647902,
+      "label": "Favorite Spot (Hot Head, no damage, no movement)",
+      "deadline": "The Hot Head fight; it cannot be refought",
+      "chapter": 8,
+      "fact_ids": [
+        "ra-comments-2-8",
+        "gf5-57-1",
+        "ra-comments-56-2"
+      ]
+    },
+    {
+      "achievement_id": 647669,
+      "label": "Every Nook and Trinket (all 26 Secret Seashells)",
+      "deadline": "Before you enter the Seashell Mansion with 20 or more shells: the Level 2 Sword turns every shell you have not found into Rupees",
+      "chapter": 9,
+      "fact_ids": [
+        "gf1-52-6",
+        "gf5-37-2",
+        "ra-comments-29-1",
+        "ra-comments-2-5"
+      ]
+    }
+  ],
+  "ponr": [
+    {
+      "label": "Claiming the Level 2 Sword",
+      "chapter": 9,
+      "warning": "Entering the Seashell Mansion with 20 or more Secret Seashells gives the Level 2 Sword, and from then on every shell you have not collected is replaced by Rupees. Enter only when you hold all 26.",
+      "fact_ids": [
+        "gf1-52-6",
+        "gf5-37-2",
+        "ra-comments-29-1"
+      ]
+    },
+    {
+      "label": "Entering the Wind Fish's Egg",
+      "chapter": 10,
+      "warning": "In front of the Wind Fish's Egg is the last place you can save. Finish every other achievement before you play the Ballad of the Wind Fish here.",
+      "fact_ids": [
+        "gf5-58-4"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Waking Up on Koholint: Mabe Village and Tail Cave",
+      "areas": [
+        "Tarin_House",
+        "Mabe_Village",
+        "Toronbo_Shores",
+        "Sword",
+        "Trendy_Game",
+        "Fishing_Pond",
+        "Mysterious_Woods",
+        "Witch_Hut",
+        "Tail_Cave",
+        "Roc_Feather",
+        "Moldorm"
+      ],
+      "achievement_ids": [
+        1717,
+        1720,
+        647854,
+        647895
+      ],
+      "fact_ids": [
+        "gf1-5-14",
+        "gf1-50-1",
+        "gf1-50-2",
+        "ra-comments-19-1",
+        "ra-comments-19-5",
+        "ra-comments-20-1",
+        "gf1-6-1",
+        "gf3-6-11",
+        "gf1-51-1"
+      ],
+      "counters": {
+        "Instruments": 1,
+        "Heart Containers": 1,
+        "Pieces of Heart": 2,
+        "Secret Seashells": 1,
+        "Mad Batter Upgrades": 0,
+        "Ocarina Songs": 0
+      },
+      "collectibles": {
+        "Secret Seashells": [
+          1
+        ],
+        "Pieces of Heart": [
+          1,
+          2
+        ]
+      },
+      "notes": "Shield from Tarin, Sword on Toronbo Shores (The Beginning of an Adventure). Start the trading sequence: win the Yoshi Doll at the Trendy Game, trade it to the Quadruplets' mother (Ribbon), the Ribbon to the small BowWow next to Madam MeowMeow's house (Dog Food), and the Dog Food to Sale on Toronbo Shores (Bananas). Shell #1 (bushes south of the shop), Piece #1 (Mabe Village well) and Piece #2 (Fishing Pond). Sleepy Toadstool to the Witch for Magic Powder, Tail Key in the Mysterious Woods. Tail Cave: save in the first room on your first entry and do not enter any other room before the timed run (Tail Blazer, under 3:30). Do not set up the Piece of Power here: that needs extra visits and is done on the Chapter 2 return. Moldorm must be beaten without taking damage and with no more than two sword swings (Whack-a-Tail); if you are hit, reset and reload instead of saving. Shell #3 behind Tail Cave's bombable wall needs Bombs, so the last chest waits for Chapter 2."
+    },
+    {
+      "n": 2,
+      "title": "BowWow, the Shovel and Bottle Grotto",
+      "areas": [
+        "Town_Tool_Shop",
+        "Shovel",
+        "Moblin_Cave",
+        "King_Moblin",
+        "Goponga_Swamp",
+        "Bottle_Grotto",
+        "Power_Bracelet",
+        "Genie",
+        "Tail_Cave",
+        "Mysterious_Woods"
+      ],
+      "achievement_ids": [
+        647670,
+        1724,
+        647660,
+        647855,
+        647896,
+        647659,
+        647677,
+        647673
+      ],
+      "fact_ids": [
+        "gf1-9-8",
+        "gf3-25-7",
+        "ra-comments-50-10",
+        "ra-comments-19-9",
+        "gf1-7-5",
+        "gf1-5-21",
+        "gf1-54-2",
+        "gf3-25-2",
+        "checklist-items-4-30",
+        "gf1-38-3",
+        "gf1-46-9",
+        "gf1-7-3",
+        "gf1-7-4",
+        "gf1-7-6",
+        "gf1-7-7",
+        "gf1-7-8",
+        "gf1-7-9",
+        "gf1-51-2",
+        "gf1-51-3",
+        "gf1-51-4",
+        "gf1-50-3",
+        "gf1-50-4"
+      ],
+      "counters": {
+        "Instruments": 1,
+        "Heart Containers": 1,
+        "Pieces of Heart": 2,
+        "Secret Seashells": 3,
+        "Mad Batter Upgrades": 1,
+        "Ocarina Songs": 0
+      },
+      "collectibles": {
+        "Secret Seashells": [
+          2,
+          3,
+          4
+        ],
+        "Pieces of Heart": [
+          3,
+          4
+        ]
+      },
+      "notes": "Buy the Shovel for 200 Rupees (never steal it); buying it puts Bombs on the shelf, so stock up before Bottle Grotto. Shell #2 (dig in the small doghouse room next to Madam MeowMeow's house). Piece #3 across the pits with Roc's Feather. Rescue BowWow from King Moblin, take him to Goponga Swamp to eat the flowers. Bottle Grotto: save in the first room on your first entry, clear it in under 5:00 (Got Through the Grotto). Genie must be beaten without taking damage and with only Bombs and the Power Bracelet equipped (Bottle Blast); reset and reload if you are hit. Open every Bottle Grotto chest (on the timed run if you can, otherwise afterwards). Then return to Tail Cave with Bombs: set up Careful Planning Pays Off there (a Piece of Power from the first enemy killed after entering; the drop needs about 30 kills at 3-6 hearts), then bomb the cracked wall for Shell #3 and finish the chests (Dungeon Delver). With the Power Bracelet: Shell #4 and Piece #4 in the Mysterious Woods, and the first Mad Batter (north of the woods cave). Take the Magic Powder upgrade from this Mad Batter (Powder Enthusiast); keep saying No until it is offered. Seashells now: 4. Do not enter the Seashell Mansion yet."
+    },
+    {
+      "n": 3,
+      "title": "Golden Leaves and Key Cavern",
+      "areas": [
+        "Ukuku_Prairie",
+        "Seashell_Mansion",
+        "Richard_Villa",
+        "Kanalet_Castle",
+        "Golden_Leaves",
+        "Pothole_Field",
+        "Key_Cavern",
+        "Pegasus_Boots",
+        "Slime_Eyes"
+      ],
+      "achievement_ids": [
+        1728,
+        647661,
+        647856,
+        647897,
+        647667,
+        647668,
+        1727
+      ],
+      "fact_ids": [
+        "gf1-53-4",
+        "gf1-53-5",
+        "gf5-93-1",
+        "gf3-10-9",
+        "gf3-10-10",
+        "ra-comments-51-2",
+        "ra-comments-30-1",
+        "gf1-46-6",
+        "gf1-9-6",
+        "gf1-9-7",
+        "gf1-9-8",
+        "gf1-9-9",
+        "gf1-9-10",
+        "gf1-9-11",
+        "gf1-9-12",
+        "gf1-9-13",
+        "gf1-10-1",
+        "gf1-10-2",
+        "gf1-10-3",
+        "gf1-10-4",
+        "gf1-10-5",
+        "gf1-10-6",
+        "gf1-10-7",
+        "gf1-10-8",
+        "gf1-10-9",
+        "gf1-10-10",
+        "gf1-10-11",
+        "gf1-51-5",
+        "gf1-51-6",
+        "gf1-51-7",
+        "gf1-51-8",
+        "gf1-51-9",
+        "gf1-51-10",
+        "gf1-51-11",
+        "gf1-51-12",
+        "gf1-50-5"
+      ],
+      "counters": {
+        "Instruments": 1,
+        "Heart Containers": 1,
+        "Pieces of Heart": 1,
+        "Secret Seashells": 8,
+        "Mad Batter Upgrades": 0,
+        "Ocarina Songs": 0
+      },
+      "collectibles": {
+        "Secret Seashells": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "Pieces of Heart": [
+          5
+        ]
+      },
+      "notes": "Seashell counting matters here. Collect Shell #5 so you hold exactly 5, then enter the Seashell Mansion: the prize is Shell #6 (Building a Shiny Collection). Then collect #7, #8, #9 and #10 so you hold exactly 10 and enter again: the prize is Shell #11 (Shinies Piling Up). Only after that take Shell #12 in Richard's secret passage. Trade the Bananas to Kiki at Kanalet Castle, collect Richard's five Golden Leaves, take the passage through Pothole Field to the Slime Key. Key Cavern: save in the first room on your first entry, clear it in under 6:00. Slime Eyes: no damage, final blow to both halves with one swing, and no Piece of Power active (a commenter says one can block it); reset and reload if you are hit. After Key Cavern you have 7 hearts; Slumbering Heart unlocks once you are back outside, not inside a cave. With the Pegasus Boots: Piece #5 in Ukuku Prairie. Give Tarin the Stick for the Honeycomb. Seashells now: 12."
+    },
+    {
+      "n": 4,
+      "title": "The Ocarina, Yarna Desert and Angler's Tunnel",
+      "areas": [
+        "Mabe_Village",
+        "Dream_Shrine",
+        "Ocarina",
+        "Animal_Village",
+        "Yarna_Desert",
+        "Lanmola",
+        "Angler_Key",
+        "Tal_Tal_Heights",
+        "Angler_Tunnel",
+        "Flippers",
+        "Angler_Fish"
+      ],
+      "achievement_ids": [
+        1734,
+        647662,
+        647857,
+        647898
+      ],
+      "fact_ids": [
+        "gf1-13-4",
+        "gf3-31-3",
+        "checklist-items-6-10",
+        "gf1-14-2",
+        "gf1-53-6",
+        "gf1-53-7",
+        "gf1-53-8",
+        "gf5-31-10",
+        "ra-comments-1-4",
+        "ra-comments-35-1",
+        "gf1-46-4",
+        "gf1-13-1",
+        "gf1-13-2",
+        "gf1-13-3",
+        "gf1-13-6",
+        "gf1-13-7",
+        "gf1-13-8",
+        "gf1-13-9",
+        "gf1-13-10",
+        "gf1-13-11",
+        "gf1-13-12",
+        "gf1-17-6",
+        "gf1-14-1",
+        "gf1-14-3",
+        "gf1-14-4",
+        "gf1-14-5",
+        "gf1-14-6",
+        "gf1-14-7",
+        "gf1-51-13",
+        "gf1-51-15",
+        "gf1-51-16",
+        "gf1-50-6"
+      ],
+      "counters": {
+        "Instruments": 1,
+        "Heart Containers": 1,
+        "Pieces of Heart": 1,
+        "Secret Seashells": 3,
+        "Mad Batter Upgrades": 0,
+        "Ocarina Songs": 1
+      },
+      "collectibles": {
+        "Secret Seashells": [
+          13,
+          15,
+          16
+        ],
+        "Pieces of Heart": [
+          6
+        ]
+      },
+      "notes": "Ocarina from the Dream Shrine; learn the Ballad of the Wind Fish from Marin (song 1 of 3). Take Marin to move the walrus into Yarna Desert. Trading: Honeycomb to Chef Bear (Pineapple), Pineapple to Papahl (Hibiscus), Hibiscus to the goat in Animal Village (Letter). Pegasus Boots shells: #13 (tree by the phone booth north of the Signpost Maze), #15 (tree west of Tail Cave), #16 in Yarna Desert. Beat Lanmola for the Angler Key; Piece #6 behind the bombable wall in that cave. Angler's Tunnel: save in the first room on your first entry, clear it in under 6:30. Do not use the Boots and Feather jump to open the north door in the early room: guides warn it can leave the dungeon impossible to finish. Angler Fish: no damage, and hit it only while falling bricks are on screen; Bomb Arrows reportedly do not count. A commenter got the chest achievement with 11 of 12 chests; open all 12. Seashells now: 15."
+    },
+    {
+      "n": 5,
+      "title": "Martha's Bay, the Bow and Catfish's Maw",
+      "areas": [
+        "Town_Tool_Shop",
+        "Bow",
+        "Animal_Village",
+        "Ghost_House",
+        "Martha_Bay",
+        "Catfish_Maw",
+        "Hookshot",
+        "Slime_Eel",
+        "Magnifying_Lens",
+        "Boomerang"
+      ],
+      "achievement_ids": [
+        647671,
+        1737,
+        647663,
+        647858,
+        647899,
+        647674,
+        647676,
+        1740
+      ],
+      "fact_ids": [
+        "gf1-17-1",
+        "gf1-17-2",
+        "gf1-17-3",
+        "gf1-17-4",
+        "gf1-17-6",
+        "gf1-54-3",
+        "gf4-78-9",
+        "gf5-36-6",
+        "gf4-79-10",
+        "gf1-53-10",
+        "gf1-53-11",
+        "gf1-53-12",
+        "gf1-53-13",
+        "gf1-34-2",
+        "gf1-56-1",
+        "checklist-items-8-3",
+        "ra-comments-19-8",
+        "ra-comments-45-2",
+        "gf1-46-7",
+        "gf3-43-1",
+        "checklist-items-7-10",
+        "gf3-12-12",
+        "gf3-14-4",
+        "gf3-43-2",
+        "gf3-43-3",
+        "gf5-107-13",
+        "gf5-20-5",
+        "gf1-17-5",
+        "gf1-17-7",
+        "gf1-17-8",
+        "gf1-17-9",
+        "gf1-51-14",
+        "gf1-52-1",
+        "gf1-52-2",
+        "gf1-52-3",
+        "gf1-52-4",
+        "gf1-50-7",
+        "gf1-50-8",
+        "gf1-50-9"
+      ],
+      "counters": {
+        "Instruments": 1,
+        "Heart Containers": 1,
+        "Pieces of Heart": 3,
+        "Secret Seashells": 5,
+        "Mad Batter Upgrades": 1,
+        "Ocarina Songs": 1
+      },
+      "collectibles": {
+        "Secret Seashells": [
+          14,
+          17,
+          18,
+          19,
+          20
+        ],
+        "Pieces of Heart": [
+          7,
+          8,
+          9
+        ]
+      },
+      "notes": "Learn Manbo's Mambo from Manbo next to Angler's Tunnel (song 2 of 3). Buy the Bow for 980 Rupees (the Trendy Game is the fastest way to raise the money); never steal it. The ghost follows you from outside Animal Village: take it to its house and grave, then Shell #19 is in the pot in its house. Flippers pickups: Piece #7 (Kanalet Castle moat), Piece #8 (cave east of Angler's Tunnel), Shells #18 and #20. Piece #9 in Animal Village needs a Bomb Arrow. Shells #14 and #17 need the Shovel. Second Mad Batter in Martha's Bay (Boots, Feather and Flippers): take the Bomb upgrade (Bombastic Side Eyes). Catfish's Maw: save in the first room on your first entry, clear it in under 8:00 (Bomb Arrows and Manbo's Mambo help). Slime Eel: use the Hookshot no more than twice. Trading after the Hookshot: Letter to Mr. Write (Broom), Broom to the old lady (Fishing Hook), Hook to the fisherman (Necklace), Necklace to Martha (Scale), Scale into the mermaid statue for the Magnifying Lens (True Sight). Then trade the Shovel for the Boomerang in the bombable cave on Toronbo Shores only after Shells #14 and #17 are dug up; the Goriya trades it back any time. Seashells now: 20. Do not enter the Seashell Mansion again until Chapter 9: with 20 or more you get the sword and lose every shell still out there."
+    },
+    {
+      "n": 6,
+      "title": "The Rapids and Face Shrine",
+      "areas": [
+        "Cemetery",
+        "Rapids_Ride",
+        "Face_Shrine_Area",
+        "Southern_Shrine",
+        "Armos_Knight",
+        "Face_Key",
+        "Face_Shrine",
+        "Facade"
+      ],
+      "achievement_ids": [
+        1742,
+        647664,
+        647859,
+        647900
+      ],
+      "fact_ids": [
+        "gf1-50-10",
+        "gf1-52-7",
+        "gf1-52-8",
+        "gf1-47-5",
+        "gf1-46-6",
+        "gf1-20-1",
+        "gf1-20-2",
+        "gf1-20-3",
+        "gf1-21-3",
+        "gf1-21-4",
+        "gf1-21-5"
+      ],
+      "counters": {
+        "Instruments": 1,
+        "Heart Containers": 1,
+        "Pieces of Heart": 1,
+        "Secret Seashells": 2,
+        "Mad Batter Upgrades": 0,
+        "Ocarina Songs": 0
+      },
+      "collectibles": {
+        "Secret Seashells": [
+          21,
+          22
+        ],
+        "Pieces of Heart": [
+          10
+        ]
+      },
+      "notes": "With the Hookshot: Piece #10 under the lower-right tombstone in the Cemetery. Ride the rapids, beat the Armos Knight in the Southern Shrine for the Face Key. Shell #21 under the bottom-right Armos statue in the statue maze. Face Shrine: save in the first room on your first entry, clear it in under 9:00 (a commenter calls the bomb-eating mini-boss the slowest part). Facade: no damage, and do not let it destroy all of the floor tiles. Shell #22 is in the chest on the island outside Face Shrine's back exit. Seashells now: 22."
+    },
+    {
+      "n": 7,
+      "title": "The Frog's Song, the Flying Rooster and Eagle's Tower",
+      "areas": [
+        "Signpost_Maze",
+        "Frog_Song",
+        "Mabe_Village",
+        "Flying_Rooster",
+        "Kanalet_Castle",
+        "Tal_Tal_Mountain_Range",
+        "Eagle_Tower",
+        "Mirror_Shield",
+        "Evil_Eagle"
+      ],
+      "achievement_ids": [
+        1739,
+        1744,
+        647665,
+        647860,
+        647901
+      ],
+      "fact_ids": [
+        "gf1-24-3",
+        "gf3-51-1",
+        "gf3-51-2",
+        "gf4-48-1",
+        "checklist-items-9-1",
+        "checklist-items-9-2",
+        "gf4-54-1",
+        "gf5-50-4",
+        "gf1-52-9",
+        "gf1-52-10",
+        "gf1-52-11",
+        "gf1-52-12",
+        "ra-comments-38-1",
+        "ra-comments-3-3",
+        "gf3-6-2",
+        "gf4-3-3",
+        "gf1-24-1",
+        "gf1-24-2",
+        "gf1-24-4",
+        "gf1-24-5",
+        "gf1-24-6",
+        "gf1-24-7",
+        "gf1-24-8",
+        "gf1-25-1",
+        "gf1-25-3"
+      ],
+      "counters": {
+        "Instruments": 1,
+        "Heart Containers": 1,
+        "Pieces of Heart": 0,
+        "Secret Seashells": 4,
+        "Mad Batter Upgrades": 0,
+        "Ocarina Songs": 1
+      },
+      "collectibles": {
+        "Secret Seashells": [
+          23,
+          24,
+          25,
+          26
+        ]
+      },
+      "notes": "Learn the Frog's Song of Soul from Mamu in the Signpost Maze (song 3 of 3, Music Man). Push the rooster statue in Mabe Village with the L-2 Power Bracelet and play the Frog's Song to revive the Flying Rooster. While the rooster is with you, fly to Shell #23 west of the Kanalet Castle gates: the rooster stays outside Eagle's Tower and is gone once you finish it. Shell #26 under the stones east of the Hen House, Shell #24 in the caves on the way to the tower. Get the Bird Key and open Eagle's Tower. Eagle's Tower: save in the first room on your first entry, clear it in under 7:00 (spam the grab on the lever to stop the blocks; Bomb Arrows on the boss). Shell #25 is inside, below the hole in the Hinox room. The Wrecking Ball can get stuck in a chest, so keep it clear of them. Evil Eagle: no damage, with only the Hookshot and the shield equipped. A commenter reports the Sky Trove counter checks fewer chests than the tower has; open them all. Seashells now: 26."
+    },
+    {
+      "n": 8,
+      "title": "Heading West: Turtle Rock",
+      "areas": [
+        "Tal_Tal_Mountain_Range",
+        "Turtle_Rock",
+        "Hot_Head"
+      ],
+      "achievement_ids": [
+        647675,
+        1747,
+        647666,
+        647861,
+        647902,
+        1745
+      ],
+      "fact_ids": [
+        "gf1-28-3",
+        "gf1-28-5",
+        "gf1-54-4",
+        "gf4-78-10",
+        "gf5-53-1",
+        "gf1-47-6",
+        "gf1-30-3",
+        "gf1-50-11",
+        "gf1-50-12",
+        "ra-comments-31-1",
+        "ra-comments-31-2",
+        "ra-comments-47-2",
+        "gf1-28-1",
+        "gf1-28-2",
+        "gf1-28-4",
+        "gf1-28-6",
+        "gf1-28-7"
+      ],
+      "counters": {
+        "Instruments": 1,
+        "Heart Containers": 1,
+        "Pieces of Heart": 2,
+        "Secret Seashells": 0,
+        "Mad Batter Upgrades": 1,
+        "Ocarina Songs": 0
+      },
+      "collectibles": {
+        "Pieces of Heart": [
+          11,
+          12
+        ]
+      },
+      "notes": "Hookshot across the broken bridge west of the Hen House and rescue Marin. Piece #11 in the cave west of the broken bridge (bomb the southern wall). Third Mad Batter on the plateau by the 50-Rupee chest: take the Arrow upgrade (Unencumbered). Play the Frog's Song at the turtle head and beat it to open Turtle Rock. Turtle Rock: save in the first room on your first entry, clear it in under 8:30 (the Boomerang speeds up the devils). Hot Head: no damage and do not move during the fight; stand by the entrance, fire the Fire Rod, and stay put until the Heart Container lands on you. Piece #12 is on the ledge outside the dungeon's upper exit. The 14th heart unlocks Awakened Heart."
+    },
+    {
+      "n": 9,
+      "title": "The Seashell Sword and the Shop Theft",
+      "areas": [
+        "Seashell_Mansion",
+        "Koholint_Sword",
+        "Shell_Lockout",
+        "Town_Tool_Shop"
+      ],
+      "achievement_ids": [
+        1736,
+        647669,
+        647672
+      ],
+      "fact_ids": [
+        "gf1-36-4",
+        "checklist-items-7-7",
+        "gf1-52-6",
+        "gf5-37-2",
+        "ra-comments-29-1",
+        "ra-comments-28-1",
+        "checklist-items-2-5",
+        "gf1-56-3",
+        "gf4-78-1",
+        "gf4-101-5",
+        "ra-comments-50-12",
+        "ra-comments-20-1",
+        "gf1-17-7"
+      ],
+      "counters": {
+        "Instruments": 0,
+        "Heart Containers": 0,
+        "Pieces of Heart": 0,
+        "Secret Seashells": 0,
+        "Mad Batter Upgrades": 0,
+        "Ocarina Songs": 0
+      },
+      "notes": "Check you hold all 26 Secret Seashells, then enter the Seashell Mansion: the Level 2 Sword unlocks She Sells Seashells by the Sea Shore and Every Nook and Trinket. Then stock up on Arrows and Bombs at the Town Tool Shop (the final fight needs about 20 Arrows), save, and steal one item: pick it up, walk around the shopkeeper while he looks away and leave (A Little Distracted, Are You?). From now on everyone calls you THIEF and walking back into the shop kills you, which would cost A Dream Come True, so never enter it again."
+    },
+    {
+      "n": 10,
+      "title": "The Wind Fish's Egg",
+      "areas": [
+        "Final_Save",
+        "Wind_Fish_Egg",
+        "Shadow_Nightmares"
+      ],
+      "achievement_ids": [
+        1748,
+        1750,
+        647903
+      ],
+      "fact_ids": [
+        "gf4-80-4",
+        "gf3-62-5",
+        "gf5-58-3",
+        "gf5-58-4",
+        "gf4-73-7",
+        "gf5-59-7",
+        "ra-comments-57-3",
+        "ra-comments-57-5",
+        "ra-comments-4-1",
+        "gf5-58-1",
+        "gf1-32-4"
+      ],
+      "counters": {
+        "Instruments": 0,
+        "Heart Containers": 0,
+        "Pieces of Heart": 0,
+        "Secret Seashells": 0,
+        "Mad Batter Upgrades": 0,
+        "Ocarina Songs": 0
+      },
+      "notes": "Read the Wind Fish's Egg directions in the Mabe Village library with the Magnifying Lens. Save in front of the Egg, then play the Ballad of the Wind Fish. The End of the Nightmare: beat every Shadow Nightmare with no damage, never equip the Boomerang, and pause no more than once. Go in with the sword and Magic Powder, and use your one pause to switch to the Bow and Roc's Feather for Dethl (Arrows into its eye, about 20). If you are hit, reset and reload the save at the Egg. Winning with zero deaths on the file also unlocks A Dream Come True and It Was All a Dream."
+    }
+  ],
+  "unverifiable_achievement_ids": [],
+  "open_questions": [
+    {
+      "question": "Do the timed dungeon achievements other than Tail Blazer still count if you leave the dungeon or reload partway through?",
+      "guidance": "No source says. Run each dungeon on your first entry from a save in its first room, straight through to the instrument; if the run fails, reset and reload that save rather than continuing.",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "question": "Does a revival by Secret Medicine count as a death for A Dream Come True?",
+      "guidance": "A commenter asked and nobody answered. Keep Secret Medicine as a safety net, but if your hearts ever run out, reset without saving and reload your last save."
+    },
+    {
+      "question": "Which items can still be stolen once the Shovel and Bow are bought, and does any stolen item unlock A Little Distracted, Are You?",
+      "guidance": "The guides say stealing any shop item makes everyone call you THIEF. Steal one item that is still on the shelf in Chapter 9, after both purchases and after stocking Arrows and Bombs, and never enter the shop again.",
+      "chapters": [
+        9
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "beginner_friendliness": 88,
+  "issues": [
+    {
+      "id": "ISS-1",
+      "severity": "major",
+      "category": "route-accuracy",
+      "status": "fixed",
+      "file": "08_chapters/03.md",
+      "line": 264,
+      "description": "Key Cavern: route jumped from the Room 16 Map chest straight to the Dodongo Snakes. gf5 sends the player back to Room 14 and out its north door to the mini-boss (gf4-19-10, gf3-28-13 agree). Added the step."
+    },
+    {
+      "id": "ISS-2",
+      "severity": "major",
+      "category": "route-accuracy",
+      "status": "fixed",
+      "file": "08_chapters/03.md",
+      "line": 283,
+      "description": "Key Cavern: after the Vacuum Mouth key and Room 4, the route said 'From Room 13' without telling the player to take the entrance warp back up and walk to Room 13 (gf5: 'Step into the warp portal at the start of the dungeon... Go back to Room 13'). Added a 'Back to Room 13' step, noting it is needed on the timed run too."
+    },
+    {
+      "id": "ISS-3",
+      "severity": "major",
+      "category": "achievement-route",
+      "status": "fixed",
+      "file": "08_chapters/09.md",
+      "line": 94,
+      "description": "Planner open question 3 (what can be stolen late): the theft step only said 'unconfirmed'. Added what the guides say stays on the shelf after the Shovel and Bow (Recovery Hearts 3 for 10, shield 20, Bombs, Arrows; gf5-7-9, gf5-7-11), that the guides only describe stealing the Bow, and a reset-and-try-another fallback if no THIEF message appears. No source confirms which items trigger A Little Distracted, Are You?"
+    },
+    {
+      "id": "ISS-4",
+      "severity": "major",
+      "category": "leaked-label",
+      "status": "fixed",
+      "file": "08_chapters/08.md",
+      "line": 76,
+      "description": "Internal pipeline jargon 'The spine guide' appeared three times in Chapter 8 (lines 76, 123, 259) and 'The route plan is' in Chapter 9. Reworded to 'One guide' / 'Another guide' and gave the 20-arrow reason with a citation (gf1-49-7)."
+    },
+    {
+      "id": "ISS-5",
+      "severity": "minor",
+      "category": "accuracy",
+      "status": "fixed",
+      "file": "08_chapters/00_overview.md",
+      "line": 35,
+      "description": "Planner open question 2 (Secret Medicine revival vs A Dream Come True): every chapter correctly calls it unconfirmed and advises reset-and-reload. Added the evidence both ways to the overview: gf4 says the medicine refills hearts 'so you don't die', commenters think the achievement reads the save file's death counter, and the one player who asked after a failed run got no answer (ra-comments-16-7)."
+    },
+    {
+      "id": "ISS-6",
+      "severity": "minor",
+      "category": "clarity",
+      "status": "fixed",
+      "file": "08_chapters/06.md",
+      "line": 205,
+      "description": "Broken sentence 'Unable to verify from collected sources. whether the island chest counts toward Enshrined Riches.' Rewritten as a plain statement with 'open it either way'."
+    },
+    {
+      "id": "ISS-7",
+      "severity": "minor",
+      "category": "accuracy",
+      "status": "fixed",
+      "file": "08_chapters/10.md",
+      "line": 23,
+      "description": "Said one guide recommends 'buying' the Boomerang for the final fight; gf5-58-5 only lists it among items used, and the Boomerang is traded, not bought. Reworded."
+    },
+    {
+      "id": "ISS-8",
+      "severity": "minor",
+      "category": "navigation",
+      "status": "fixed",
+      "file": "08_chapters/06.md",
+      "line": 81,
+      "description": "QA brief-section warnings: Southern Shrine (17 words), Flippers in Chapter 4 (34 words) and Seashell Sword lockout in Chapter 9 (33 words). Expanded each with cited steps (equip Bow and Feather before the Armos Knight room, what the Flippers unlock in Angler's Tunnel, which chest turns to 20 Rupees after the sword)."
+    },
+    {
+      "id": "ISS-9",
+      "severity": "minor",
+      "category": "boss",
+      "status": "open",
+      "file": "08_chapters/01.md",
+      "line": 287,
+      "description": "Whack-a-Tail (Moldorm, at most two sword swings): no collected source gives a two-swing method or says whether a charged spin counts as one swing. The chapter says so honestly; a Stage 2 source for this would improve it. The only corner/spin-attack Moldorm tip in ra-comments is about the final Nightmare's Moldorm form, not Tail Cave."
+    },
+    {
+      "id": "ISS-10",
+      "severity": "minor",
+      "category": "accuracy",
+      "status": "fixed",
+      "file": "08_chapters/00_overview.md",
+      "line": 48,
+      "description": "Checked planner open question 1 (leaving a dungeon mid-run vs timed achievements 647854-647861) and found no error. The only evidence is the Tail Blazer description (start from a first-room save if no other room was visited) and one commenter who believes the dungeon must be untouched (ra-comments-41-2). Every dungeon chapter says the same: save in the first room on the first visit, run straight to the instrument, reset and reload on failure, and treat leaving mid-run as unconfirmed. No change needed. DX check: no Color Dungeon, photo, tunic or other DX-only content appears in any chapter ('Deluxe Shovel' is the GB shop's own name, gf5-7-10)."
+    }
+  ]
+}

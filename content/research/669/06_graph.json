@@ -1,0 +1,1989 @@
+{
+  "nodes": [
+    {
+      "id": "Tarin_House",
+      "label": "Tarin's House",
+      "kind": "area",
+      "fact_ids": [
+        "checklist-items-3-1",
+        "gf3-12-17"
+      ]
+    },
+    {
+      "id": "Mabe_Village",
+      "label": "Mabe Village",
+      "kind": "area",
+      "fact_ids": [
+        "checklist-items-2-5",
+        "gf1-5-14",
+        "gf1-35-1"
+      ]
+    },
+    {
+      "id": "Town_Tool_Shop",
+      "label": "Town Tool Shop",
+      "kind": "area",
+      "fact_ids": [
+        "gf4-78-1",
+        "gf1-56-3",
+        "gf1-56-4"
+      ]
+    },
+    {
+      "id": "Trendy_Game",
+      "label": "Trendy Game",
+      "kind": "area",
+      "fact_ids": [
+        "gf3-13-7",
+        "gf4-78-5",
+        "gf5-107-4"
+      ]
+    },
+    {
+      "id": "Fishing_Pond",
+      "label": "Fishing Pond",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-50-2",
+        "gf3-13-5"
+      ]
+    },
+    {
+      "id": "Toronbo_Shores",
+      "label": "Toronbo Shores",
+      "kind": "area",
+      "fact_ids": [
+        "checklist-items-3-2",
+        "gf3-6-3",
+        "checklist-items-3-9"
+      ]
+    },
+    {
+      "id": "Mysterious_Woods",
+      "label": "Mysterious Woods",
+      "kind": "area",
+      "fact_ids": [
+        "checklist-items-3-10",
+        "checklist-items-3-12",
+        "checklist-items-4-26"
+      ]
+    },
+    {
+      "id": "Witch_Hut",
+      "label": "Witch's Hut",
+      "kind": "area",
+      "fact_ids": [
+        "checklist-items-3-11",
+        "gf3-11-4"
+      ]
+    },
+    {
+      "id": "Tail_Cave",
+      "label": "Tail Cave",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-34-10",
+        "gf4-11-6",
+        "gf5-10-9"
+      ]
+    },
+    {
+      "id": "Moldorm",
+      "label": "Moldorm",
+      "kind": "boss",
+      "fact_ids": [
+        "checklist-items-3-18",
+        "gf1-47-7",
+        "gf1-6-19"
+      ]
+    },
+    {
+      "id": "Moblin_Cave",
+      "label": "Moblin Cave",
+      "kind": "area",
+      "fact_ids": [
+        "checklist-items-4-3",
+        "checklist-items-4-4",
+        "checklist-items-4-5"
+      ]
+    },
+    {
+      "id": "King_Moblin",
+      "label": "King Moblin",
+      "kind": "boss",
+      "fact_ids": [
+        "gf1-47-1",
+        "gf4-13-1"
+      ]
+    },
+    {
+      "id": "Goponga_Swamp",
+      "label": "Goponga Swamp",
+      "kind": "area",
+      "fact_ids": [
+        "gf4-13-4",
+        "gf4-13-5",
+        "gf1-47-1"
+      ]
+    },
+    {
+      "id": "Bottle_Grotto",
+      "label": "Bottle Grotto",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-47-8",
+        "gf4-15-7",
+        "checklist-items-4-7"
+      ]
+    },
+    {
+      "id": "Genie",
+      "label": "Genie",
+      "kind": "boss",
+      "fact_ids": [
+        "gf1-47-8",
+        "gf3-24-1",
+        "gf4-15-5"
+      ]
+    },
+    {
+      "id": "Koholint_Prairie",
+      "label": "Koholint Prairie",
+      "kind": "area",
+      "fact_ids": [
+        "checklist-items-4-28",
+        "checklist-items-4-29",
+        "gf4-76-12"
+      ]
+    },
+    {
+      "id": "Ukuku_Prairie",
+      "label": "Ukuku Prairie",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-53-5",
+        "gf4-82-1",
+        "checklist-items-4-41"
+      ]
+    },
+    {
+      "id": "Seashell_Mansion",
+      "label": "Seashell Mansion",
+      "kind": "area",
+      "fact_ids": [
+        "checklist-items-4-31",
+        "checklist-items-5-1",
+        "checklist-items-7-7"
+      ]
+    },
+    {
+      "id": "Richard_Villa",
+      "label": "Richard's Villa",
+      "kind": "area",
+      "fact_ids": [
+        "gf3-12-20",
+        "gf3-27-2",
+        "gf3-27-3"
+      ]
+    },
+    {
+      "id": "Kanalet_Castle",
+      "label": "Kanalet Castle",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-36-2",
+        "gf1-47-2",
+        "gf3-26-5"
+      ]
+    },
+    {
+      "id": "Pothole_Field",
+      "label": "Pothole Field",
+      "kind": "area",
+      "fact_ids": [
+        "checklist-items-4-39",
+        "checklist-items-4-40",
+        "gf1-51-12"
+      ]
+    },
+    {
+      "id": "Key_Cavern",
+      "label": "Key Cavern",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-12-3",
+        "gf3-29-2",
+        "gf3-30-5"
+      ]
+    },
+    {
+      "id": "Slime_Eyes",
+      "label": "Slime Eyes",
+      "kind": "boss",
+      "fact_ids": [
+        "checklist-items-5-10",
+        "gf1-12-4",
+        "gf1-48-1"
+      ]
+    },
+    {
+      "id": "Dream_Shrine",
+      "label": "Dream Shrine",
+      "kind": "area",
+      "fact_ids": [
+        "gf4-23-2",
+        "gf4-23-3",
+        "gf3-12-14"
+      ]
+    },
+    {
+      "id": "Animal_Village",
+      "label": "Animal Village",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-53-6",
+        "checklist-items-6-7",
+        "checklist-items-6-8"
+      ]
+    },
+    {
+      "id": "Yarna_Desert",
+      "label": "Yarna Desert",
+      "kind": "area",
+      "fact_ids": [
+        "checklist-items-6-11",
+        "gf1-46-5",
+        "gf1-50-6"
+      ]
+    },
+    {
+      "id": "Lanmola",
+      "label": "Lanmola",
+      "kind": "boss",
+      "fact_ids": [
+        "gf1-46-5",
+        "gf4-26-3",
+        "gf5-29-2"
+      ]
+    },
+    {
+      "id": "Tal_Tal_Heights",
+      "label": "Tal Tal Heights",
+      "kind": "area",
+      "fact_ids": [
+        "checklist-items-6-14",
+        "checklist-items-6-15",
+        "checklist-items-7-1"
+      ]
+    },
+    {
+      "id": "Angler_Tunnel",
+      "label": "Angler's Tunnel",
+      "kind": "area",
+      "fact_ids": [
+        "checklist-items-6-28",
+        "gf1-16-5",
+        "gf5-31-13"
+      ]
+    },
+    {
+      "id": "Angler_Fish",
+      "label": "Angler Fish",
+      "kind": "boss",
+      "fact_ids": [
+        "gf5-33-1",
+        "gf1-48-4",
+        "gf1-48-5"
+      ]
+    },
+    {
+      "id": "Martha_Bay",
+      "label": "Martha's Bay",
+      "kind": "area",
+      "fact_ids": [
+        "checklist-items-7-12",
+        "gf1-53-13",
+        "checklist-items-11-1"
+      ]
+    },
+    {
+      "id": "Ghost_House",
+      "label": "Ghost's House",
+      "kind": "area",
+      "fact_ids": [
+        "checklist-items-7-4",
+        "gf3-11-5"
+      ]
+    },
+    {
+      "id": "Cemetery",
+      "label": "Cemetery",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-50-10",
+        "gf4-74-11",
+        "gf4-74-14"
+      ]
+    },
+    {
+      "id": "Catfish_Maw",
+      "label": "Catfish's Maw",
+      "kind": "area",
+      "fact_ids": [
+        "checklist-items-7-24",
+        "checklist-items-7-27",
+        "gf3-41-4"
+      ]
+    },
+    {
+      "id": "Slime_Eel",
+      "label": "Slime Eel",
+      "kind": "boss",
+      "fact_ids": [
+        "gf4-71-1",
+        "gf1-48-6",
+        "gf4-40-1"
+      ]
+    },
+    {
+      "id": "Rapids_Ride",
+      "label": "Rapids Ride",
+      "kind": "area",
+      "fact_ids": [
+        "gf3-13-2",
+        "gf3-45-2",
+        "gf3-45-3"
+      ]
+    },
+    {
+      "id": "Face_Shrine_Area",
+      "label": "Face Shrine Area",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-52-7",
+        "gf3-45-8",
+        "gf3-45-9"
+      ]
+    },
+    {
+      "id": "Southern_Shrine",
+      "label": "Southern Shrine",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-21-2",
+        "checklist-items-8-5",
+        "checklist-items-8-6"
+      ]
+    },
+    {
+      "id": "Armos_Knight",
+      "label": "Armos Knight",
+      "kind": "boss",
+      "fact_ids": [
+        "gf1-21-2",
+        "checklist-items-8-6",
+        "gf1-21-1"
+      ]
+    },
+    {
+      "id": "Face_Shrine",
+      "label": "Face Shrine",
+      "kind": "area",
+      "fact_ids": [
+        "checklist-items-8-16",
+        "gf1-22-4",
+        "gf1-23-12"
+      ]
+    },
+    {
+      "id": "Facade",
+      "label": "Facade",
+      "kind": "boss",
+      "fact_ids": [
+        "gf4-71-2",
+        "gf1-48-9",
+        "gf4-46-8"
+      ]
+    },
+    {
+      "id": "Signpost_Maze",
+      "label": "Signpost Maze",
+      "kind": "area",
+      "fact_ids": [
+        "gf3-44-1",
+        "gf1-51-13",
+        "gf3-11-2"
+      ]
+    },
+    {
+      "id": "Tal_Tal_Mountain_Range",
+      "label": "Tal Tal Mountain Range",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-53-7",
+        "gf3-52-5",
+        "gf5-98-2"
+      ]
+    },
+    {
+      "id": "Eagle_Tower",
+      "label": "Eagle's Tower",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-34-12",
+        "checklist-items-9-5",
+        "checklist-items-9-8"
+      ]
+    },
+    {
+      "id": "Evil_Eagle",
+      "label": "Evil Eagle",
+      "kind": "boss",
+      "fact_ids": [
+        "checklist-items-9-7",
+        "gf1-27-4",
+        "gf1-48-11"
+      ]
+    },
+    {
+      "id": "Turtle_Rock",
+      "label": "Turtle Rock",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-34-6",
+        "gf3-61-4",
+        "checklist-items-10-5"
+      ]
+    },
+    {
+      "id": "Hot_Head",
+      "label": "Hot Head",
+      "kind": "boss",
+      "fact_ids": [
+        "gf1-48-13",
+        "checklist-items-10-7",
+        "gf1-48-14"
+      ]
+    },
+    {
+      "id": "Wind_Fish_Egg",
+      "label": "Wind Fish's Egg",
+      "kind": "area",
+      "fact_ids": [
+        "checklist-items-11-3",
+        "gf1-49-1",
+        "gf1-57-1"
+      ]
+    },
+    {
+      "id": "Shadow_Nightmares",
+      "label": "Shadow Nightmares (Dethl)",
+      "kind": "boss",
+      "fact_ids": [
+        "gf4-73-3",
+        "checklist-items-11-10",
+        "gf1-49-1",
+        "gf1-49-2"
+      ]
+    },
+    {
+      "id": "Sword",
+      "label": "Sword",
+      "kind": "key_item",
+      "fact_ids": [
+        "gf3-6-3",
+        "gf1-4-1"
+      ]
+    },
+    {
+      "id": "Roc_Feather",
+      "label": "Roc's Feather",
+      "kind": "key_item",
+      "fact_ids": [
+        "gf1-34-10",
+        "gf5-10-9"
+      ]
+    },
+    {
+      "id": "Shovel",
+      "label": "Shovel",
+      "kind": "item",
+      "fact_ids": [
+        "gf1-35-1",
+        "checklist-items-4-23"
+      ]
+    },
+    {
+      "id": "Power_Bracelet",
+      "label": "Power Bracelet",
+      "kind": "key_item",
+      "fact_ids": [
+        "checklist-items-4-18",
+        "gf1-8-15"
+      ]
+    },
+    {
+      "id": "Golden_Leaves",
+      "label": "Golden Leaves",
+      "kind": "key_item",
+      "fact_ids": [
+        "gf1-36-2",
+        "gf1-47-2"
+      ]
+    },
+    {
+      "id": "Pegasus_Boots",
+      "label": "Pegasus Boots",
+      "kind": "key_item",
+      "fact_ids": [
+        "gf3-29-2",
+        "checklist-items-5-19"
+      ]
+    },
+    {
+      "id": "Ocarina",
+      "label": "Ocarina",
+      "kind": "key_item",
+      "fact_ids": [
+        "gf4-23-3",
+        "gf4-3-11"
+      ]
+    },
+    {
+      "id": "Angler_Key",
+      "label": "Angler Key",
+      "kind": "key_item",
+      "fact_ids": [
+        "checklist-items-6-11",
+        "gf1-46-5"
+      ]
+    },
+    {
+      "id": "Flippers",
+      "label": "Flippers",
+      "kind": "key_item",
+      "fact_ids": [
+        "checklist-items-6-28",
+        "gf5-31-13"
+      ]
+    },
+    {
+      "id": "Bow",
+      "label": "Bow",
+      "kind": "item",
+      "fact_ids": [
+        "gf1-34-3",
+        "checklist-items-7-14"
+      ]
+    },
+    {
+      "id": "Hookshot",
+      "label": "Hookshot",
+      "kind": "key_item",
+      "fact_ids": [
+        "checklist-items-7-24",
+        "checklist-items-7-27"
+      ]
+    },
+    {
+      "id": "Magnifying_Lens",
+      "label": "Magnifying Lens",
+      "kind": "key_item",
+      "fact_ids": [
+        "gf1-53-13"
+      ]
+    },
+    {
+      "id": "Boomerang",
+      "label": "Boomerang",
+      "kind": "item",
+      "fact_ids": [
+        "gf1-56-1",
+        "checklist-items-8-3"
+      ]
+    },
+    {
+      "id": "Face_Key",
+      "label": "Face Key",
+      "kind": "key_item",
+      "fact_ids": [
+        "gf1-21-2",
+        "checklist-items-8-8"
+      ]
+    },
+    {
+      "id": "Frog_Song",
+      "label": "Frog's Song of Soul",
+      "kind": "key_item",
+      "fact_ids": [
+        "gf1-24-3"
+      ]
+    },
+    {
+      "id": "Flying_Rooster",
+      "label": "Flying Rooster",
+      "kind": "key_item",
+      "fact_ids": [
+        "gf1-24-5",
+        "gf3-51-3"
+      ]
+    },
+    {
+      "id": "Mirror_Shield",
+      "label": "Mirror Shield",
+      "kind": "key_item",
+      "fact_ids": [
+        "gf1-34-12",
+        "gf1-26-4"
+      ]
+    },
+    {
+      "id": "Koholint_Sword",
+      "label": "Level 2 Sword (Seashell Mansion)",
+      "kind": "item",
+      "fact_ids": [
+        "gf1-36-4",
+        "checklist-items-7-7"
+      ]
+    },
+    {
+      "id": "Shell_Lockout",
+      "label": "Seashell Sword lockout",
+      "kind": "missable",
+      "fact_ids": [
+        "gf1-52-6",
+        "gf5-37-2"
+      ]
+    },
+    {
+      "id": "Final_Save",
+      "label": "Last save point before the Wind Fish's Egg",
+      "kind": "ponr",
+      "fact_ids": [
+        "gf5-58-4"
+      ]
+    },
+    {
+      "id": "Ach_1717",
+      "label": "The Beginning of an Adventure",
+      "kind": "achievement",
+      "achievement_id": 1717
+    },
+    {
+      "id": "Ach_1720",
+      "label": "A Tail Cello",
+      "kind": "achievement",
+      "achievement_id": 1720
+    },
+    {
+      "id": "Ach_1724",
+      "label": "Bottle Horn",
+      "kind": "achievement",
+      "achievement_id": 1724
+    },
+    {
+      "id": "Ach_1728",
+      "label": "Cavern Bell",
+      "kind": "achievement",
+      "achievement_id": 1728
+    },
+    {
+      "id": "Ach_1734",
+      "label": "Angler's Harp",
+      "kind": "achievement",
+      "achievement_id": 1734
+    },
+    {
+      "id": "Ach_1737",
+      "label": "Catfish's Marimba",
+      "kind": "achievement",
+      "achievement_id": 1737
+    },
+    {
+      "id": "Ach_1742",
+      "label": "Triangle Face",
+      "kind": "achievement",
+      "achievement_id": 1742
+    },
+    {
+      "id": "Ach_1744",
+      "label": "Eagle Organ",
+      "kind": "achievement",
+      "achievement_id": 1744
+    },
+    {
+      "id": "Ach_1747",
+      "label": "Turtle Drum",
+      "kind": "achievement",
+      "achievement_id": 1747
+    },
+    {
+      "id": "Ach_1748",
+      "label": "It Was All a Dream",
+      "kind": "achievement",
+      "achievement_id": 1748
+    },
+    {
+      "id": "Ach_1750",
+      "label": "A Dream Come True",
+      "kind": "achievement",
+      "achievement_id": 1750
+    },
+    {
+      "id": "Ach_1740",
+      "label": "Washed Up Returner",
+      "kind": "achievement",
+      "achievement_id": 1740
+    },
+    {
+      "id": "Ach_647670",
+      "label": "Expensive for a Spade, But I Won't Resort to Thievery",
+      "kind": "achievement",
+      "achievement_id": 647670
+    },
+    {
+      "id": "Ach_647671",
+      "label": "A Bit More Expensive and My Coin Pouch Would Be Insufficient",
+      "kind": "achievement",
+      "achievement_id": 647671
+    },
+    {
+      "id": "Ach_647672",
+      "label": "A Little Distracted, Are You?",
+      "kind": "achievement",
+      "achievement_id": 647672
+    },
+    {
+      "id": "Ach_1739",
+      "label": "Music Man",
+      "kind": "achievement",
+      "achievement_id": 1739
+    },
+    {
+      "id": "Ach_647673",
+      "label": "Powder Enthusiast",
+      "kind": "achievement",
+      "achievement_id": 647673
+    },
+    {
+      "id": "Ach_647674",
+      "label": "Bombastic Side Eyes",
+      "kind": "achievement",
+      "achievement_id": 647674
+    },
+    {
+      "id": "Ach_647675",
+      "label": "Unencumbered",
+      "kind": "achievement",
+      "achievement_id": 647675
+    },
+    {
+      "id": "Ach_647676",
+      "label": "True Sight",
+      "kind": "achievement",
+      "achievement_id": 647676
+    },
+    {
+      "id": "Ach_647667",
+      "label": "Building a Shiny Collection",
+      "kind": "achievement",
+      "achievement_id": 647667
+    },
+    {
+      "id": "Ach_647668",
+      "label": "Shinies Piling Up",
+      "kind": "achievement",
+      "achievement_id": 647668
+    },
+    {
+      "id": "Ach_1736",
+      "label": "She Sells Seashells by the Sea Shore",
+      "kind": "achievement",
+      "achievement_id": 1736
+    },
+    {
+      "id": "Ach_647669",
+      "label": "Every Nook and Trinket",
+      "kind": "achievement",
+      "achievement_id": 647669
+    },
+    {
+      "id": "Ach_1727",
+      "label": "Slumbering Heart",
+      "kind": "achievement",
+      "achievement_id": 1727
+    },
+    {
+      "id": "Ach_1745",
+      "label": "Awakened Heart",
+      "kind": "achievement",
+      "achievement_id": 1745
+    },
+    {
+      "id": "Ach_647659",
+      "label": "Dungeon Delver",
+      "kind": "achievement",
+      "achievement_id": 647659
+    },
+    {
+      "id": "Ach_647660",
+      "label": "Treasures of the Swamp",
+      "kind": "achievement",
+      "achievement_id": 647660
+    },
+    {
+      "id": "Ach_647661",
+      "label": "Slimy Chests",
+      "kind": "achievement",
+      "achievement_id": 647661
+    },
+    {
+      "id": "Ach_647662",
+      "label": "Secret Goodies Behind the Waterfall",
+      "kind": "achievement",
+      "achievement_id": 647662
+    },
+    {
+      "id": "Ach_647663",
+      "label": "Sunken Boxes",
+      "kind": "achievement",
+      "achievement_id": 647663
+    },
+    {
+      "id": "Ach_647664",
+      "label": "Enshrined Riches",
+      "kind": "achievement",
+      "achievement_id": 647664
+    },
+    {
+      "id": "Ach_647665",
+      "label": "Sky Trove",
+      "kind": "achievement",
+      "achievement_id": 647665
+    },
+    {
+      "id": "Ach_647666",
+      "label": "I Like Turtles",
+      "kind": "achievement",
+      "achievement_id": 647666
+    },
+    {
+      "id": "Ach_647677",
+      "label": "Careful Planning Pays Off",
+      "kind": "achievement",
+      "achievement_id": 647677
+    },
+    {
+      "id": "Ach_647854",
+      "label": "Tail Blazer",
+      "kind": "achievement",
+      "achievement_id": 647854
+    },
+    {
+      "id": "Ach_647855",
+      "label": "Got Through the Grotto",
+      "kind": "achievement",
+      "achievement_id": 647855
+    },
+    {
+      "id": "Ach_647856",
+      "label": "Just a Key and I'll Do This in No Time",
+      "kind": "achievement",
+      "achievement_id": 647856
+    },
+    {
+      "id": "Ach_647857",
+      "label": "It's Link's Tunnel's Now",
+      "kind": "achievement",
+      "achievement_id": 647857
+    },
+    {
+      "id": "Ach_647858",
+      "label": "Maw-Dropper",
+      "kind": "achievement",
+      "achievement_id": 647858
+    },
+    {
+      "id": "Ach_647859",
+      "label": "Face It, You Can't Catch Me",
+      "kind": "achievement",
+      "achievement_id": 647859
+    },
+    {
+      "id": "Ach_647860",
+      "label": "Speedy Climb",
+      "kind": "achievement",
+      "achievement_id": 647860
+    },
+    {
+      "id": "Ach_647861",
+      "label": "The Tale of the Turtle and the Boy from Koholint",
+      "kind": "achievement",
+      "achievement_id": 647861
+    },
+    {
+      "id": "Ach_647895",
+      "label": "Whack-a-Tail",
+      "kind": "achievement",
+      "achievement_id": 647895
+    },
+    {
+      "id": "Ach_647896",
+      "label": "Bottle Blast",
+      "kind": "achievement",
+      "achievement_id": 647896
+    },
+    {
+      "id": "Ach_647897",
+      "label": "Two for One",
+      "kind": "achievement",
+      "achievement_id": 647897
+    },
+    {
+      "id": "Ach_647898",
+      "label": "Keep Swimming",
+      "kind": "achievement",
+      "achievement_id": 647898
+    },
+    {
+      "id": "Ach_647899",
+      "label": "Come Out and Play!",
+      "kind": "achievement",
+      "achievement_id": 647899
+    },
+    {
+      "id": "Ach_647900",
+      "label": "Let's Save a Few Tiles",
+      "kind": "achievement",
+      "achievement_id": 647900
+    },
+    {
+      "id": "Ach_647901",
+      "label": "Hook, Line and Sinker",
+      "kind": "achievement",
+      "achievement_id": 647901
+    },
+    {
+      "id": "Ach_647902",
+      "label": "Favorite Spot",
+      "kind": "achievement",
+      "achievement_id": 647902
+    },
+    {
+      "id": "Ach_647903",
+      "label": "The End of the Nightmare",
+      "kind": "achievement",
+      "achievement_id": 647903
+    }
+  ],
+  "edges": [
+    {
+      "from": "Tarin_House",
+      "to": "Mabe_Village",
+      "kind": "leads_to",
+      "fact_ids": [
+        "checklist-items-3-2"
+      ]
+    },
+    {
+      "from": "Mabe_Village",
+      "to": "Toronbo_Shores",
+      "kind": "leads_to",
+      "fact_ids": [
+        "checklist-items-3-2"
+      ]
+    },
+    {
+      "from": "Toronbo_Shores",
+      "to": "Sword",
+      "kind": "contains",
+      "fact_ids": [
+        "gf3-6-3"
+      ]
+    },
+    {
+      "from": "Mabe_Village",
+      "to": "Mysterious_Woods",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf4-41-2",
+        "gf4-7-5"
+      ]
+    },
+    {
+      "from": "Mysterious_Woods",
+      "to": "Witch_Hut",
+      "kind": "leads_to",
+      "fact_ids": [
+        "checklist-items-3-12",
+        "checklist-items-4-2"
+      ]
+    },
+    {
+      "from": "Mysterious_Woods",
+      "to": "Tail_Cave",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-6-1"
+      ],
+      "label": "Tail Key"
+    },
+    {
+      "from": "Tail_Cave",
+      "to": "Roc_Feather",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-34-10",
+        "gf5-10-9"
+      ]
+    },
+    {
+      "from": "Tail_Cave",
+      "to": "Moldorm",
+      "kind": "contains",
+      "fact_ids": [
+        "gf3-20-4",
+        "gf3-38-8"
+      ]
+    },
+    {
+      "from": "Moldorm",
+      "to": "Moblin_Cave",
+      "kind": "leads_to",
+      "fact_ids": [
+        "checklist-items-4-3",
+        "checklist-items-4-4"
+      ],
+      "label": "BowWow kidnapped"
+    },
+    {
+      "from": "Moblin_Cave",
+      "to": "King_Moblin",
+      "kind": "contains",
+      "fact_ids": [
+        "checklist-items-4-4"
+      ]
+    },
+    {
+      "from": "King_Moblin",
+      "to": "Goponga_Swamp",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-7-8"
+      ]
+    },
+    {
+      "from": "Mabe_Village",
+      "to": "Town_Tool_Shop",
+      "kind": "leads_to",
+      "fact_ids": [
+        "checklist-items-4-23"
+      ]
+    },
+    {
+      "from": "Town_Tool_Shop",
+      "to": "Shovel",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-35-1"
+      ]
+    },
+    {
+      "from": "Goponga_Swamp",
+      "to": "Bottle_Grotto",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf4-13-5"
+      ]
+    },
+    {
+      "from": "Bottle_Grotto",
+      "to": "Power_Bracelet",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-47-8",
+        "checklist-items-4-7"
+      ]
+    },
+    {
+      "from": "Bottle_Grotto",
+      "to": "Genie",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-47-8"
+      ]
+    },
+    {
+      "from": "Genie",
+      "to": "Ukuku_Prairie",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-53-5",
+        "gf4-82-1"
+      ]
+    },
+    {
+      "from": "Ukuku_Prairie",
+      "to": "Seashell_Mansion",
+      "kind": "leads_to",
+      "fact_ids": [
+        "checklist-items-4-31"
+      ]
+    },
+    {
+      "from": "Ukuku_Prairie",
+      "to": "Richard_Villa",
+      "kind": "leads_to",
+      "fact_ids": [
+        "checklist-items-5-3",
+        "checklist-items-5-4"
+      ]
+    },
+    {
+      "from": "Richard_Villa",
+      "to": "Kanalet_Castle",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf4-17-3"
+      ]
+    },
+    {
+      "from": "Kanalet_Castle",
+      "to": "Golden_Leaves",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-36-2",
+        "gf1-47-2"
+      ]
+    },
+    {
+      "from": "Golden_Leaves",
+      "to": "Pothole_Field",
+      "kind": "unlocks",
+      "fact_ids": [
+        "checklist-items-4-39",
+        "checklist-items-4-40"
+      ]
+    },
+    {
+      "from": "Pothole_Field",
+      "to": "Key_Cavern",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-53-5",
+        "checklist-items-4-40"
+      ],
+      "label": "Slime Key"
+    },
+    {
+      "from": "Key_Cavern",
+      "to": "Pegasus_Boots",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-12-3",
+        "gf3-29-2"
+      ]
+    },
+    {
+      "from": "Key_Cavern",
+      "to": "Slime_Eyes",
+      "kind": "contains",
+      "fact_ids": [
+        "gf3-30-5",
+        "gf4-21-2"
+      ]
+    },
+    {
+      "from": "Slime_Eyes",
+      "to": "Dream_Shrine",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf3-31-3",
+        "gf4-23-2"
+      ]
+    },
+    {
+      "from": "Dream_Shrine",
+      "to": "Ocarina",
+      "kind": "contains",
+      "fact_ids": [
+        "gf4-23-3",
+        "gf4-3-11"
+      ]
+    },
+    {
+      "from": "Mabe_Village",
+      "to": "Animal_Village",
+      "kind": "leads_to",
+      "fact_ids": [
+        "checklist-items-6-10"
+      ],
+      "label": "Marin moves the walrus"
+    },
+    {
+      "from": "Animal_Village",
+      "to": "Yarna_Desert",
+      "kind": "leads_to",
+      "fact_ids": [
+        "checklist-items-6-11",
+        "gf5-88-2"
+      ]
+    },
+    {
+      "from": "Yarna_Desert",
+      "to": "Lanmola",
+      "kind": "contains",
+      "fact_ids": [
+        "checklist-items-6-11",
+        "gf1-46-5"
+      ]
+    },
+    {
+      "from": "Lanmola",
+      "to": "Angler_Key",
+      "kind": "unlocks",
+      "fact_ids": [
+        "checklist-items-6-11",
+        "gf1-46-5"
+      ]
+    },
+    {
+      "from": "Angler_Key",
+      "to": "Tal_Tal_Heights",
+      "kind": "leads_to",
+      "fact_ids": [
+        "checklist-items-6-14",
+        "checklist-items-6-15"
+      ]
+    },
+    {
+      "from": "Tal_Tal_Heights",
+      "to": "Angler_Tunnel",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-16-4",
+        "gf5-33-1"
+      ]
+    },
+    {
+      "from": "Angler_Tunnel",
+      "to": "Flippers",
+      "kind": "contains",
+      "fact_ids": [
+        "checklist-items-6-28",
+        "gf5-31-13"
+      ]
+    },
+    {
+      "from": "Angler_Tunnel",
+      "to": "Angler_Fish",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-16-4",
+        "gf5-33-1"
+      ]
+    },
+    {
+      "from": "Angler_Fish",
+      "to": "Martha_Bay",
+      "kind": "leads_to",
+      "fact_ids": [
+        "checklist-items-7-12",
+        "checklist-items-11-1"
+      ]
+    },
+    {
+      "from": "Town_Tool_Shop",
+      "to": "Bow",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-34-3"
+      ]
+    },
+    {
+      "from": "Animal_Village",
+      "to": "Ghost_House",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-17-4"
+      ],
+      "label": "Ghost follows Link"
+    },
+    {
+      "from": "Martha_Bay",
+      "to": "Catfish_Maw",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf4-33-8"
+      ]
+    },
+    {
+      "from": "Catfish_Maw",
+      "to": "Hookshot",
+      "kind": "contains",
+      "fact_ids": [
+        "checklist-items-7-24",
+        "checklist-items-7-27"
+      ]
+    },
+    {
+      "from": "Catfish_Maw",
+      "to": "Slime_Eel",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-19-16",
+        "gf4-71-1"
+      ]
+    },
+    {
+      "from": "Hookshot",
+      "to": "Magnifying_Lens",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-53-13"
+      ]
+    },
+    {
+      "from": "Magnifying_Lens",
+      "to": "Boomerang",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-34-2",
+        "gf1-56-1"
+      ]
+    },
+    {
+      "from": "Toronbo_Shores",
+      "to": "Boomerang",
+      "kind": "contains",
+      "fact_ids": [
+        "checklist-items-8-3"
+      ]
+    },
+    {
+      "from": "Hookshot",
+      "to": "Cemetery",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-50-10"
+      ]
+    },
+    {
+      "from": "Slime_Eel",
+      "to": "Rapids_Ride",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf3-13-2",
+        "gf3-45-2"
+      ]
+    },
+    {
+      "from": "Rapids_Ride",
+      "to": "Face_Shrine_Area",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-52-7",
+        "gf3-45-7"
+      ]
+    },
+    {
+      "from": "Face_Shrine_Area",
+      "to": "Southern_Shrine",
+      "kind": "leads_to",
+      "fact_ids": [
+        "checklist-items-8-5"
+      ]
+    },
+    {
+      "from": "Southern_Shrine",
+      "to": "Armos_Knight",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-21-2",
+        "checklist-items-8-6"
+      ]
+    },
+    {
+      "from": "Armos_Knight",
+      "to": "Face_Key",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-21-2",
+        "checklist-items-8-8"
+      ]
+    },
+    {
+      "from": "Face_Key",
+      "to": "Face_Shrine",
+      "kind": "unlocks",
+      "fact_ids": [
+        "checklist-items-8-8",
+        "gf3-46-8"
+      ]
+    },
+    {
+      "from": "Face_Shrine",
+      "to": "Facade",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-23-12",
+        "gf4-71-2"
+      ]
+    },
+    {
+      "from": "Facade",
+      "to": "Signpost_Maze",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf4-46-11"
+      ]
+    },
+    {
+      "from": "Signpost_Maze",
+      "to": "Frog_Song",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-24-3"
+      ]
+    },
+    {
+      "from": "Frog_Song",
+      "to": "Flying_Rooster",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-24-5",
+        "gf3-51-3"
+      ]
+    },
+    {
+      "from": "Flying_Rooster",
+      "to": "Tal_Tal_Mountain_Range",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf3-52-5",
+        "gf3-53-4"
+      ]
+    },
+    {
+      "from": "Tal_Tal_Mountain_Range",
+      "to": "Eagle_Tower",
+      "kind": "leads_to",
+      "fact_ids": [
+        "checklist-items-9-12",
+        "gf1-34-12"
+      ]
+    },
+    {
+      "from": "Eagle_Tower",
+      "to": "Mirror_Shield",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-34-12",
+        "checklist-items-9-5"
+      ]
+    },
+    {
+      "from": "Eagle_Tower",
+      "to": "Evil_Eagle",
+      "kind": "contains",
+      "fact_ids": [
+        "checklist-items-9-7",
+        "checklist-items-9-8"
+      ]
+    },
+    {
+      "from": "Evil_Eagle",
+      "to": "Turtle_Rock",
+      "kind": "leads_to",
+      "fact_ids": [
+        "checklist-items-10-10",
+        "gf1-34-6"
+      ]
+    },
+    {
+      "from": "Frog_Song",
+      "to": "Turtle_Rock",
+      "kind": "requires",
+      "fact_ids": [
+        "gf1-47-6"
+      ]
+    },
+    {
+      "from": "Turtle_Rock",
+      "to": "Hot_Head",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-48-13",
+        "checklist-items-10-7"
+      ]
+    },
+    {
+      "from": "Hot_Head",
+      "to": "Seashell_Mansion",
+      "kind": "leads_to",
+      "fact_ids": [
+        "checklist-items-7-7"
+      ],
+      "label": "26 shells"
+    },
+    {
+      "from": "Seashell_Mansion",
+      "to": "Koholint_Sword",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-36-4"
+      ]
+    },
+    {
+      "from": "Koholint_Sword",
+      "to": "Shell_Lockout",
+      "kind": "missable_before",
+      "fact_ids": [
+        "gf1-52-6",
+        "ra-comments-29-1"
+      ]
+    },
+    {
+      "from": "Hot_Head",
+      "to": "Final_Save",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf5-58-4"
+      ]
+    },
+    {
+      "from": "Final_Save",
+      "to": "Wind_Fish_Egg",
+      "kind": "leads_to",
+      "fact_ids": [
+        "checklist-items-11-3",
+        "gf3-62-5"
+      ]
+    },
+    {
+      "from": "Wind_Fish_Egg",
+      "to": "Shadow_Nightmares",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-49-8",
+        "gf4-73-3"
+      ]
+    },
+    {
+      "from": "Sword",
+      "to": "Ach_1717",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf3-6-3"
+      ]
+    },
+    {
+      "from": "Moldorm",
+      "to": "Ach_1720",
+      "kind": "unlocks",
+      "fact_ids": [
+        "checklist-items-3-14"
+      ]
+    },
+    {
+      "from": "Genie",
+      "to": "Ach_1724",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-9-5"
+      ]
+    },
+    {
+      "from": "Slime_Eyes",
+      "to": "Ach_1728",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf3-30-5"
+      ]
+    },
+    {
+      "from": "Angler_Fish",
+      "to": "Ach_1734",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-16-5"
+      ]
+    },
+    {
+      "from": "Slime_Eel",
+      "to": "Ach_1737",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf4-40-3"
+      ]
+    },
+    {
+      "from": "Facade",
+      "to": "Ach_1742",
+      "kind": "unlocks",
+      "fact_ids": [
+        "checklist-items-8-14"
+      ]
+    },
+    {
+      "from": "Evil_Eagle",
+      "to": "Ach_1744",
+      "kind": "unlocks",
+      "fact_ids": [
+        "checklist-items-9-8"
+      ]
+    },
+    {
+      "from": "Hot_Head",
+      "to": "Ach_1747",
+      "kind": "unlocks",
+      "fact_ids": [
+        "checklist-items-10-8"
+      ]
+    },
+    {
+      "from": "Shadow_Nightmares",
+      "to": "Ach_1748",
+      "kind": "unlocks",
+      "fact_ids": [
+        "checklist-items-11-12"
+      ]
+    },
+    {
+      "from": "Shadow_Nightmares",
+      "to": "Ach_1750",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf5-108-1"
+      ]
+    },
+    {
+      "from": "Boomerang",
+      "to": "Ach_1740",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-56-1"
+      ]
+    },
+    {
+      "from": "Shovel",
+      "to": "Ach_647670",
+      "kind": "unlocks",
+      "fact_ids": [
+        "checklist-items-4-23"
+      ]
+    },
+    {
+      "from": "Bow",
+      "to": "Ach_647671",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-34-3"
+      ]
+    },
+    {
+      "from": "Town_Tool_Shop",
+      "to": "Ach_647672",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-56-3"
+      ]
+    },
+    {
+      "from": "Frog_Song",
+      "to": "Ach_1739",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-24-3"
+      ]
+    },
+    {
+      "from": "Mysterious_Woods",
+      "to": "Ach_647673",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-54-2"
+      ]
+    },
+    {
+      "from": "Martha_Bay",
+      "to": "Ach_647674",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf4-78-9"
+      ]
+    },
+    {
+      "from": "Tal_Tal_Mountain_Range",
+      "to": "Ach_647675",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-28-5"
+      ]
+    },
+    {
+      "from": "Magnifying_Lens",
+      "to": "Ach_647676",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-53-13"
+      ]
+    },
+    {
+      "from": "Seashell_Mansion",
+      "to": "Ach_647667",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-51-6"
+      ]
+    },
+    {
+      "from": "Seashell_Mansion",
+      "to": "Ach_647668",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-51-11"
+      ]
+    },
+    {
+      "from": "Koholint_Sword",
+      "to": "Ach_1736",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-36-4"
+      ]
+    },
+    {
+      "from": "Seashell_Mansion",
+      "to": "Ach_647669",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-52-6"
+      ]
+    },
+    {
+      "from": "Slime_Eyes",
+      "to": "Ach_1727",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-30-2"
+      ]
+    },
+    {
+      "from": "Turtle_Rock",
+      "to": "Ach_1745",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-50-12"
+      ]
+    },
+    {
+      "from": "Tail_Cave",
+      "to": "Ach_647659",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-51-3"
+      ]
+    },
+    {
+      "from": "Bottle_Grotto",
+      "to": "Ach_647660",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf3-22-13"
+      ]
+    },
+    {
+      "from": "Key_Cavern",
+      "to": "Ach_647661",
+      "kind": "unlocks",
+      "fact_ids": [
+        "checklist-items-5-14"
+      ]
+    },
+    {
+      "from": "Angler_Tunnel",
+      "to": "Ach_647662",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-35-1"
+      ]
+    },
+    {
+      "from": "Catfish_Maw",
+      "to": "Ach_647663",
+      "kind": "unlocks",
+      "fact_ids": [
+        "checklist-items-7-22"
+      ]
+    },
+    {
+      "from": "Face_Shrine",
+      "to": "Ach_647664",
+      "kind": "unlocks",
+      "fact_ids": [
+        "checklist-items-8-16"
+      ]
+    },
+    {
+      "from": "Eagle_Tower",
+      "to": "Ach_647665",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-38-1"
+      ]
+    },
+    {
+      "from": "Turtle_Rock",
+      "to": "Ach_647666",
+      "kind": "unlocks",
+      "fact_ids": [
+        "checklist-items-10-10"
+      ]
+    },
+    {
+      "from": "Tail_Cave",
+      "to": "Ach_647677",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-40-5"
+      ]
+    },
+    {
+      "from": "Tail_Cave",
+      "to": "Ach_647854",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-41-1"
+      ]
+    },
+    {
+      "from": "Bottle_Grotto",
+      "to": "Ach_647855",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-42-1"
+      ]
+    },
+    {
+      "from": "Key_Cavern",
+      "to": "Ach_647856",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-43-1"
+      ]
+    },
+    {
+      "from": "Angler_Tunnel",
+      "to": "Ach_647857",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-44-1"
+      ]
+    },
+    {
+      "from": "Catfish_Maw",
+      "to": "Ach_647858",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-45-1"
+      ]
+    },
+    {
+      "from": "Face_Shrine",
+      "to": "Ach_647859",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-46-1"
+      ]
+    },
+    {
+      "from": "Eagle_Tower",
+      "to": "Ach_647860",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-47-6"
+      ]
+    },
+    {
+      "from": "Turtle_Rock",
+      "to": "Ach_647861",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-48-1"
+      ]
+    },
+    {
+      "from": "Moldorm",
+      "to": "Ach_647895",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-2-8"
+      ]
+    },
+    {
+      "from": "Genie",
+      "to": "Ach_647896",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-50-3"
+      ]
+    },
+    {
+      "from": "Slime_Eyes",
+      "to": "Ach_647897",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-51-6"
+      ]
+    },
+    {
+      "from": "Angler_Fish",
+      "to": "Ach_647898",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-52-2"
+      ]
+    },
+    {
+      "from": "Slime_Eel",
+      "to": "Ach_647899",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-53-1"
+      ]
+    },
+    {
+      "from": "Facade",
+      "to": "Ach_647900",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-2-8"
+      ]
+    },
+    {
+      "from": "Evil_Eagle",
+      "to": "Ach_647901",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf5-52-4"
+      ]
+    },
+    {
+      "from": "Hot_Head",
+      "to": "Ach_647902",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf5-57-1"
+      ]
+    },
+    {
+      "from": "Shadow_Nightmares",
+      "to": "Ach_647903",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-2-7"
+      ]
+    }
+  ]
+}

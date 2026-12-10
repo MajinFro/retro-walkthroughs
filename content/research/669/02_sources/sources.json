@@ -1,0 +1,256 @@
+[
+  {
+    "id": "ra-comments",
+    "site": "RetroAchievements",
+    "title": "The Legend of Zelda: Link's Awakening — RetroAchievements community comments",
+    "url": "https://retroachievements.org/game/669",
+    "kind": "ra-comments",
+    "file": "ra-comments.txt",
+    "chars": 53589,
+    "collected_at": "2026-12-10T19:35:46.179Z"
+  },
+  {
+    "id": "gf1",
+    "site": "GameFAQs",
+    "title": "Guide and Walkthrough",
+    "author": "Dev",
+    "url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/faqs/18445",
+    "kind": "guide",
+    "file": "gf1.txt",
+    "chars": 167785,
+    "collected_at": "2026-12-10T19:37:31.856925+00:00",
+    "platform": {
+      "target": "gb",
+      "match": "same",
+      "counts": {
+        "gb": 2,
+        "nes": 1
+      }
+    }
+  },
+  {
+    "id": "gf2",
+    "site": "GameFAQs",
+    "title": "Guide and Walkthrough",
+    "author": "Kirby021591",
+    "url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/faqs/35380",
+    "kind": "guide",
+    "file": "gf2.txt",
+    "chars": 239305,
+    "collected_at": "2026-12-10T19:37:35.485537+00:00",
+    "platform": {
+      "target": "gb",
+      "match": "other",
+      "counts": {
+        "gbc": 3,
+        "nes": 2,
+        "n64": 2,
+        "gba": 2,
+        "snes": 1,
+        "gb": 1
+      }
+    },
+    "use": false,
+    "decision": "user-declined"
+  },
+  {
+    "id": "gf3",
+    "site": "GameFAQs",
+    "title": "Guide and Walkthrough",
+    "author": "Snow_Dragon",
+    "url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/faqs/24739",
+    "kind": "guide",
+    "file": "gf3.txt",
+    "chars": 194269,
+    "collected_at": "2026-12-10T19:37:39.145629+00:00",
+    "platform": {
+      "target": "gb",
+      "match": "same",
+      "counts": {
+        "gb": 5,
+        "nes": 1
+      }
+    }
+  },
+  {
+    "id": "gf4",
+    "site": "GameFAQs",
+    "title": "Guide and Walkthrough",
+    "author": "Dark_Vortex",
+    "url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/faqs/25332",
+    "kind": "guide",
+    "file": "gf4.txt",
+    "chars": 201313,
+    "collected_at": "2026-12-10T19:37:42.791291+00:00",
+    "platform": {
+      "target": "gb",
+      "match": "same",
+      "counts": {
+        "gb": 2,
+        "gbc": 1
+      }
+    }
+  },
+  {
+    "id": "gf5",
+    "site": "GameFAQs",
+    "title": "Guide and Walkthrough",
+    "author": "VinnyVideo",
+    "url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/faqs/55084",
+    "kind": "guide",
+    "file": "gf5.txt",
+    "chars": 171761,
+    "collected_at": "2026-12-10T19:37:46.557655+00:00",
+    "platform": {
+      "target": "gb",
+      "match": "multi",
+      "counts": {
+        "gb": 6,
+        "switch": 3,
+        "gbc": 2,
+        "snes": 1,
+        "n64": 1
+      }
+    },
+    "use": true,
+    "decision": "user-approved"
+  },
+  {
+    "id": "checklist-items",
+    "site": "GameFAQs",
+    "title": "Guide and Walkthrough",
+    "author": "Lando_Kashmir",
+    "url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/faqs/48290",
+    "kind": "guide",
+    "file": "checklist-items.txt",
+    "chars": 58581,
+    "collected_at": "2026-12-10T19:37:50.720380+00:00",
+    "platform": {
+      "target": "gb",
+      "match": "same",
+      "counts": {
+        "gb": 1
+      }
+    }
+  },
+  {
+    "id": "map-world",
+    "site": "GameFAQs",
+    "title": "Koholint Island World Map",
+    "author": "StarFighters76",
+    "url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/map/6879-koholint-island-world-map",
+    "kind": "map",
+    "file": "map-world.txt",
+    "chars": 287,
+    "collected_at": "2026-12-10T19:38:03.803758+00:00",
+    "image_url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/map/6879?raw=1"
+  },
+  {
+    "id": "map-d1",
+    "site": "GameFAQs",
+    "title": "Tail Cave Map",
+    "author": "VinnyVideo",
+    "url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/map/4992-level-1-tail-cave-map",
+    "kind": "map",
+    "file": "map-d1.txt",
+    "chars": 267,
+    "collected_at": "2026-12-10T19:38:04.735828+00:00",
+    "image_url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/map/4992?raw=1"
+  },
+  {
+    "id": "map-d2",
+    "site": "GameFAQs",
+    "title": "Bottle Grotto Map",
+    "author": "VinnyVideo",
+    "url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/map/4996-level-2-bottle-grotto-map",
+    "kind": "map",
+    "file": "map-d2.txt",
+    "chars": 275,
+    "collected_at": "2026-12-10T19:38:05.698980+00:00",
+    "image_url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/map/4996?raw=1"
+  },
+  {
+    "id": "map-d3",
+    "site": "GameFAQs",
+    "title": "Key Cavern Map",
+    "author": "VinnyVideo",
+    "url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/map/4991-level-3-key-cavern-map",
+    "kind": "map",
+    "file": "map-d3.txt",
+    "chars": 269,
+    "collected_at": "2026-12-10T19:38:06.675486+00:00",
+    "image_url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/map/4991?raw=1"
+  },
+  {
+    "id": "map-d4",
+    "site": "GameFAQs",
+    "title": "Angler's Tunnel Map",
+    "author": "VinnyVideo",
+    "url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/map/4998-level-4-anglers-tunnel-map",
+    "kind": "map",
+    "file": "map-d4.txt",
+    "chars": 278,
+    "collected_at": "2026-12-10T19:38:07.601920+00:00",
+    "image_url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/map/4998?raw=1"
+  },
+  {
+    "id": "map-d5",
+    "site": "GameFAQs",
+    "title": "Catfish's Maw Map",
+    "author": "VinnyVideo",
+    "url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/map/4999-level-5-catfishs-maw-map",
+    "kind": "map",
+    "file": "map-d5.txt",
+    "chars": 274,
+    "collected_at": "2026-12-10T19:38:08.507552+00:00",
+    "image_url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/map/4999?raw=1"
+  },
+  {
+    "id": "map-d6",
+    "site": "GameFAQs",
+    "title": "Face Shrine Map",
+    "author": "VinnyVideo",
+    "url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/map/5004-level-6-face-shrine-map",
+    "kind": "map",
+    "file": "map-d6.txt",
+    "chars": 271,
+    "collected_at": "2026-12-10T19:38:09.525558+00:00",
+    "image_url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/map/5004?raw=1"
+  },
+  {
+    "id": "map-d7",
+    "site": "GameFAQs",
+    "title": "Eagle's Tower Map",
+    "author": "VinnyVideo",
+    "url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/map/5000-level-7-eagles-tower-map",
+    "kind": "map",
+    "file": "map-d7.txt",
+    "chars": 274,
+    "collected_at": "2026-12-10T19:38:10.509620+00:00",
+    "image_url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/map/5000?raw=1"
+  },
+  {
+    "id": "map-d8",
+    "site": "GameFAQs",
+    "title": "Turtle Rock Map",
+    "author": "VinnyVideo",
+    "url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/map/5006-level-8-turtle-rock-map",
+    "kind": "map",
+    "file": "map-d8.txt",
+    "chars": 271,
+    "collected_at": "2026-12-10T19:38:11.466339+00:00",
+    "image_url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/map/5006?raw=1"
+  },
+  {
+    "id": "map-hearts",
+    "site": "GameFAQs",
+    "title": "Heart Piece Seashell Locations Map",
+    "author": "Heyman",
+    "url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/map/659-heart-piece-seashell-locaions-map",
+    "kind": "map",
+    "file": "map-hearts.txt",
+    "chars": 294,
+    "collected_at": "2026-12-10T19:38:12.405425+00:00",
+    "image_url": "https://gamefaqs.gamespot.com/gameboy/563277-the-legend-of-zelda-links-awakening/map/659?raw=1"
+  }
+]
