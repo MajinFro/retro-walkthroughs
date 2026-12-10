@@ -74,6 +74,11 @@ export interface SourceEntry {
   decision?: "user-approved" | "user-declined";
 }
 
+// A QA warning's own wording, without the fact ids and quoted chapter text it carries. Test warning kinds on
+// this: fact ids like checklist-items-2-4 matched /checklist/ and cost 669 about 20 score points.
+export const warningKind = (w: string) =>
+  w.replace(/"[^"]*"?|“[^”]*”?/g, "").replace(/\b[a-z][\w-]*?-\d+-\d+\b/gi, "");
+
 // Stage 2 needs this many substantive guides. The RA comments and the RA guides wiki page come from
 // rw:fetch and are extras on top: they never count, and neither do maps or short pages.
 export const MIN_GUIDES = 3;

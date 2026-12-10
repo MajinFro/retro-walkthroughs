@@ -26,6 +26,7 @@ import {
   requireFile,
   writeJson,
   readUsedSources,
+  warningKind,
 } from "./lib.ts";
 import { type Roadmap } from "./graph.ts";
 
@@ -70,7 +71,7 @@ const chunkCov = pct(effectiveChunks, chunks.length);
 
 // Warnings in QA penalize beginner friendliness
 const beginnerWarnings = (qa.warnings ?? []).filter((w) =>
-  /sparse|brief|checkpoint|checklist|word count|unusually low|mermaid|visual map/i.test(w)
+  /sparse|brief|checkpoint|checklist|word count|unusually low|mermaid|visual map/i.test(warningKind(w))
 );
 const qaWarningPenalty = Math.min(30, beginnerWarnings.length * 5);
 

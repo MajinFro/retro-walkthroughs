@@ -41,6 +41,7 @@ import {
   layoutProblems,
   routeCountMismatches,
   blankCiteRows,
+  warningKind,
 } from "./lib.ts";
 
 const id = gameIdArg();
@@ -82,7 +83,7 @@ if (fixMode) {
   const qa = readJson<{ errors: string[]; warnings: string[] }>(P.qa);
   // warnings that lower the score (see score.ts beginner_friendliness) are worth a revision too
   const scored = /directions check|spine step missing|internal source label|sparse|brief|checkpoint|checklist|word count|unusually low|mermaid|visual map|uncited|no factual overlap|save state|point of no return|before it is obtained|already earned|which the roadmap collects in/i;
-  for (const [kind, list] of [["ERROR", qa.errors], ["WARNING", qa.warnings.filter((w) => scored.test(w))]] as const)
+  for (const [kind, list] of [["ERROR", qa.errors], ["WARNING", qa.warnings.filter((w) => scored.test(warningKind(w)))]] as const)
     for (const msg of list) {
       const m = msg.match(/^(overview|ch(\d+))\b/) ?? msg.match(/placed in (ch(\d+))|roadmap says (ch(\d+))/);
       const t = !m ? null : m[1] === "overview" ? "overview" : (m[2] ?? m[4] ?? null);
@@ -143,7 +144,7 @@ function packet(t: string, inlineQuotes = false): string {
 // Deterministic checks on a draft (rw:qa stays the authority; these catch what a repair call can fix)
 // ---------------------------------------------------------------------------
 const DRAFTING_RE =
-  /\b(?:was(?:n't| not) (?:available|provided)|(?:the|this|my) (?:writer )?packet|chapter \d+'s file|I (?:will|would|assume|don't have|do not have|cannot see|cannot|can't|could not|couldn't|was unable)|as an AI)\b/i;
+  /\b(?:was(?:n't| not) (?:available|provided)|(?:the|this|my) (?:writer )?packet|chapter \d+'s file|I (?:will|would|assume|don't have|do not have|cannot see|cannot|can't|could not|couldn't|was unable)|as an AI|spine guides?|route spines?|(?:the|this|our) route plan)\b/i;
 
 /**
  * Fixes a draft's [ACHIEVEMENT] tags without a repair call (1470: 5 of 9 repairs were duplicate tags):

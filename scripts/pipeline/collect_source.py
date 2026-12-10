@@ -183,6 +183,20 @@ RA_CONSOLE = [
 ]
 
 
+def ra_title(game_dir: str) -> str:
+    p = os.path.join(game_dir, "01_achievements.json")
+    if not os.path.exists(p):
+        return ""
+    with open(p, encoding="utf-8-sig") as fh:
+        return json.load(fh).get("title") or ""
+
+
+# A "DX" re-release (Link's Awakening DX, Tetris DX) is a different version on another console that the
+# console names above miss: 669's item checklist passed as Game Boy while naming DX content. When the RA
+# game is not itself the DX edition, DX mentions count as another console.
+DX_EDITION = r"\bdx\b"
+
+
 def ra_platform(game_dir: str) -> str | None:
     p = os.path.join(game_dir, "01_achievements.json")
     if not os.path.exists(p):
@@ -195,7 +209,7 @@ def ra_platform(game_dir: str) -> str | None:
     return None
 
 
-def classify_platform(text: str, target: str | None) -> dict | None:
+def classify_platform(text: str, target: str | None, title: str = "") -> dict | None:
     """Count console names in a guide and say whether it is for the game's console only.
 
     same    = names the target console; no other console 3+ times
@@ -209,6 +223,8 @@ def classify_platform(text: str, target: str | None) -> dict | None:
         return None
     low = text.lower()
     counts = {k: len(re.findall(p, low)) for k, p in PLATFORMS.items()}
+    if not re.search(DX_EDITION, title.lower()):
+        counts["dx-edition"] = len(re.findall(DX_EDITION, low))
     counts = {k: n for k, n in counts.items() if n}
     t = counts.get(target, 0)
     others = {k: n for k, n in counts.items() if k != target}
@@ -365,7 +381,7 @@ def main() -> None:
     if args.kind != "map":
         entry = next(s for s in manifest if s["id"] == args.id)
         with open(out_path, encoding="utf-8") as fh:
-            plat = classify_platform(fh.read(), ra_platform(game_dir))
+            plat = classify_platform(fh.read(), ra_platform(game_dir), ra_title(game_dir))
         if plat:
             entry["platform"] = plat
             if plat["match"] in ("other", "multi") and not entry.get("decision"):

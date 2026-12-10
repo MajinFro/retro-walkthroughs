@@ -169,8 +169,20 @@ if (exists(P.qa)) {
   const q = readJson<any>(P.qa);
   const stale = Boolean(q.inputs && rm && q.inputs !== fingerprintFiles(qaInputFiles(P, chapterNs)));
   rows.push(["9 QA (script)", q.errors.length ? "❌" : stale ? "🟡" : "✅", `${q.errors.length} errors, ${q.warnings.length} warnings${stale ? " (stale — inputs changed, re-run)" : ""}`]);
+  // A skipped route step is worth one --fix attempt before the Opus review (669: both major Key Cavern issues
+  // were steps QA had already flagged as "spine step missing", but --fix ran only for errors).
+  const fixTriedFile = path.join(P.dir, "_fix_tried.json");
+  const fixTried: Record<string, string[]> = exists(fixTriedFile) ? readJson(fixTriedFile) : {};
+  const spineUntried = new Set(
+    (q.warnings as string[])
+      .map((w) => w.match(/^(ch\d+|overview)\b.*spine step missing/)?.[1])
+      .filter((t): t is string => Boolean(t))
+      .map((t) => t.replace(/^ch/, ""))
+      .filter((t) => !(fixTried[t] ?? []).some((k) => k.includes("spine step missing"))),
+  );
   if (q.errors.length) setNext(`npm run rw:write -- ${id} --fix  (revises the chapters with QA errors, then re-runs assemble + qa)`);
   else if (stale) setNext(`npm run rw:assemble -- ${id} && npm run rw:qa -- ${id}`);
+  else if (spineUntried.size && !exists(P.review)) setNext(`npm run rw:write -- ${id} --fix  (${spineUntried.size} chapter(s) skip a route step the spine guide gives; one revision each before the review)`);
 } else { rows.push(["9 QA (script)", "⬜", ""]); setNext(`npm run rw:assemble -- ${id} && npm run rw:qa -- ${id}`); }
 if (exists(P.review)) {
   const r = readJson<any>(P.review);

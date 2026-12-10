@@ -246,7 +246,7 @@ if (which !== "overview") {
   if (spines.length)
     lines.push(
       "## 🧭 Route spines — write each of these places in ONE guide's order", "",
-      "For each place below, the named guide numbers its rooms or floors and is the spine: write the route in that guide's order, using its room numbers and floor names, one numbered step per room. Another guide may only add a note to a step it matches (\"Another guide adds: …\"); it must never add, repeat or reorder steps, and never changes a direction or count. Do not invent floor or room headings the spine does not use. Where guides disagree on a count or direction, give the spine's value and add the other in the same step (\"one guide says 6\").", "",
+      "For each place below, the named guide numbers its rooms or floors and is the spine: write the route in that guide's order, using its room numbers and floor names, one numbered step per room. Another guide may only add a note to a step it matches (\"Another guide adds: …\"); it must never add, repeat or reorder steps, and never changes a direction or count. Do not invent floor or room headings the spine does not use. \"Spine\" and \"route plan\" are words for you only: in the chapter, say \"one guide\" or name the guide's author. Where guides disagree on a count or direction, give the spine's value and add the other in the same step (\"one guide says 6\").", "",
       ...spines, "",
     );
 }
