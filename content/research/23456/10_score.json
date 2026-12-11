@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11T02:15:50.766Z",
+  "generated_at": "2026-12-11T02:20:14.191Z",
   "inputs": {
-    "qa": "96afadf58f8243e3",
+    "qa": "7f668582e4e75b5c",
     "review": "91a9387d41b40184",
     "verified": "f3dcccacbda9cadb",
-    "chapters": "4cbac20681c5f26b"
+    "chapters": "8b5f6a9d048a0eb1"
   },
   "scores": {
     "source_coverage": 89,
-    "accuracy": 97,
+    "accuracy": 98,
     "achievement_coverage": 100,
     "missable_coverage": 100,
     "beginner_friendliness": 88,

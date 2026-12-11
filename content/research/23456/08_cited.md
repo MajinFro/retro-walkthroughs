@@ -86,7 +86,7 @@ Expect long waits on the machines. One commenter warned that slots and Video Pok
 
 **Keystone Hit:** It is unconfirmed whether this slot achievement still needs exactly 2 coins, so play exactly 2 coins per pull. In the Home Run payout table, 2 coins goes with the Double Jackpot symbol [[gf1-10-11]].
 
-**The Grass is Always Greener:** It is unconfirmed which three-number Roulette bet counts. Avoid the 0-1-2 trio, try the other trio the table offers, and make it your only bet on the table. The green numbers are 0 and 00 [[manual1-7-12]].
+**The Grass is Always Greener:** It is unconfirmed which three-number Roulette bet counts. No source describes a trio bet, so avoid 0-1-2 and try other three-number chip positions one at a time, each as your only bet on the table [[ra-comments-59-1]]. The green numbers are 0 and 00 [[manual1-7-12]].
 
 **Parlay All Day:** It is unconfirmed whether a Quiniella counts, even though the achievement names it. Place one Trifecta bet and nothing else [[manual1-12-5]].
 
