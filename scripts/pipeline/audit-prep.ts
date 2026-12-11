@@ -45,7 +45,7 @@ export function buildAuditDigest(id: string): string {
   const usable = verified.facts.filter((f) => ["verified", "single_source", "resolved"].includes(f.status));
   const factById = new Map(usable.map((f) => [f.id, f]));
   const dupOf = duplicateMap(verified.facts);
-  const packetIds = packetFactIds(roadmap, graph, usable, (s) => canon(aliases, s), dupOf);
+  const packetIds = packetFactIds(roadmap, graph, usable, (s) => canon(aliases, s), dupOf, aliases, ach.title);
 
   const lines: string[] = [
     `# Stage 9 Adversarial Audit Digest — Game ${id}: ${ach.title}`,

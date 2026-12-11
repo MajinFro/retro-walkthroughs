@@ -96,7 +96,7 @@ if (exists(P.roadmap)) {
   }
 
   // Facts no writer packet will ever see (593: 51%, 1470: 30%, 1984: 27% of usable facts, mostly with no location)
-  const reach = packetFactIds(roadmap, graph, usableFacts, (s) => canon(aliases, s), duplicateMap(verified.facts));
+  const reach = packetFactIds(roadmap, graph, usableFacts, (s) => canon(aliases, s), duplicateMap(verified.facts), aliases, ach.title);
   const lost = reach.unplaced;
   const liveCount = usableFacts.filter((f) => f.status !== "duplicate").length;
   const KEY_TYPES = new Set(["boss", "missable", "ponr", "quest", "item", "achievement"]);

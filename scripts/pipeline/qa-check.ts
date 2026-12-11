@@ -214,7 +214,9 @@ function audit(file: string, chapterN: number | null) {
   };
   let uncitedShown = 0;
   for (const pr of prose) {
-    if (words(pr.text) < 12) continue;
+    // the checkpoint callout ("> ### Chapter N Cumulative 100% Checkpoint" + its list folds into one paragraph)
+    // holds roadmap totals that the checkpoint check below verifies; in 23456, 6 of 11 "uncited" warnings were these
+    if (words(pr.text) < 12 || CHECKPOINT_RE.test(pr.text)) continue;
     m.paragraphs++;
     if (/\[\[[^\]]+\]\]/.test(pr.text) || /unable to verify from collected sources/i.test(pr.text)) {
       m.paragraphs_cited++;

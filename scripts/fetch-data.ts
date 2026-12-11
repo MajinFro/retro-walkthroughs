@@ -52,19 +52,32 @@ async function main() {
     
     console.log(`Found ${achievementIds.length} achievements.`);
     
-    // Process in smaller batches to not overwhelm the API (if there are many)
-    for (const achId of achievementIds) {
-      console.log(`Fetching comments for achievement ${achId}...`);
-      try {
-        const comments = await getComments(auth, { identifier: achId, kind: "achievement" });
-        achievementCommentsData[achId] = comments.results || [];
-      } catch (err) {
-        console.error(`Error fetching comments for achievement ${achId}:`, err);
-        achievementCommentsData[achId] = [];
+    // 3 workers, each pausing 1s after a request: at most ~3 requests a second. One at a time took 95s of
+    // 23456's 19-minute run (78 achievements). A failed request is retried twice with a longer pause, so a
+    // rate-limit error does not silently drop an achievement's comments.
+    const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+    const queue = [...achievementIds];
+    let failed = 0;
+    const worker = async () => {
+      for (let achId = queue.shift(); achId !== undefined; achId = queue.shift()) {
+        for (let attempt = 1; ; attempt++) {
+          try {
+            const comments = await getComments(auth, { identifier: achId, kind: "achievement" });
+            achievementCommentsData[achId] = comments.results || [];
+            break;
+          } catch (err) {
+            if (attempt < 3) { await sleep(3000 * attempt); continue; }
+            console.error(`Error fetching comments for achievement ${achId}:`, err);
+            achievementCommentsData[achId] = [];
+            failed++;
+            break;
+          }
+        }
+        await sleep(1000);
       }
-      // Small delay to be nice to the API (1 per second to avoid limits)
-      await new Promise(r => setTimeout(r, 1000));
-    }
+    };
+    await Promise.all(Array.from({ length: Math.min(3, achievementIds.length) }, worker));
+    if (failed) console.error(`⚠ comments for ${failed} achievement(s) could not be fetched; re-run rw:fetch`);
 
     // 4. Generate Markdown
     console.log("Generating Markdown...");

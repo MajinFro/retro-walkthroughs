@@ -231,6 +231,11 @@ export const duplicateMap = (facts: VerifiedFact[]) => new Map(facts.filter((f) 
  * Then facts with no location that no packet holds follow their chunk: when at least 60% of the other facts
  * from the same chunk sit in one or two chapters, they join those chapters. Facts with no location were most
  * of the 27-51% of usable facts that reached no writer in 593, 1470 and 1984 (95 boss facts in 1984).
+ *
+ * A mechanic with no location also joins every chapter whose area label (or an alias of it) its text names,
+ * so a chapter gets the controls of the mini-game or mode it covers. In 23456, the manual's chip-tray control
+ * named Red Dog and Blackjack but reached only the overview, and 3 of the 5 major review issues were that missing step.
+ * Labels that are part of the game's title are skipped (every mechanic names "Caesars Palace").
  */
 export const SIBLING_SHARE = 0.6;
 export function packetFactIds(
@@ -239,6 +244,8 @@ export function packetFactIds(
   usable: VerifiedFact[],
   canonLabel: (s: string | null | undefined) => string,
   dupOf: Map<string, string> = new Map(),
+  aliases: Map<string, string> = new Map(),
+  gameTitle = "",
 ): { chapters: Map<number, Set<string>>; overview: Set<string>; bySibling: number; unplaced: VerifiedFact[] } {
   usable = usable.filter((f) => f.status !== "duplicate");
   const nodeById = new Map(g.nodes.map((n) => [n.id, n]));
@@ -249,6 +256,14 @@ export function packetFactIds(
     ...usable.filter((f) => f.type === "mechanic").map((f) => f.id),
   ]);
   const chapters = new Map<number, Set<string>>();
+  // normalized names (label + aliases) for each canonical label, for the mechanic-by-name rule above
+  const title = ` ${norm(gameTitle)} `;
+  const namesOf = (label: string): string[] => {
+    const c = canonLabel(label);
+    const names = new Set([norm(label), c, ...[...aliases].filter(([, v]) => v === c).map(([k]) => k)]);
+    return [...names].filter((x) => x.length >= 3 && !title.includes(` ${x} `));
+  };
+  const looseMechanics = usable.filter((f) => f.type === "mechanic" && !f.location).map((f) => ({ id: f.id, text: ` ${norm(f.text ?? "")} ` }));
   for (const ch of roadmap.chapters) {
     const ids = new Set<string>(ch.fact_ids);
     for (const f of usable) if ((f.achievement_ids ?? []).some((a) => ch.achievement_ids.includes(Number(a)))) ids.add(f.id);
@@ -263,6 +278,8 @@ export function packetFactIds(
     for (const nid of neigh) (nodeById.get(nid)?.fact_ids ?? []).forEach((f) => ids.add(f));
     const labels = new Set(ch.areas.map((a) => canonLabel(nodeById.get(a)?.label)));
     for (const f of usable) if (f.location && labels.has(canonLabel(f.location))) ids.add(f.id);
+    const names = ch.areas.flatMap((a) => namesOf(nodeById.get(a)?.label ?? ""));
+    for (const m of looseMechanics) if (names.some((x) => m.text.includes(` ${x} `))) ids.add(m.id);
     for (const m of roadmap.missables) if (m.chapter === ch.n) m.fact_ids.forEach((f) => ids.add(f));
     for (const p of roadmap.ponr) if (p.chapter === ch.n) p.fact_ids.forEach((f) => ids.add(f));
     for (const c of roadmap.challenges ?? []) if (c.chapter === ch.n || c.starts_chapter === ch.n) c.fact_ids.forEach((f) => ids.add(f));

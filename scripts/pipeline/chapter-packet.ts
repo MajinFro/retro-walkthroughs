@@ -55,7 +55,7 @@ const achById = new Map(ach.achievements.map((a) => [a.id, a]));
 const nodeById = new Map(graph.nodes.map((n) => [n.id, n]));
 const badge = (s: string) => (s === "verified" ? "✅" : s === "resolved" ? "✔" : "🟡");
 
-const packetIds = packetFactIds(roadmap, graph, usable, (s) => canon(aliases, s), duplicateMap(verified.facts));
+const packetIds = packetFactIds(roadmap, graph, usable, (s) => canon(aliases, s), duplicateMap(verified.facts), aliases, ach.title);
 const factIds = new Set<string>();
 // Questions no source answers: the writer must call them unconfirmed and follow the safe guidance,
 // never recommend the risky option (593: a chapter told players to use a power-up code on the V.Hard run).
