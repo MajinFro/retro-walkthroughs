@@ -1,0 +1,8 @@
+{"at":"2026-12-11T02:23:44.566Z","kind":"step","label":"npm run rw:fetch -- 332","active_ms":13607,"exit":0}
+{"at":"2026-12-11T02:28:32.333Z","kind":"agent","label":"2 sources","active_ms":273946,"tokens":49652,"tool_uses":23,"model":"sonnet"}
+{"at":"2026-12-11T02:31:09.808Z","kind":"step","label":"npm run rw:extract -- 332","active_ms":71165,"exit":0}
+{"at":"2026-12-11T02:31:11.708Z","kind":"step","label":"npm run rw:verify -- 332","active_ms":641,"exit":0}
+{"at":"2026-12-11T02:41:18.810Z","kind":"agent","label":"6-7 route","active_ms":593693,"tokens":145507,"tool_uses":63,"model":"opus"}
+{"at":"2026-12-11T02:48:12.036Z","kind":"agent","label":"6-7 re-plan","active_ms":212701,"tokens":97294,"tool_uses":28,"model":"opus"}
+{"at":"2026-12-11T02:49:57.880Z","kind":"step","label":"npm run rw:write -- 332","active_ms":106519,"exit":0}
+{"at":"2026-12-11T02:53:43.613Z","kind":"agent","label":"9 review","active_ms":208446,"tokens":115512,"tool_uses":50,"model":"opus"}

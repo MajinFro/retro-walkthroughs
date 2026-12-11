@@ -1,0 +1,207 @@
+[
+  {
+    "id": "ra-comments",
+    "site": "RetroAchievements",
+    "title": "Zero the Kamikaze Squirrel — RetroAchievements community comments",
+    "url": "https://retroachievements.org/game/332",
+    "kind": "ra-comments",
+    "file": "ra-comments.txt",
+    "chars": 10450,
+    "collected_at": "2026-12-11T02:23:43.999Z"
+  },
+  {
+    "id": "map-world-in-game-map",
+    "site": "VGMaps",
+    "title": "World(In Game Map) Map",
+    "author": "Tropicon",
+    "url": "https://www.vgmaps.com/Atlas/SuperNES/ZeroTheKamikazeSquirrel-World(In-GameMap).png",
+    "kind": "map",
+    "file": "map-world-in-game-map.txt",
+    "chars": 234,
+    "collected_at": "2026-12-11T02:25:53.112090+00:00",
+    "image_url": "https://www.vgmaps.com/Atlas/SuperNES/ZeroTheKamikazeSquirrel-World(In-GameMap).png"
+  },
+  {
+    "id": "map-beach-stage1",
+    "site": "VGMaps",
+    "title": "Beach Stage1 Map",
+    "author": "Tropicon",
+    "url": "https://www.vgmaps.com/Atlas/SuperNES/ZeroTheKamikazeSquirrel-Beach-Stage1.png",
+    "kind": "map",
+    "file": "map-beach-stage1.txt",
+    "chars": 218,
+    "collected_at": "2026-12-11T02:25:53.539976+00:00",
+    "image_url": "https://www.vgmaps.com/Atlas/SuperNES/ZeroTheKamikazeSquirrel-Beach-Stage1.png"
+  },
+  {
+    "id": "map-beach-stage2",
+    "site": "VGMaps",
+    "title": "Beach Stage2 Map",
+    "author": "Tropicon",
+    "url": "https://www.vgmaps.com/Atlas/SuperNES/ZeroTheKamikazeSquirrel-Beach-Stage2.png",
+    "kind": "map",
+    "file": "map-beach-stage2.txt",
+    "chars": 218,
+    "collected_at": "2026-12-11T02:25:53.983593+00:00",
+    "image_url": "https://www.vgmaps.com/Atlas/SuperNES/ZeroTheKamikazeSquirrel-Beach-Stage2.png"
+  },
+  {
+    "id": "map-cliff-stage1",
+    "site": "VGMaps",
+    "title": "Cliff Stage1 Map",
+    "author": "Tropicon",
+    "url": "https://www.vgmaps.com/Atlas/SuperNES/ZeroTheKamikazeSquirrel-Cliff-Stage1.png",
+    "kind": "map",
+    "file": "map-cliff-stage1.txt",
+    "chars": 218,
+    "collected_at": "2026-12-11T02:25:54.456029+00:00",
+    "image_url": "https://www.vgmaps.com/Atlas/SuperNES/ZeroTheKamikazeSquirrel-Cliff-Stage1.png"
+  },
+  {
+    "id": "map-cliff-stage2",
+    "site": "VGMaps",
+    "title": "Cliff Stage2 Map",
+    "author": "Tropicon",
+    "url": "https://www.vgmaps.com/Atlas/SuperNES/ZeroTheKamikazeSquirrel-Cliff-Stage2.png",
+    "kind": "map",
+    "file": "map-cliff-stage2.txt",
+    "chars": 218,
+    "collected_at": "2026-12-11T02:25:54.876781+00:00",
+    "image_url": "https://www.vgmaps.com/Atlas/SuperNES/ZeroTheKamikazeSquirrel-Cliff-Stage2.png"
+  },
+  {
+    "id": "manual1",
+    "site": "Internet Archive",
+    "title": "Zero the Kamikaze Squirrel Instruction Manual (USA)",
+    "author": "Sunsoft",
+    "url": "https://archive.org/download/snes_Zero_the_Kamikaze_Squirrel_USA/Zero_the_Kamikaze_Squirrel_USA_djvu.txt",
+    "kind": "guide",
+    "file": "manual1.txt",
+    "chars": 13310,
+    "collected_at": "2026-12-11T02:27:18.907517+00:00",
+    "platform": {
+      "target": "snes",
+      "match": "same",
+      "counts": {
+        "snes": 2,
+        "nes": 1
+      }
+    }
+  },
+  {
+    "id": "hcg1",
+    "site": "HardcoreGaming101",
+    "title": "Zero the Kamikaze Squirrel",
+    "author": "HG101",
+    "url": "https://www.hardcoregaming101.net/zero-the-kamikaze-squirrel/",
+    "kind": "guide",
+    "file": "hcg1.txt",
+    "chars": 17227,
+    "collected_at": "2026-12-11T02:27:56.997415+00:00",
+    "platform": {
+      "target": "snes",
+      "match": "multi",
+      "counts": {
+        "genesis": 10,
+        "snes": 5,
+        "nes": 1,
+        "gba": 1,
+        "ps1": 1
+      }
+    },
+    "use": true,
+    "decision": "user-approved"
+  },
+  {
+    "id": "cc1",
+    "site": "ConsoleClassix",
+    "title": "Zero the Kamikaze Squirrel",
+    "author": "ConsoleClassix",
+    "url": "http://www.consoleclassix.com/snes/zero_the_kamikaze_squirrel.html",
+    "kind": "guide",
+    "file": "cc1.txt",
+    "chars": 3225,
+    "collected_at": "2026-12-11T02:28:02.338331+00:00",
+    "platform": {
+      "target": "snes",
+      "match": "other",
+      "counts": {
+        "snes": 2,
+        "genesis": 2,
+        "gamegear": 2,
+        "nes": 1,
+        "n64": 1,
+        "gb": 1,
+        "gbc": 1,
+        "gba": 1,
+        "sms": 1,
+        "pce": 1,
+        "atari2600": 1
+      }
+    },
+    "use": true,
+    "decision": "user-approved"
+  },
+  {
+    "id": "checklist-bosses",
+    "site": "The Spokesman-Review",
+    "title": "Help Zero Beat Baddies, Save Forest From Destruction",
+    "author": "Paul Wille",
+    "url": "https://www.spokesman.com/stories/1995/aug/30/help-zero-beat-baddies-save-forest-from",
+    "kind": "checklist",
+    "file": "checklist-bosses.txt",
+    "chars": 4114,
+    "collected_at": "2026-12-11T02:33:40.449846+00:00",
+    "platform": {
+      "target": "snes",
+      "match": "multi",
+      "counts": {
+        "genesis": 4,
+        "snes": 3,
+        "sms": 1
+      }
+    },
+    "use": true,
+    "decision": "user-approved"
+  },
+  {
+    "id": "checklist-items",
+    "site": "Sega Retro",
+    "title": "Zero the Kamikaze Squirrel (gameplay, objects, items, worlds)",
+    "author": "Sega Retro",
+    "url": "https://segaretro.org/Zero_the_Kamikaze_Squirrel",
+    "kind": "checklist",
+    "file": "checklist-items.txt",
+    "chars": 24745,
+    "collected_at": "2026-12-11T02:34:25.107303+00:00",
+    "platform": {
+      "target": "snes",
+      "match": "multi",
+      "counts": {
+        "genesis": 20,
+        "snes": 8,
+        "gba": 2,
+        "switch": 2,
+        "ps1": 1
+      }
+    },
+    "use": true,
+    "decision": "user-approved"
+  },
+  {
+    "id": "checklist-tas",
+    "site": "TASVideos",
+    "title": "Zero the Kamikaze Squirrel (SNES) TAS submission notes",
+    "author": "Cpadolf",
+    "url": "https://tasvideos.org/2173S",
+    "kind": "checklist",
+    "file": "checklist-tas.txt",
+    "chars": 7542,
+    "collected_at": "2026-12-11T02:35:21.547214+00:00",
+    "platform": {
+      "target": "snes",
+      "match": "unknown",
+      "counts": {}
+    }
+  }
+]

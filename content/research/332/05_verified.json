@@ -1,0 +1,3771 @@
+{
+  "generated_at": "2026-12-11T02:47:58.908Z",
+  "inputs": "9ba77f1b7b2331ee",
+  "stats": {
+    "total": 140,
+    "verified": 1,
+    "single_source": 130,
+    "conflict": 0,
+    "resolved": 0,
+    "rejected": 8,
+    "duplicate": 1,
+    "corroborations_accepted": 0,
+    "achievements_total": 29,
+    "achievements_verified": 1,
+    "achievements_single": 28,
+    "achievements_unsupported": 0,
+    "sources": [
+      "cc1",
+      "checklist-bosses",
+      "checklist-items",
+      "checklist-tas",
+      "hcg1",
+      "manual1",
+      "map-world-in-game-map",
+      "map-beach-stage1",
+      "map-beach-stage2",
+      "map-cliff-stage1",
+      "map-cliff-stage2",
+      "ra-comments"
+    ]
+  },
+  "coverage": {
+    "782": {
+      "title": "Explosive Beach",
+      "facts": [
+        "hcg1-1-1",
+        "manual1-3-8"
+      ],
+      "best": "single_source"
+    },
+    "783": {
+      "title": "Cliffside Crawling",
+      "facts": [
+        "manual1-3-9"
+      ],
+      "best": "single_source"
+    },
+    "784": {
+      "title": "Tunnel Tantrum",
+      "facts": [
+        "manual1-3-10",
+        "manual1-3-11"
+      ],
+      "best": "single_source"
+    },
+    "785": {
+      "title": "Roaring Rapids",
+      "facts": [
+        "manual1-3-12"
+      ],
+      "best": "single_source"
+    },
+    "786": {
+      "title": "Forest of Fangs",
+      "facts": [
+        "manual1-3-13"
+      ],
+      "best": "single_source"
+    },
+    "787": {
+      "title": "Polution Purgatory",
+      "facts": [
+        "checklist-tas-2-7",
+        "manual1-3-14"
+      ],
+      "best": "single_source"
+    },
+    "788": {
+      "title": "Amy in His Arms",
+      "facts": [
+        "checklist-bosses-1-19",
+        "checklist-items-2-2",
+        "checklist-tas-2-10",
+        "manual1-3-15"
+      ],
+      "best": "single_source"
+    },
+    "648484": {
+      "title": "Secrets in the Sand",
+      "facts": [
+        "cc1-2-2",
+        "checklist-items-4-1",
+        "manual1-2-2",
+        "map-beach-stage1-1-1"
+      ],
+      "best": "single_source"
+    },
+    "648485": {
+      "title": "Bursting With Secrets",
+      "facts": [
+        "cc1-2-2",
+        "checklist-items-4-1",
+        "manual1-2-2",
+        "map-beach-stage2-1-1"
+      ],
+      "best": "single_source"
+    },
+    "648486": {
+      "title": "Cliffside Cavern Coffers",
+      "facts": [
+        "cc1-2-2",
+        "checklist-items-4-1",
+        "manual1-2-2",
+        "map-cliff-stage1-1-1"
+      ],
+      "best": "single_source"
+    },
+    "648487": {
+      "title": "Cliffhanging for Secrets",
+      "facts": [
+        "cc1-2-2",
+        "checklist-items-4-1",
+        "manual1-2-2",
+        "map-cliff-stage2-1-1"
+      ],
+      "best": "single_source"
+    },
+    "648488": {
+      "title": "Hardly Hardened",
+      "facts": [
+        "checklist-bosses-1-3",
+        "checklist-items-3-3",
+        "manual1-2-9"
+      ],
+      "best": "single_source"
+    },
+    "648489": {
+      "title": "Dangerous Delves",
+      "facts": [
+        "cc1-2-2",
+        "checklist-items-4-1",
+        "manual1-2-2"
+      ],
+      "best": "single_source"
+    },
+    "648490": {
+      "title": "A Shuriken Saved is a Shuriken Earned",
+      "facts": [
+        "checklist-bosses-1-5",
+        "checklist-tas-2-4",
+        "manual1-2-9"
+      ],
+      "best": "single_source"
+    },
+    "648491": {
+      "title": "Tunneling for Treasure",
+      "facts": [
+        "cc1-2-2",
+        "checklist-items-4-1",
+        "manual1-2-2"
+      ],
+      "best": "single_source"
+    },
+    "648492": {
+      "title": "Kamikaze Clobbering",
+      "facts": [
+        "checklist-bosses-1-6",
+        "checklist-tas-2-5"
+      ],
+      "best": "single_source"
+    },
+    "648493": {
+      "title": "Squirrels and Toads Both Ride with Style",
+      "facts": [
+        "hcg1-3-6",
+        "manual1-2-4",
+        "manual1-3-12"
+      ],
+      "best": "single_source"
+    },
+    "648494": {
+      "title": "The Quick and the Dead",
+      "facts": [
+        "checklist-bosses-1-10",
+        "manual1-3-13"
+      ],
+      "best": "single_source"
+    },
+    "648495": {
+      "title": "Some Things Aren't Worth Dying For",
+      "facts": [
+        "hcg1-3-6",
+        "manual1-2-4",
+        "manual1-3-14"
+      ],
+      "best": "single_source"
+    },
+    "648496": {
+      "title": "Obligatory Boss Rush Stomp",
+      "facts": [
+        "checklist-bosses-1-17"
+      ],
+      "best": "single_source"
+    },
+    "648497": {
+      "title": "Boss Rush Stomp Bug",
+      "facts": [
+        "checklist-bosses-1-17",
+        "ra-comments-23-1"
+      ],
+      "best": "single_source"
+    },
+    "648498": {
+      "title": "Blind Rage",
+      "facts": [
+        "checklist-bosses-1-18",
+        "checklist-tas-2-10",
+        "manual1-2-8"
+      ],
+      "best": "verified"
+    },
+    "648499": {
+      "title": "No Time to Clown Around",
+      "facts": [
+        "checklist-items-2-2"
+      ],
+      "best": "single_source"
+    },
+    "648500": {
+      "title": "Flying over the Beach",
+      "facts": [
+        "checklist-tas-1-2",
+        "hcg1-2-6",
+        "hcg1-2-8"
+      ],
+      "best": "single_source"
+    },
+    "648501": {
+      "title": "Flying Through Trees",
+      "facts": [
+        "checklist-tas-1-2",
+        "hcg1-2-6",
+        "hcg1-2-8",
+        "hcg1-3-7"
+      ],
+      "best": "single_source"
+    },
+    "648502": {
+      "title": "I'd Like to Buy One Extra Kamikaze Squirrel, Please",
+      "facts": [
+        "checklist-items-4-6"
+      ],
+      "best": "single_source"
+    },
+    "648503": {
+      "title": "Doing It with Style",
+      "facts": [
+        "cc1-2-3"
+      ],
+      "best": "single_source"
+    },
+    "648504": {
+      "title": "I Got Hungry",
+      "facts": [
+        "cc1-2-3",
+        "checklist-items-4-5"
+      ],
+      "best": "single_source"
+    },
+    "648505": {
+      "title": "Gotta Have It All",
+      "facts": [
+        "cc1-2-3",
+        "checklist-items-4-5"
+      ],
+      "best": "single_source"
+    }
+  },
+  "possible_conflicts": [],
+  "facts": [
+    {
+      "id": "cc1-2-1",
+      "type": "mechanic",
+      "subject": "Zero",
+      "predicate": "uses_attack",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Use squirrel swooping and jumping attacks along with ninja stars to kill enemies in your path.",
+      "evidence": [
+        {
+          "chunk_id": "cc1#2",
+          "quote": "Use your squirrel swooping and jumping attacks along with your ninja stars to kill enemies in your path to save your forest that is in danger.",
+          "source_id": "cc1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "cc1"
+      ]
+    },
+    {
+      "id": "cc1-2-2",
+      "type": "tip",
+      "subject": "Secret Caverns",
+      "predicate": "accessed_via",
+      "object": "Inflating Doors",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        648484,
+        648485,
+        648486,
+        648487,
+        648489,
+        648491
+      ],
+      "missable": false,
+      "text": "Look for doors that inflate to enter secret caverns for tons of helping items.",
+      "evidence": [
+        {
+          "chunk_id": "cc1#2",
+          "quote": "Look for doors that inflate to enter secret caverns for tons of helping items.",
+          "source_id": "cc1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "cc1"
+      ]
+    },
+    {
+      "id": "cc1-2-3",
+      "type": "item",
+      "subject": "Candy, Ice Cream, and Coins",
+      "predicate": "increases_score",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        648503,
+        648504,
+        648505
+      ],
+      "missable": false,
+      "text": "Grab candy, ice cream, and coins for a better score.",
+      "evidence": [
+        {
+          "chunk_id": "cc1#2",
+          "quote": "Grab candy, ice cream and coins for a better score.",
+          "source_id": "cc1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "cc1"
+      ]
+    },
+    {
+      "id": "cc1-2-4",
+      "type": "item",
+      "subject": "Z's",
+      "predicate": "restores_life",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Gain Z's for life.",
+      "evidence": [
+        {
+          "chunk_id": "cc1#2",
+          "quote": "Gain Z's for life and find ninja stars for more throwing stars!",
+          "source_id": "cc1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "cc1"
+      ]
+    },
+    {
+      "id": "cc1-2-5",
+      "type": "item",
+      "subject": "Ninja Stars",
+      "predicate": "grants_ammo",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Find ninja stars for more throwing stars.",
+      "evidence": [
+        {
+          "chunk_id": "cc1#2",
+          "quote": "Gain Z's for life and find ninja stars for more throwing stars!",
+          "source_id": "cc1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "cc1"
+      ]
+    },
+    {
+      "id": "cc1-2-6",
+      "type": "mechanic",
+      "subject": "A Button",
+      "predicate": "controls",
+      "object": "Use Telescope/Dive",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Press the A Button to use the telescope or dive.",
+      "evidence": [
+        {
+          "chunk_id": "cc1#2",
+          "quote": "A Button | Use Telescope/Dive",
+          "source_id": "cc1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "cc1"
+      ]
+    },
+    {
+      "id": "cc1-2-7",
+      "type": "mechanic",
+      "subject": "B Button",
+      "predicate": "controls",
+      "object": "Jump/Swoop",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Press the B Button to jump or swoop.",
+      "evidence": [
+        {
+          "chunk_id": "cc1#2",
+          "quote": "B Button | Jump/Swoop",
+          "source_id": "cc1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "cc1"
+      ]
+    },
+    {
+      "id": "cc1-2-8",
+      "type": "mechanic",
+      "subject": "Y Button",
+      "predicate": "controls",
+      "object": "Throw Ninja Star",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Press the Y Button to throw a ninja star.",
+      "evidence": [
+        {
+          "chunk_id": "cc1#2",
+          "quote": "Y Button | Throw Ninja Star",
+          "source_id": "cc1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "cc1"
+      ]
+    },
+    {
+      "id": "cc1-2-9",
+      "type": "mechanic",
+      "subject": "L Button",
+      "predicate": "controls",
+      "object": "Side Jump Left",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Press the L Button to side jump left.",
+      "evidence": [
+        {
+          "chunk_id": "cc1#2",
+          "quote": "L Button | Side Jump Left",
+          "source_id": "cc1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "cc1"
+      ]
+    },
+    {
+      "id": "cc1-2-10",
+      "type": "mechanic",
+      "subject": "R Button",
+      "predicate": "controls",
+      "object": "Side Jump Right",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Press the R Button to side jump right.",
+      "evidence": [
+        {
+          "chunk_id": "cc1#2",
+          "quote": "R Button | Side Jump Right",
+          "source_id": "cc1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "cc1"
+      ]
+    },
+    {
+      "id": "cc1-2-11",
+      "type": "mechanic",
+      "subject": "Start Button",
+      "predicate": "controls",
+      "object": "Pause",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Press the Start Button to pause.",
+      "evidence": [
+        {
+          "chunk_id": "cc1#2",
+          "quote": "Start Button | Pause",
+          "source_id": "cc1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "cc1"
+      ]
+    },
+    {
+      "id": "cc1-2-12",
+      "type": "mechanic",
+      "subject": "Stage Select Cheat",
+      "predicate": "unlocks",
+      "object": "Stage Select",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Enter →, ↑, B, Y, A during game play for Stage Select.",
+      "evidence": [
+        {
+          "chunk_id": "cc1#2",
+          "quote": "Enter these during game play!...→, ↑, B, Y, A for Stage Select",
+          "source_id": "cc1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "cc1"
+      ]
+    },
+    {
+      "id": "cc1-2-13",
+      "type": "mechanic",
+      "subject": "All-in-One Cheat",
+      "predicate": "unlocks",
+      "object": "Stage Select, Unlimited HP, Unlimited Lives, and Unlimited Shurikens",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Enter →, ↑, B, A, ↓, ↑, B, ↓, ↑, B during game play for Stage Select, Unlimited HP, Unlimited Lives, and Unlimited Shurikens.",
+      "evidence": [
+        {
+          "chunk_id": "cc1#2",
+          "quote": "Enter these during game play!...→, ↑, B, A, ↓, ↑, B, ↓, ↑, B for Stage Select, Unlimited HP, Unlimited Lives, and Unlimited Shurikens",
+          "source_id": "cc1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "cc1"
+      ]
+    },
+    {
+      "id": "cc1-2-14",
+      "type": "mechanic",
+      "subject": "Unlimited HP Cheat",
+      "predicate": "unlocks",
+      "object": "Unlimited HP",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Enter B, ↑, B, B, A during game play for Unlimited HP.",
+      "evidence": [
+        {
+          "chunk_id": "cc1#2",
+          "quote": "Enter these during game play!...B, ↑, B, B, A for Unlimited HP",
+          "source_id": "cc1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "cc1"
+      ]
+    },
+    {
+      "id": "cc1-2-15",
+      "type": "mechanic",
+      "subject": "Unlimited Lives Cheat",
+      "predicate": "unlocks",
+      "object": "Unlimited Lives",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Enter B, A, B, B, Y during game play for Unlimited Lives.",
+      "evidence": [
+        {
+          "chunk_id": "cc1#2",
+          "quote": "Enter these during game play!...B, A, B, B, Y for Unlimited Lives",
+          "source_id": "cc1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "cc1"
+      ]
+    },
+    {
+      "id": "cc1-2-16",
+      "type": "mechanic",
+      "subject": "Unlimited Shurikens Cheat",
+      "predicate": "unlocks",
+      "object": "Unlimited Shurikens",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Enter ↓, A, B during game play for Unlimited Shurikens.",
+      "evidence": [
+        {
+          "chunk_id": "cc1#2",
+          "quote": "Enter these during game play!...↓, A, B for Unlimited Shurikens",
+          "source_id": "cc1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "cc1"
+      ]
+    },
+    {
+      "id": "checklist-bosses-1-1",
+      "type": "mechanic",
+      "subject": "Zero the Kamikaze Squirrel",
+      "predicate": "has_levels",
+      "object": "seven levels",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "There are seven levels in the game, and in each Zero encounters four different baddies along the way.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-bosses#1",
+          "quote": "There are seven levels in the game. In each, Zero encounters four different baddies along the way (baddies, for those who don’t know, are like bosses who try to stop you at the end of a level, etc.).",
+          "source_id": "checklist-bosses",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-bosses"
+      ]
+    },
+    {
+      "id": "checklist-bosses-1-2",
+      "type": "tip",
+      "subject": "Beach",
+      "predicate": "contains_item",
+      "object": "special items",
+      "location": "Beach",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In the first level (the Beach), Zero can gain experience and should take advantage of all the special items there.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-bosses#1",
+          "quote": "In the first level (the Beach), Zero can gain experience and should take advantage of all the special items there.",
+          "source_id": "checklist-bosses",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-bosses"
+      ]
+    },
+    {
+      "id": "checklist-bosses-1-3",
+      "type": "boss",
+      "subject": "Bouldermen",
+      "predicate": "located_in",
+      "object": "Cliffs",
+      "location": "Cliffs",
+      "requires": [],
+      "achievement_ids": [
+        648488
+      ],
+      "missable": false,
+      "text": "In the second level (the Cliffs), Zero encounters his first baddies, the Bouldermen, and these two dive and jump at you until Zero kills them.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-bosses#1",
+          "quote": "In the second level (the Cliffs), Zero encounters his first baddies, the Bouldermen. These two dive and jump at you until Zero kills them.",
+          "source_id": "checklist-bosses",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-bosses"
+      ]
+    },
+    {
+      "id": "checklist-bosses-1-4",
+      "type": "transition",
+      "subject": "Cliffs",
+      "predicate": "leads_to",
+      "object": "Mountain Tunnels",
+      "location": "Cliffs",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "After the second level (the Cliffs), Zero goes to the Mountain Tunnels.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-bosses#1",
+          "quote": "In the second level (the Cliffs), Zero encounters his first baddies, the Bouldermen. These two dive and jump at you until Zero kills them. He then goes to the Mountain Tunnels, where in the first part he meets Skreech, who tells Zero in the Genesis version where Lesheets is.",
+          "source_id": "checklist-bosses",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-bosses"
+      ]
+    },
+    {
+      "id": "checklist-bosses-1-5",
+      "type": "boss",
+      "subject": "Skreech",
+      "predicate": "located_in",
+      "object": "Mountain Tunnels",
+      "location": "Mountain Tunnels",
+      "requires": [],
+      "achievement_ids": [
+        648490
+      ],
+      "missable": false,
+      "text": "In the first part of the Mountain Tunnels, Zero meets Skreech, who tells Zero in the Genesis version where Lesheets is.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-bosses#1",
+          "quote": "He then goes to the Mountain Tunnels, where in the first part he meets Skreech, who tells Zero in the Genesis version where Lesheets is.",
+          "source_id": "checklist-bosses",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-bosses"
+      ]
+    },
+    {
+      "id": "checklist-bosses-1-6",
+      "type": "boss",
+      "subject": "Firebug",
+      "predicate": "located_in",
+      "object": "Mountain Tunnels",
+      "location": "Mountain Tunnels",
+      "requires": [],
+      "achievement_ids": [
+        648492
+      ],
+      "missable": false,
+      "text": "In the second part of the Mountain Tunnels, Zero fights with Firebug, who shoots at him with fire balls and laser beams.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-bosses#1",
+          "quote": "He then goes to the Mountain Tunnels, where in the first part he meets Skreech, who tells Zero in the Genesis version where Lesheets is...Then in the second part, he fights with Firebug, who shoots at him with fire balls and laser beams.",
+          "source_id": "checklist-bosses",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-bosses"
+      ]
+    },
+    {
+      "id": "checklist-bosses-1-7",
+      "type": "transition",
+      "subject": "Mountain Tunnels",
+      "predicate": "leads_to",
+      "object": "River Rapids",
+      "location": "Mountain Tunnels",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "After the Mountain Tunnels, Zero comes to the River Rapids.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-bosses#1",
+          "quote": "After the Mountain Tunnels, Zero comes to the River Rapids, where he shoots past the level on a speedboat.",
+          "source_id": "checklist-bosses",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-bosses"
+      ]
+    },
+    {
+      "id": "checklist-bosses-1-8",
+      "type": "mechanic",
+      "subject": "River Rapids",
+      "predicate": "uses_vehicle",
+      "object": "speedboat",
+      "location": "River Rapids",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In the River Rapids, Zero shoots past the level on a speedboat.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-bosses#1",
+          "quote": "After the Mountain Tunnels, Zero comes to the River Rapids, where he shoots past the level on a speedboat.",
+          "source_id": "checklist-bosses",
+          "stance": "supports"
+        }
+      ],
+      "status": "rejected",
+      "sources": [
+        "checklist-bosses"
+      ]
+    },
+    {
+      "id": "checklist-bosses-1-9",
+      "type": "transition",
+      "subject": "River Rapids",
+      "predicate": "leads_to",
+      "object": "Forest",
+      "location": "River Rapids",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "After the River Rapids, Zero goes on to the forest.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-bosses#1",
+          "quote": "After the Mountain Tunnels, Zero comes to the River Rapids, where he shoots past the level on a speedboat. Then on to the forest where he meets Quicksilver, who twists and turns his way around while Zero tries to defeat him.",
+          "source_id": "checklist-bosses",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-bosses"
+      ]
+    },
+    {
+      "id": "checklist-bosses-1-10",
+      "type": "boss",
+      "subject": "Quicksilver",
+      "predicate": "located_in",
+      "object": "Forest",
+      "location": "Forest",
+      "requires": [],
+      "achievement_ids": [
+        648494
+      ],
+      "missable": false,
+      "text": "In the forest, Zero meets Quicksilver, who twists and turns his way around while Zero tries to defeat him.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-bosses#1",
+          "quote": "Then on to the forest where he meets Quicksilver, who twists and turns his way around while Zero tries to defeat him.",
+          "source_id": "checklist-bosses",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-bosses"
+      ]
+    },
+    {
+      "id": "checklist-bosses-1-11",
+      "type": "mechanic",
+      "subject": "Super Dive Test",
+      "predicate": "ability",
+      "object": "fly off of cliffs and trees",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Zero can fly off of cliffs and trees, and the best places are marked off by the Super Dive Test sign, which can be a necessity or for special items and practice.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-bosses#1",
+          "quote": "What makes this level and the entire game so cool is that Zero can fly off of cliffs and trees. The best places are marked off by the Super Dive Test sign, and these tests can either be a necessity or for special items and practice.",
+          "source_id": "checklist-bosses",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-bosses"
+      ]
+    },
+    {
+      "id": "checklist-bosses-1-12",
+      "type": "mechanic",
+      "subject": "Zero",
+      "predicate": "ability",
+      "object": "Flic Flac and stars",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Other moves that Zero can do include a dive and/or a spin when he jumps, the Flic Flac (a jump and kick move), and throwing stars.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-bosses#1",
+          "quote": "Other moves that Zero can do include a dive and/or a spin when he jumps, the Flic Flac, a jump and kick move. Zero also can throw stars.",
+          "source_id": "checklist-bosses",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-bosses"
+      ]
+    },
+    {
+      "id": "checklist-bosses-1-13",
+      "type": "transition",
+      "subject": "Forest",
+      "predicate": "leads_to",
+      "object": "Toxic Waste Pool",
+      "location": "Forest",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "When Zero leaves the forest, he jumps on a Jet ski and shoots over the Toxic Waste Pool.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-bosses#1",
+          "quote": "When Zero leaves the forest, he jumps on a Jet ski and shoots over the Toxic Waste Pool.",
+          "source_id": "checklist-bosses",
+          "stance": "supports"
+        }
+      ],
+      "status": "rejected",
+      "sources": [
+        "checklist-bosses"
+      ]
+    },
+    {
+      "id": "checklist-bosses-1-14",
+      "type": "mechanic",
+      "subject": "Toxic Waste Pool",
+      "predicate": "uses_vehicle",
+      "object": "Jet ski",
+      "location": "Toxic Waste Pool",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Zero jumps on a Jet ski and shoots over the Toxic Waste Pool.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-bosses#1",
+          "quote": "When Zero leaves the forest, he jumps on a Jet ski and shoots over the Toxic Waste Pool.",
+          "source_id": "checklist-bosses",
+          "stance": "supports"
+        }
+      ],
+      "status": "rejected",
+      "sources": [
+        "checklist-bosses"
+      ]
+    },
+    {
+      "id": "checklist-bosses-1-15",
+      "type": "transition",
+      "subject": "Toxic Waste Pool",
+      "predicate": "leads_to",
+      "object": "Factory",
+      "location": "Toxic Waste Pool",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "When Zero reaches the end of the Toxic Waste Pool, he makes it to the final level, the Factory.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-bosses#1",
+          "quote": "When Zero leaves the forest, he jumps on a Jet ski and shoots over the Toxic Waste Pool. When he reaches the end of this level, he finally makes it to the final level, the Factory.",
+          "source_id": "checklist-bosses",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-bosses"
+      ]
+    },
+    {
+      "id": "checklist-bosses-1-16",
+      "type": "mechanic",
+      "subject": "Factory",
+      "predicate": "requires",
+      "object": "kill all enemies to open doors",
+      "location": "Factory",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In the Factory, Zero faces a set of doors that he has to open by killing all of the enemies there, and then he has to make it past rolling pins and falling boulders.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-bosses#1",
+          "quote": "When he reaches the end of this level, he finally makes it to the final level, the Factory...In this level, Zero faces a set of doors that he has to open by killing all of the enemies there, and then he has to make it past rolling pins and falling boulders to meet once more all of the baddies he faced before, except for Quicksilver.",
+          "source_id": "checklist-bosses",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-bosses"
+      ]
+    },
+    {
+      "id": "checklist-bosses-1-17",
+      "type": "boss",
+      "subject": "Factory Boss Rush",
+      "predicate": "located_in",
+      "object": "Factory",
+      "location": "Factory",
+      "requires": [],
+      "achievement_ids": [
+        648496,
+        648497
+      ],
+      "missable": false,
+      "text": "In the Factory, Zero meets once more all of the baddies he faced before, except for Quicksilver.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-bosses#1",
+          "quote": "When he reaches the end of this level, he finally makes it to the final level, the Factory...In this level, Zero faces a set of doors that he has to open by killing all of the enemies there, and then he has to make it past rolling pins and falling boulders to meet once more all of the baddies he faced before, except for Quicksilver.",
+          "source_id": "checklist-bosses",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-bosses"
+      ]
+    },
+    {
+      "id": "checklist-bosses-1-18",
+      "type": "boss",
+      "subject": "Jacques LeSheets",
+      "predicate": "located_in",
+      "object": "Factory",
+      "location": "Factory",
+      "requires": [],
+      "achievement_ids": [
+        648498
+      ],
+      "missable": false,
+      "text": "After he defeats these baddies for the last time, Zero meets his final foe, the burly logger named Jacques LeSheets.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-bosses#1",
+          "quote": "After he defeats these baddies for the last time, Zero meets his final foe, the burly logger named Jacques LeSheets.",
+          "source_id": "checklist-bosses",
+          "stance": "supports"
+        },
+        {
+          "chunk_id": "checklist-items#2",
+          "quote": "At the paper factory, Zero fights Le Sheets and pursues him on a flying ship.",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "checklist-bosses",
+        "checklist-items"
+      ],
+      "merged_ids": [
+        "checklist-items-2-1"
+      ]
+    },
+    {
+      "id": "checklist-bosses-1-19",
+      "type": "event",
+      "subject": "Jacques LeSheets",
+      "predicate": "triggers",
+      "object": "hot air balloon rematch",
+      "location": "Factory",
+      "requires": [],
+      "achievement_ids": [
+        788
+      ],
+      "missable": false,
+      "text": "After defeating Jacques LeSheets the first time, Zero follows him onto a hot air balloon where he will meet him again for all of the cards.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-bosses#1",
+          "quote": "After he defeats these baddies for the last time, Zero meets his final foe, the burly logger named Jacques LeSheets. After defeating him the first time, Zero follows him onto a hot air balloon where he will meet him again for all of the cards.",
+          "source_id": "checklist-bosses",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-bosses"
+      ]
+    },
+    {
+      "id": "checklist-items-2-1",
+      "type": "boss",
+      "subject": "Jacques Le Sheets",
+      "predicate": "located_in",
+      "object": "paper factory",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        648498
+      ],
+      "missable": false,
+      "text": "At the paper factory, Zero fights Le Sheets and pursues him on a flying ship.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#2",
+          "quote": "At the paper factory, Zero fights Le Sheets and pursues him on a flying ship.",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "duplicate",
+      "sources": [
+        "checklist-bosses",
+        "checklist-items"
+      ],
+      "duplicate_of": "checklist-bosses-1-18"
+    },
+    {
+      "id": "checklist-items-2-2",
+      "type": "boss",
+      "subject": "Edgar Ektor",
+      "predicate": "defeated_by",
+      "object": "Zero and Amy",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        648499,
+        788
+      ],
+      "missable": false,
+      "text": "Aboard the flying ship, Zero finds that Edgar Ektor is the mastermind and defeats Ektor with Amy's assistance.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#2",
+          "quote": "Aboard the ship, Zero finds that the mastermind is none other than Edgar Ektor. After defeating Ektor with Amy's assistance, the two squirrels parachute safely away, while Ektor's ship crashes into a cliff.",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-3-1",
+      "type": "mechanic",
+      "subject": "Game structure",
+      "predicate": "contains",
+      "object": "seven worlds",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The game contains seven worlds with multiple levels in each, and the goal of each level is to reach the exit at the end, which is sometimes guarded by a boss.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#3",
+          "quote": "The game contains seven worlds with multiple levels in each. The goal of each level is to reach the exit at the end, which is sometimes guarded by a boss.",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-3-2",
+      "type": "mechanic",
+      "subject": "Zero",
+      "predicate": "controls",
+      "object": "walk and crouch",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Zero walks with Left and Right and crouches with Down.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#3",
+          "quote": "Zero walks with [](/File:LeftArrow.svg \"Left\") and [](/File:RightArrow.svg \"Right\") and crouches with [](/File:DownArrow.svg \"Down\").",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-3-3",
+      "type": "mechanic",
+      "subject": "Nunchaku",
+      "predicate": "controls",
+      "object": "crouch and B",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        648488
+      ],
+      "missable": false,
+      "text": "While crouching, Zero readies his nunchaku and swings them with B.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#3",
+          "quote": "While crouching, Zero readies his nunchaku; he swings them with [](/File:BButton.svg \"B\").",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-3-4",
+      "type": "mechanic",
+      "subject": "Shurikens",
+      "predicate": "controls",
+      "object": "A button",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Zero throws shurikens with A while standing (not crouching) or in midair, can throw them at diagonal angles by holding Up or Down while jumping, and must collect their limited supply in levels.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#3",
+          "quote": "Zero can throw shurikens with [](/File:AButton.svg \"A\") while standing (but not crouching) or in midair. Shurikens can be thrown at diagonal angles by holding [](/File:UpArrow.svg \"Up\") or (while jumping) [](/File:DownArrow.svg \"Down\"). Like Aero's stars, shurikens are limited in supply and must be collected in the levels to use.",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "rejected",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-3-5",
+      "type": "mechanic",
+      "subject": "Flic-flac",
+      "predicate": "controls",
+      "object": "C button while moving",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Zero performs a flic-flac forward leap with C while moving or holding Left or Right, leaping farther when held longer and kicking enemies in the way.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#3",
+          "quote": "Zero performs a \"flic-flac,\" a forward leap with his legs first, with [](/File:CButton.svg \"C\") while moving or while holding [](/File:LeftArrow.svg \"Left\") or [](/File:RightArrow.svg \"Right\"). He leaps farther if the button is held for longer. This move kicks enemies that are in the way.",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "rejected",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-3-6",
+      "type": "mechanic",
+      "subject": "Scope",
+      "predicate": "controls",
+      "object": "hold C while standing still",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Zero pulls out a scope to look around and anticipate hazards by holding C while standing still and moving the D-Pad around.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#3",
+          "quote": "Zero can pull out a scope and look around (to anticipate hazards) by holding [](/File:CButton.svg \"C\") while standing still and moving the D-Pad around.",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "rejected",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-3-7",
+      "type": "mechanic",
+      "subject": "Spinning double jump",
+      "predicate": "controls",
+      "object": "B in midair",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Zero jumps with B and performs a spinning double jump by pressing B in midair, which carries the momentum of the first jump and works most effectively when executed early in the jump.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#3",
+          "quote": "Zero jumps with [](/File:BButton.svg \"B\"). He can perform a spinning double jump by pressing [](/File:BButton.svg \"B\") while in midair. Unusually, this spin jump carries the momentum of the first jump instead of having its own, so it works most effectively when executed early in the jump.",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-3-8",
+      "type": "mechanic",
+      "subject": "Swooping maneuver",
+      "predicate": "controls",
+      "object": "Down+B in air",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "While in the air (not during a spin), Zero performs a swooping maneuver with Down+B that covers about half the width of the screen and can attack enemies.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#3",
+          "quote": "While in the air (but not during a spin), Zero can perform a swooping maneuver with [](/File:DownArrow.svg \"Down\")+[](/File:BButton.svg \"B\"). The swoop covers a distance about half the width of the screen and can be used to attack enemies.",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-3-9",
+      "type": "mechanic",
+      "subject": "Dive",
+      "predicate": "controls",
+      "object": "C in midair",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Zero dives in midair with C to slam into the ground or enemies, spins out with B, and changes dive direction around barriers by pressing C again with Up or Left (counterclockwise) or Down or Right (clockwise).",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#3",
+          "quote": "Zero can dive in midair with [](/File:CButton.svg \"C\"). If he hits the ground or an enemy from a dive, he slams into it. He can spin out of a dive with [](/File:BButton.svg \"B\"). He can change the direction out the dive by pressing [](/File:CButton.svg \"C\") again while holding a direction on the D-Pad: [](/File:UpArrow.svg \"Up\") or [](/File:LeftArrow.svg \"Left\") move him in the next direction counterclockwise, while [](/File:DownArrow.svg \"Down\") or [](/File:RightArrow.svg \"Right\") move him in the next direction clockwise. He can dive around barriers in this way.",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "rejected",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-3-10",
+      "type": "mechanic",
+      "subject": "Jetski and speedboat levels",
+      "predicate": "controls",
+      "object": "D-Pad and A/B/C",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In levels where Zero rides a jetski or speedboat, he slows down with Left, speeds up with Right, moves with Up and Down, and jumps with A, B, or C.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#3",
+          "quote": "Some levels have Zero riding a jetski or a speedboat. In these levels, he slows down with [](/File:LeftArrow.svg \"Left\"), speeds up with [](/File:RightArrow.svg \"Right\"), and moves with [](/File:UpArrow.svg \"Up\") and [](/File:DownArrow.svg \"Down\"). He jumps with [](/File:AButton.svg \"A\"), [](/File:BButton.svg \"B\"), or [](/File:CButton.svg \"C\").",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "rejected",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-3-11",
+      "type": "mechanic",
+      "subject": "Health bar",
+      "predicate": "starts_with",
+      "object": "four health points",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Zero starts each level with four health points (extendable up to six hit points by collecting items), loses a hit point when damaged by an enemy, and loses a life when losing every health point.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#3",
+          "quote": "Zero has a health bar and starts each level with four health points (which can be extended up to six hit points by collecting items). He loses a hit point whenever he takes damage from an enemy and loses a life when he loses every health point.",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-3-12",
+      "type": "mechanic",
+      "subject": "Instant-death hazards and continues",
+      "predicate": "triggers",
+      "object": "loss of a life",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Hazards such as lava cost Zero a life regardless of remaining health points, and the game ends if Zero loses all lives, though there are unlimited continues.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#3",
+          "quote": "Some hazards, such as lava, cost Zero a life regardless of how many health points he has left. The game ends if Zero loses all of his lives, but there are unlimited continues.",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-4-1",
+      "type": "mechanic",
+      "subject": "Bonus Door",
+      "predicate": "leads_to",
+      "object": "bonus room",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        648484,
+        648485,
+        648486,
+        648487,
+        648489,
+        648491
+      ],
+      "missable": false,
+      "text": "Jump on the bellows multiple times to blow up the Bonus Door, then stand in front of it and press Up to enter a bonus room filled with items.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#4",
+          "quote": "Bonus Door...Jump on the bellows multiple times to blow up the door, then enter the door by standing in front of it and pressing [](/File:UpArrow.svg \"Up\") to enter a bonus room filled with items.",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-4-2",
+      "type": "save_point",
+      "subject": "Checkpoint",
+      "predicate": "save_point_at",
+      "object": "Zero revival point",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "A Checkpoint is where Zero is revived after losing a life.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#4",
+          "quote": "Checkpoint...Checkpoint where Zero is revived after losing a life.",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-4-3",
+      "type": "mechanic",
+      "subject": "Goal",
+      "predicate": "triggers",
+      "object": "level end",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Pull down the scroll at the Goal to end the level.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#4",
+          "quote": "Goal...Pull down the scroll to end the level.",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-4-4",
+      "type": "item",
+      "subject": "Shurikens",
+      "predicate": "increases_supply",
+      "object": "1, 5, or 10 shurikens",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Shurikens increase Zero's supply of shurikens by 1 (red/silver), 5 (blue/silver), or 10 (gold).",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#4",
+          "quote": "Shurikens...Increases Zero's supply of shurikens by 1 (red/silver), 5 (blue/silver), or 10 (gold).",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-4-5",
+      "type": "item",
+      "subject": "Food",
+      "predicate": "awards",
+      "object": "bonus points",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        648504,
+        648505
+      ],
+      "missable": false,
+      "text": "Food awards bonus points.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#4",
+          "quote": "Food...Awards bonus points.",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-4-6",
+      "type": "item",
+      "subject": "Coin",
+      "predicate": "grants",
+      "object": "extra life",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        648502
+      ],
+      "missable": false,
+      "text": "Collect 100 coins for an extra life.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#4",
+          "quote": "Coin...Collect 100 coins for an extra life.",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-4-7",
+      "type": "item",
+      "subject": "Z",
+      "predicate": "increases",
+      "object": "health points",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The Z item adds another health point, up to a maximum of 6.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#4",
+          "quote": "Z...Adds another health point, up to a maximum of 6.",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-4-8",
+      "type": "item",
+      "subject": "1-Up",
+      "predicate": "grants",
+      "object": "extra life",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The 1-Up item awards an extra life.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#4",
+          "quote": "1-Up...Awards an extra life.",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-5-1",
+      "type": "location",
+      "subject": "Worlds",
+      "predicate": "level_count",
+      "object": "two levels (Toxic Waste Pool one, Factory three)",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "All worlds have two levels, except for the Toxic Waste Pool (one level) and the Factory (three levels).",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#5",
+          "quote": "All worlds have two levels, except for the Toxic Waste Pool (one level) and the Factory (three levels).",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-5-2",
+      "type": "location",
+      "subject": "The Beach",
+      "predicate": "located_in",
+      "object": "Worlds",
+      "location": "The Beach",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The Beach is one of the Worlds.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#5",
+          "quote": "### Worlds...| The Beach",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-5-3",
+      "type": "location",
+      "subject": "The Cliffs",
+      "predicate": "located_in",
+      "object": "Worlds",
+      "location": "The Cliffs",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The Cliffs is one of the Worlds.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#5",
+          "quote": "### Worlds...| The Cliffs",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-5-4",
+      "type": "location",
+      "subject": "The Mountain Tunnels",
+      "predicate": "located_in",
+      "object": "Worlds",
+      "location": "The Mountain Tunnels",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The Mountain Tunnels is one of the Worlds.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#5",
+          "quote": "### Worlds...| The Mountain Tunnels",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-5-5",
+      "type": "location",
+      "subject": "The River Rapids",
+      "predicate": "located_in",
+      "object": "Worlds",
+      "location": "The River Rapids",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The River Rapids is one of the Worlds.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#5",
+          "quote": "### Worlds...| The River Rapids",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-5-6",
+      "type": "location",
+      "subject": "The Forest",
+      "predicate": "located_in",
+      "object": "Worlds",
+      "location": "The Forest",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The Forest is one of the Worlds.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#5",
+          "quote": "### Worlds...| The Forest",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-5-7",
+      "type": "location",
+      "subject": "The Toxic Waste Pool",
+      "predicate": "located_in",
+      "object": "Worlds",
+      "location": "The Toxic Waste Pool",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The Toxic Waste Pool is one of the Worlds.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#5",
+          "quote": "### Worlds...| The Toxic Waste Pool",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-items-5-8",
+      "type": "location",
+      "subject": "The Factory",
+      "predicate": "located_in",
+      "object": "Worlds",
+      "location": "The Factory",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The Factory is one of the Worlds.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-items#5",
+          "quote": "### Worlds...| The Factory",
+          "source_id": "checklist-items",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-items"
+      ]
+    },
+    {
+      "id": "checklist-tas-1-1",
+      "type": "mechanic",
+      "subject": "Running speed",
+      "predicate": "overcome_by",
+      "object": "Glideflying",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The normal top running speed is 1280 (speed address 7E0015), which can be overcome by abusing the glideflying function.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-tas#1",
+          "quote": "The normal top running speed is 1280 (speed address is 7E0015, I don't know what units it is measured in, but I presume that one unit is 1/256 of a pixel), but this can be overcome by abusing the glideflying function.",
+          "source_id": "checklist-tas",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-tas"
+      ]
+    },
+    {
+      "id": "checklist-tas-1-2",
+      "type": "mechanic",
+      "subject": "Glideflying",
+      "predicate": "increases_speed",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        648500,
+        648501
+      ],
+      "missable": false,
+      "text": "Falling a great enough height while pressing R or L lets you start glideflying left or right to increase horizontal speed, and landing close to the ground or somersaulting at the highest speed lets you keep running with this high speed.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-tas#1",
+          "quote": "When you have fallen a great enough height while in \"trying to look like Superman\" (entered by pressing R or L) you can start glideflying either to the left or the right, this increases your horizontal speed by a lot, and if you do it close to the ground so that you land before loosing the speed, or if somersaulting when reaching the highest speed you can keep on running with this high speed.",
+          "source_id": "checklist-tas",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-tas"
+      ]
+    },
+    {
+      "id": "checklist-tas-1-3",
+      "type": "mechanic",
+      "subject": "Screen scroll speed",
+      "predicate": "limits_speed",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The screen scrolls at a speed of 2048, and while glideflying speeds can go over 2100, crashing into the edge of the screen on the horizontal plane causes you to lose all speed.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-tas#1",
+          "quote": "Doing so I can in a very short time attain such speeds that the screen can't keep up with me (I frequently go over 2100, which is almost double the normal speed, I seems that the screen scrolls at a speed of 2048). Unfortunately though you can't go of screen on the horizontal plane, because you lose all speed if you crash into the edge of the screen, so when I'm at such high speeds I have to do whatever I can to slow down just enough to keep at the edge.",
+          "source_id": "checklist-tas",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-tas"
+      ]
+    },
+    {
+      "id": "checklist-tas-1-4",
+      "type": "mechanic",
+      "subject": "Acceleration trick",
+      "predicate": "increases_speed",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Pressing R or L depending on direction for 2 frames does a little jump that bumps speed up when accelerating, is more effective in downward slopes, and cannot be done in upward slopes.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-tas#1",
+          "quote": "You can also quickly gain some extra speed at the beginning of a level or after you have to accelerate again after slowing down by pressing R or L (depending on direction) for 2 frames, this makes you do a little jump and bumps your speed up a bit. This is also much more effective in downward slopes where you gain a lot more speed, and it can't be done in upward slopes.",
+          "source_id": "checklist-tas",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-tas"
+      ]
+    },
+    {
+      "id": "checklist-tas-1-5",
+      "type": "mechanic",
+      "subject": "Floating glitch",
+      "predicate": "allows_hovering",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Going back and forth between somersaulting and gliding 60 times per second makes you stay completely static in mid air, which helps get hits on bosses easier and saves time in stage 5.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-tas#1",
+          "quote": "One is floating by going back and forth between somersaulting and gliding 60 times per second, it makes you stay completely static in mid air. It can be used to get hits in at bosses easier, and there is a special case scenario in stage 5 where it saves some time.",
+          "source_id": "checklist-tas",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-tas"
+      ]
+    },
+    {
+      "id": "checklist-tas-1-6",
+      "type": "mechanic",
+      "subject": "Obstacle pass-through glitch",
+      "predicate": "bypasses_damage",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "You can go through enemies and hurtful obstacles by somersaulting or starting to glide at the right moment, or by repeatedly throwing shurikens to pass straight through some things.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-tas#1",
+          "quote": "Then there is going through enemies and hurtful obstacles by either somersaulting/starting to glide at the right moment, or repeatedly throwing shurikens which for some reason just makes you pass straight through some things.",
+          "source_id": "checklist-tas",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-tas"
+      ]
+    },
+    {
+      "id": "checklist-tas-1-7",
+      "type": "mechanic",
+      "subject": "Wall jump glitch",
+      "predicate": "triggered_by",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "After crashing into a wall while gliding, there is a 1 frame window where you can jump again from the wall, which can be abused in level 2-2.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-tas#1",
+          "quote": "Lastly after crashing in to a wall while gliding there is a 1 frame window where you can jump again from the wall, this is abused in level 2-2.",
+          "source_id": "checklist-tas",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-tas"
+      ]
+    },
+    {
+      "id": "checklist-tas-2-1",
+      "type": "tip",
+      "subject": "Level 2-1",
+      "predicate": "shortcut_with",
+      "object": "Acceleration trick",
+      "location": "Level 2-1",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Level 2-1, the acceleration trick enables a shortcut at the start of the level and gains more time at the end of the level.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-tas#2",
+          "quote": "Level 2-1 Took a new shortcut at the start of the level possible thanks to the acceleration trick mentioned earlier. Also used the same acceleration trick at the end of the level to gain some more time.",
+          "source_id": "checklist-tas",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-tas"
+      ]
+    },
+    {
+      "id": "checklist-tas-2-2",
+      "type": "tip",
+      "subject": "Level 2-2",
+      "predicate": "shortcut_with",
+      "object": "Walljumping glitch",
+      "location": "Level 2-2",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Level 2-2, using the walljumping glitch saves about 8 seconds.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-tas#2",
+          "quote": "Level 2-2 Abused the walljumping glitch pointed out by Derakon here, and it saved about 8 seconds.",
+          "source_id": "checklist-tas",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-tas"
+      ]
+    },
+    {
+      "id": "checklist-tas-2-3",
+      "type": "tip",
+      "subject": "Level 3-1 cannonballs",
+      "predicate": "shortcut_with",
+      "object": "Floating trick",
+      "location": "Level 3-1",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Level 3-1, using the floating trick at the cannonballs lets you wait for a cannonball to sink a little bit to land on it, and arriving earlier avoids waiting for the last cannonball to destroy the wall.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-tas#2",
+          "quote": "Level 3-1 Just kept a much much higher speed through the major part of the level. I also abused the floating trick at the canonballs, I had to wait for it to sink just a little bit to be able to land on it and that saved plenty of time. Also due to comming there at a better time (I guess) I didn't have to wait for the last cannonball to destroy the wall.",
+          "source_id": "checklist-tas",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-tas"
+      ]
+    },
+    {
+      "id": "checklist-tas-2-4",
+      "type": "boss",
+      "subject": "Level 3-1 boss",
+      "predicate": "weak_to",
+      "object": "Nunchucks",
+      "location": "Level 3-1",
+      "requires": [],
+      "achievement_ids": [
+        648490
+      ],
+      "missable": false,
+      "text": "The Level 3-1 boss has a long invulnerability time of about a second, and the nunchucks that do the most damage can only be used on the ground.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-tas#2",
+          "quote": "Level 3-1...The boss has a stupid long invulnerability time (like a second or so), and the nunchucks that does the most damage can only be used on the ground.",
+          "source_id": "checklist-tas",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-tas"
+      ]
+    },
+    {
+      "id": "checklist-tas-2-5",
+      "type": "boss",
+      "subject": "Level 3-2 boss",
+      "predicate": "weak_to",
+      "object": "Nunchucks",
+      "location": "Level 3-2",
+      "requires": [],
+      "achievement_ids": [
+        648492
+      ],
+      "missable": false,
+      "text": "The Level 3-2 boss has a lot of health and nunchucks deal about 3 times as much damage as somersaults; he can be manipulated to land more often after being damaged a set amount of times, and will not land anymore when about to die.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-tas#2",
+          "quote": "Level 3-2 Nothing really significant here. The boss has a lot of health and the nunchucks deals like 3 times as much damage as somersaults, so I manipulate him to land more often (though he has to be damaged a set amount of times first before he does that, and when he is about to die he will not land anymore).",
+          "source_id": "checklist-tas",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-tas"
+      ]
+    },
+    {
+      "id": "checklist-tas-2-6",
+      "type": "mechanic",
+      "subject": "Autoscroller speed trick",
+      "predicate": "increases_speed",
+      "object": null,
+      "location": "Level 4-1/2",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In the autoscrolling Level 4-1/2, releasing forward for one frame after reaching the highest intended speed and pressing forward again gives an increase in speed of one 8th of a pixel faster per frame.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-tas#2",
+          "quote": "Level 4-1/2 Yay autoscrolles, just what every good TAS needs :/. Well anyway, I actually managed to gain some time here, by releasing forward for one frame after reaching the highest intended speed then pressing forward again you de-accelerate a little and then get a increase in speed greater than the previous loss. So I go one 8th of a pixel faster per frame through these two levels (weeee).",
+          "source_id": "checklist-tas",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-tas"
+      ]
+    },
+    {
+      "id": "checklist-tas-2-7",
+      "type": "mechanic",
+      "subject": "Autoscroller speed trick",
+      "predicate": "applies_to",
+      "object": null,
+      "location": "Level 6-1",
+      "requires": [],
+      "achievement_ids": [
+        787
+      ],
+      "missable": false,
+      "text": "In Level 6-1, the same speed trick as Level 4-1/2 applies, saving 72 frames.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-tas#2",
+          "quote": "Level 6-1 Same as 4-1/2 72 frames saved.",
+          "source_id": "checklist-tas",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-tas"
+      ]
+    },
+    {
+      "id": "checklist-tas-2-8",
+      "type": "mechanic",
+      "subject": "Level 7-1 middle rooms",
+      "predicate": "door_behavior",
+      "object": null,
+      "location": "Level 7-1",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Level 7-1, the doors in the middle rooms where you have to kill enemies take a while to open, allowing time to get speed up, and the going through obstacles glitch can be used.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-tas#2",
+          "quote": "Level 7-1 In the middle rooms where you have to kill the enemies the doors take a while to open, so I can go ahead and get my speed up without loosing any time there. And I greatly abuse the going through obstacles glitch here.",
+          "source_id": "checklist-tas",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-tas"
+      ]
+    },
+    {
+      "id": "checklist-tas-2-9",
+      "type": "tip",
+      "subject": "Level 7-1 last screen",
+      "predicate": "bypassed_by",
+      "object": null,
+      "location": "Level 7-1",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "On the last screen of Level 7-1, going through the door at high speed while right at the edge of the screen bypasses the fight with 3 enemies and leaves the door at the end open.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-tas#2",
+          "quote": "Level 7-1...Also on the last screen there is supposed to be a fight with 3 enemies, one of which takes a long time to kill, but going through the door with such high speed and being right at the edge of the screen I somehow bypassed this, as the door at the end just stayed open.",
+          "source_id": "checklist-tas",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-tas"
+      ]
+    },
+    {
+      "id": "checklist-tas-2-10",
+      "type": "boss",
+      "subject": "Axeguy bossfight and last boss",
+      "predicate": "countered_by",
+      "object": null,
+      "location": "Level 7-2",
+      "requires": [],
+      "achievement_ids": [
+        648498,
+        788
+      ],
+      "missable": false,
+      "text": "In the Level 7-2 axeguy bossfight, he can be hit on the first frame and standing in a slope lets you use the acceleration trick after he dies to reach the end faster, while the last boss is unmanipulatable and predictable.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-tas#2",
+          "quote": "Level 7-2 (I count this together with the last boss battles too) There really isn't anything new here, just a much of ordinary timesavers. In the axeguy bossfight I hit him on the first frame all the time and in the end I also place myself in a slope to use the acceleration trick after he dies to reach the end faster. The last boss is stupid in all his unmanipulatebale predictability.",
+          "source_id": "checklist-tas",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-tas"
+      ]
+    },
+    {
+      "id": "hcg1-1-1",
+      "type": "event",
+      "subject": "Zero",
+      "predicate": "triggers",
+      "object": null,
+      "location": "Beach",
+      "requires": [],
+      "achievement_ids": [
+        782
+      ],
+      "missable": false,
+      "text": "At the start of the game, Zero flies over the beach in his plane until a burst of gunfire takes out its engine, forcing him to bail.",
+      "evidence": [
+        {
+          "chunk_id": "hcg1#1",
+          "quote": "The game’s more intense tone is evident right from the start – as Zero flies over the beach in his plane, a burst of gunfire suddenly takes out its engine, forcing him to bail.",
+          "source_id": "hcg1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "hcg1"
+      ]
+    },
+    {
+      "id": "hcg1-1-2",
+      "type": "enemy",
+      "subject": "Robots",
+      "predicate": "attacks_with",
+      "object": "lasers and flamethrowers",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Robots blast at Zero with lasers and flamethrowers.",
+      "evidence": [
+        {
+          "chunk_id": "hcg1#1",
+          "quote": "Robots blast at him with lasers and flamethrowers.",
+          "source_id": "hcg1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "hcg1"
+      ]
+    },
+    {
+      "id": "hcg1-1-3",
+      "type": "enemy",
+      "subject": "Plants",
+      "predicate": "attacks_with",
+      "object": "swallow whole",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Plants sometimes swallow Zero whole, spitting out his bones.",
+      "evidence": [
+        {
+          "chunk_id": "hcg1#1",
+          "quote": "Plants sometimes swallow him whole, spitting out his bones in a surprisingly violent fashion.",
+          "source_id": "hcg1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "hcg1"
+      ]
+    },
+    {
+      "id": "hcg1-2-1",
+      "type": "mechanic",
+      "subject": "Stages",
+      "predicate": "structured_as",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Levels are linear with the objective of reaching the end of the stage, and each world features two stages.",
+      "evidence": [
+        {
+          "chunk_id": "hcg1#2",
+          "quote": "Zero takes a little more after Aero’s sequel than the original game, featuring more linear levels with objectives never more complicated then reaching the end of the stage. In a marked improvement from that game, each “world” of the game only features two stages, which means none of the scenery ever goes on for too long.",
+          "source_id": "hcg1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "hcg1"
+      ]
+    },
+    {
+      "id": "hcg1-2-2",
+      "type": "tip",
+      "subject": "Secret areas",
+      "predicate": "contains_item",
+      "object": "health and extra lives",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Searching nooks and crannies reveals secret areas and pickups that are helpful for building up reserves of health and extra lives.",
+      "evidence": [
+        {
+          "chunk_id": "hcg1#2",
+          "quote": "There’s still plenty of secret areas and pickups if you search the various nooks and crannies, however, which are helpful for building up reserves of health and extra lives.",
+          "source_id": "hcg1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "hcg1"
+      ]
+    },
+    {
+      "id": "hcg1-2-3",
+      "type": "item",
+      "subject": "Secret areas",
+      "predicate": "contains_item",
+      "object": "extra life",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Hidden secret areas are common and often hold at least one extra life.",
+      "evidence": [
+        {
+          "chunk_id": "hcg1#2",
+          "quote": "Secret areas hidden away are common, often holding at least one extra life for the taking.",
+          "source_id": "hcg1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "hcg1"
+      ]
+    },
+    {
+      "id": "hcg1-2-4",
+      "type": "mechanic",
+      "subject": "Shuriken",
+      "predicate": "countered_by",
+      "object": "blocking enemies",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Zero can throw plentiful shuriken at long range, though enemies that can block them are common.",
+      "evidence": [
+        {
+          "chunk_id": "hcg1#2",
+          "quote": "Zero has a broader range of moves than Aero had to offer, with the one similarity being that he can throw shuriken at long range. While shuriken are far more plentiful than the magic stars, the trade-off is that enemies that can block them are also far more common.",
+          "source_id": "hcg1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "hcg1"
+      ]
+    },
+    {
+      "id": "hcg1-2-5",
+      "type": "mechanic",
+      "subject": "Rolling double jump",
+      "predicate": "used_for",
+      "object": "gaining vertical height",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Zero's most basic move is a rolling double jump, which is better for gaining vertical height than serving as an attack.",
+      "evidence": [
+        {
+          "chunk_id": "hcg1#2",
+          "quote": "Zero’s most basic move is a rolling double jump, better for gaining vertical height than serving as an attack.",
+          "source_id": "hcg1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "hcg1"
+      ]
+    },
+    {
+      "id": "hcg1-2-6",
+      "type": "mechanic",
+      "subject": "Horizontal swoop attack",
+      "predicate": "used_for",
+      "object": "offense and clearing long gaps",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        648500,
+        648501
+      ],
+      "missable": false,
+      "text": "Zero's main form of offense is a horizontal swoop attack that deals with most enemies and gives a big burst of forward momentum to help clear long gaps.",
+      "evidence": [
+        {
+          "chunk_id": "hcg1#2",
+          "quote": "Your main form of offense is a horizontal swoop attack that not only deals handily with most enemies, but gives a big burst of forward momentum that helps to clear long gaps.",
+          "source_id": "hcg1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "hcg1"
+      ]
+    },
+    {
+      "id": "hcg1-2-7",
+      "type": "mechanic",
+      "subject": "Nunchaku attack",
+      "predicate": "used_for",
+      "object": "smaller enemies and platform enemies",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Zero has a close-range nunchaku attack that is useful for smaller enemies or enemies placed on platforms you do not want to risk launching yourself off of.",
+      "evidence": [
+        {
+          "chunk_id": "hcg1#2",
+          "quote": "There’s also a close-range nunchaku attack, which is useful for smaller enemies or enemies placed on platforms you don’t want to risk launching yourself off of.",
+          "source_id": "hcg1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "hcg1"
+      ]
+    },
+    {
+      "id": "hcg1-2-8",
+      "type": "mechanic",
+      "subject": "Dive",
+      "predicate": "works_by",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        648500,
+        648501
+      ],
+      "missable": false,
+      "text": "Pressing the dive button in mid-air sends Zero hurtling towards the ground hitting anything beneath him; pressing it again while going downwards turns him horizontally at high speed to cross vast distances; pressing it one final time while flying forward turns him upwards to rise depending on his speed during the previous stages of diving.",
+      "evidence": [
+        {
+          "chunk_id": "hcg1#2",
+          "quote": "By pressing the dive button while in mid-air, Zero will go hurtling towards the ground, hitting anything beneath him. However, by hitting the dive button again while he’s going downwards, he’ll then turn horizontally. If you’ve built up enough speed doing a downwards dive, this’ll send Zero forward at incredible speed, letting him cross vast distances quickly. On top of that, if you press the dive button one final time while flying forward, Zero will then turn upwards and begin to rise, his speed depending on how fast you were going during the previous stages of diving.",
+          "source_id": "hcg1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "hcg1"
+      ]
+    },
+    {
+      "id": "hcg1-2-9",
+      "type": "mechanic",
+      "subject": "Bonus rooms",
+      "predicate": "teaches",
+      "object": "Dive",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The game introduces the dive maneuver through tests found inside and out of bonus rooms before expecting you to use it in the environments.",
+      "evidence": [
+        {
+          "chunk_id": "hcg1#2",
+          "quote": "The game makes an effort to try to break you into it slowly, introducing the idea through ‘tests’ found inside and out of various bonus rooms before expecting you to put it to use in the environments proper.",
+          "source_id": "hcg1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "hcg1"
+      ]
+    },
+    {
+      "id": "hcg1-3-1",
+      "type": "mechanic",
+      "subject": "Enemies",
+      "predicate": "drops",
+      "object": "health",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Enemies often drop health when killed, and pickups are usually never far away.",
+      "evidence": [
+        {
+          "chunk_id": "hcg1#3",
+          "quote": "Enemies are numerous and attack quickly, and just as often drop health when killed – and even if they don’t, pickups are usually never far away.",
+          "source_id": "hcg1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "hcg1"
+      ]
+    },
+    {
+      "id": "hcg1-3-2",
+      "type": "mechanic",
+      "subject": "Spikes",
+      "predicate": "damages",
+      "object": "Zero",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Spikes and other common hazards do not instantly kill you.",
+      "evidence": [
+        {
+          "chunk_id": "hcg1#3",
+          "quote": "Spikes and other various hazards are common, but thankfully won’t instantly kill you.",
+          "source_id": "hcg1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "hcg1"
+      ]
+    },
+    {
+      "id": "hcg1-3-3",
+      "type": "mechanic",
+      "subject": "Lava",
+      "predicate": "kills",
+      "object": "Zero",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Hazards like lava kill Zero dead and are placed to make you think before making a tricky jump.",
+      "evidence": [
+        {
+          "chunk_id": "hcg1#3",
+          "quote": "Somewhat less common but still a problem are hazards like lava which will kill Zero __ dead – generally, these aren’t scattered all over the place, but generally more to make you think before making a tricky jump.",
+          "source_id": "hcg1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "hcg1"
+      ]
+    },
+    {
+      "id": "hcg1-3-4",
+      "type": "mechanic",
+      "subject": "Continues",
+      "predicate": "restarts",
+      "object": "current stage",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The game offers infinite continues, restarting only the current stage when you run out of lives.",
+      "evidence": [
+        {
+          "chunk_id": "hcg1#3",
+          "quote": "Most importantly, the game offers infinite continues – run out of lives, and you’ll only restart the current stage, which means you’ll never lose too much progress.",
+          "source_id": "hcg1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "hcg1"
+      ]
+    },
+    {
+      "id": "hcg1-3-5",
+      "type": "boss",
+      "subject": "Bosses",
+      "predicate": "retains",
+      "object": "damage between lives",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Some stages have multiple boss battles, and the game keeps whatever damage you inflict on bosses between lives.",
+      "evidence": [
+        {
+          "chunk_id": "hcg1#3",
+          "quote": "There’s more boss encounters as well, with some stages even having multiple battles. While few of them particularly stand out, the game is nice enough to keep whatever damage you inflict on them between lives.",
+          "source_id": "hcg1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "hcg1"
+      ]
+    },
+    {
+      "id": "hcg1-3-6",
+      "type": "mechanic",
+      "subject": "Speedboat levels",
+      "predicate": "has_hazard",
+      "object": "instant death obstacles",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        648493,
+        648495
+      ],
+      "missable": false,
+      "text": "In the vehicle levels where you move a speedboat down a river, obstacles ahead of you are instant death, though the boat's default speed is fairly slow.",
+      "evidence": [
+        {
+          "chunk_id": "hcg1#3",
+          "quote": "there’s a handful of vehicle levels where you move a speedboat down a river, avoiding obstacles. Although the obstacles ahead of you are instant death, the fact that the boat’s default speed is fairly slow means that even these levels aren’t too much of a problem",
+          "source_id": "hcg1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "hcg1"
+      ]
+    },
+    {
+      "id": "hcg1-3-7",
+      "type": "tip",
+      "subject": "Forest levels",
+      "predicate": "requires",
+      "object": "mandatory dives",
+      "location": "Forest",
+      "requires": [],
+      "achievement_ids": [
+        648501
+      ],
+      "missable": false,
+      "text": "The forest levels have similar scenery that makes you get turned around a lot and contain the toughest dives in the game, almost all of them mandatory.",
+      "evidence": [
+        {
+          "chunk_id": "hcg1#3",
+          "quote": "If there’s any particular low point, it’d be the forest levels – the scenery looks similar enough that you’ll find yourself getting turned around a lot, and the toughest dives in the game are found here – almost all of them mandatory.",
+          "source_id": "hcg1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "hcg1"
+      ]
+    },
+    {
+      "id": "manual1-1-1",
+      "type": "mechanic",
+      "subject": "Options screen",
+      "predicate": "allows",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In the Options screen, you can change the controller configuration and test music and sound effects.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#1",
+          "quote": "In the Options screen you can change the \n    \n    controller configuration and test music and \n    \n    sound effects.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-1-2",
+      "type": "mechanic",
+      "subject": "Lives and continues",
+      "predicate": "starts_with",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Each game begins with 3 lives and unlimited continues.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#1",
+          "quote": "Each game begins with 3 lives and will \n    have unlimited continues.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-1-3",
+      "type": "mechanic",
+      "subject": "Pick-up icons",
+      "predicate": "refills",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "While fighting enemies, Zero can pick up icons to refill his star inventory, refill his energy, and gain points.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#1",
+          "quote": "While fighting \n    enemies, Zero should pick up icons to refill \n    his star inventory, refill his energy and gain \n    points.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-1-4",
+      "type": "save_point",
+      "subject": "Stop gates",
+      "predicate": "save_point_at",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Stop gates act as checkpoints, and if Zero loses a life, game play starts up again at the last checkpoint Zero activated.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#1",
+          "quote": "Stop gates act as checkpoints. If \n    Zero loses a life, game play will start up \n    again at the last checkpoint Zero activated.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-2-1",
+      "type": "mechanic",
+      "subject": "Springboard devices",
+      "predicate": "launches",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Springboard devices come in the shape of trees and pods, and jumping on the device makes Zero soar straight up.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#2",
+          "quote": "These will come in the shape of trees and \n    pods. By jumping on the device, Zero will \n    soar straight up.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-2-2",
+      "type": "mechanic",
+      "subject": "Secret rooms",
+      "predicate": "accessed_via",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        648484,
+        648485,
+        648486,
+        648487,
+        648489,
+        648491
+      ],
+      "missable": false,
+      "text": "Secret rooms are scattered throughout the game and are accessed by entering transporters or pump-up doors, which must be inflated before entering.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#2",
+          "quote": "There are also secret rooms \n    \n    scattered throughout \n    \n    the game. \n    \n    To access \n    the secret \n    rooms, Zero \n    must enter \n    \n    transporters or \n    \n    pump-up doors \n    which must be inflated \n    before entering.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-2-3",
+      "type": "mechanic",
+      "subject": "Vehicles",
+      "predicate": "used_in",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Zero must maneuver a jetski and speed-boat through rapids and toxic waste, and use a jetpack in the factory.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#2",
+          "quote": "Not only will he run \n    through dangerous places \n    but he must maneuver a jetski and speed- \n    boat through rapids and toxic waste. He will \n    also need to use a jetpack in the factory.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-2-4",
+      "type": "mechanic",
+      "subject": "Speedboat and jetski controls",
+      "predicate": "controls",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        648493,
+        648495
+      ],
+      "missable": false,
+      "text": "While on the speedboat and jetski, Control Pad Left slows down, Control Pad Right speeds up, Control Pad Up/Down moves the vehicle up or down the screen, and the B Button jumps or punches enemies.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#2",
+          "quote": "WHILE ON SPEEDBOAT AND JETSKI \n    Control Pad Left.. -Slow down \n    Control Pad Right. «Speed up \n    \n    \n    Control Pad Up/Down..Move vehicle up \n    screen or down \n    \n    \n    B Button.......ceesseeene Jump; Punch enemies",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-2-5",
+      "type": "mechanic",
+      "subject": "Spinning",
+      "predicate": "performed_by",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "To spin, press the B Button to jump, then press B again to tuck into a spin and collide into enemies to knock them off the screen.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#2",
+          "quote": "SPINNING — Press the B Button to \n    jump, then press B again to tuck into \n    a spin. While spinning, Zero can col- \n    lide into enemies and knock them off \n    the screen.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-2-6",
+      "type": "mechanic",
+      "subject": "Swooping",
+      "predicate": "performed_by",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "To swoop and attack enemies from above, press the B Button to jump, then press the Control Pad down and B.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#2",
+          "quote": "SWOOPING — Press the B Button to \n    jump, then press the Control Pad down \n    and B to swoop. Zero can attack enemies \n    from above using this technique.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-2-7",
+      "type": "mechanic",
+      "subject": "Diving",
+      "predicate": "performed_by",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "To dive straight down into enemies, press the B Button to jump and then press the A Button; press the Control Pad Left, Right, or Up and push the A Button to change the direction of the dive.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#2",
+          "quote": "DIVING — Press the B Button to jump, \n    then press the A Button for a powerful \n    dive straight down into enemies. To \n    change the direction of the dive, press \n    the Control Pad Left, Right, or Up and \n    push the A Button.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-2-8",
+      "type": "mechanic",
+      "subject": "Flic-flac",
+      "predicate": "performed_by",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        648498
+      ],
+      "missable": false,
+      "text": "Press the Top Left or Right button to perform a flic-flac to the left or right, springing into the air and kicking any enemies in the way.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#2",
+          "quote": "FLIC-FLAC — Press the Top Left or \n    Right to perform a flic-flac. Depending \n    on which button is pressed, Zero will \n    flic-flac to the left or right. Zero will \n    | spring into the air, tucking his legs in, \n    then kick out of the tuck, kicking any \n    | enemies in the way.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-2-9",
+      "type": "mechanic",
+      "subject": "Nunchaku",
+      "predicate": "performed_by",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        648488,
+        648490
+      ],
+      "missable": false,
+      "text": "Press the Control Pad Down and the B Button to use the nunchaku on enemies close to Zero; nunchaku have unlimited use and can defeat enemies with one strike.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#2",
+          "quote": "This weapon can be used | \n    on enemies that are close to Zero. Press \n    \n    the Control Pad Down and the B Button to \n    use the nunchaku. There is unlimited use \n    \n    of the nunchaku. Nunchaku are more powerful and \n    can defeat enemies with one strike.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-2-10",
+      "type": "mechanic",
+      "subject": "Stars",
+      "predicate": "mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Zero must refill his inventory to throw stars at enemies, stops once he throws a star while running, and receives double hit points if he hits an enemy with a star while running.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#2",
+          "quote": "He must constantly refill his inventory in \n    order to throw the stars at his enemies. Zero can \n    throw stars while running, but he will stop once he \n    throws the star. If Zero is running and hits an \n    enemy with a star, he receives double hit points.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-3-1",
+      "type": "mechanic",
+      "subject": "Throwing stars",
+      "predicate": "performed_by",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Press the Y Button to throw stars in the direction Zero is facing, Control Pad Up and Y to throw stars above Zero, or B to jump then Control Pad Down and Y to throw stars below.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#3",
+          "quote": "Press the Y Button to throw stars in the direction \n    Zero is facing. \n    \n    \n    Press the Control Pad Up and the Y Button to \n    throw stars above Zero. \n    \n    \n    Press the B Button to jump, then press the Control \n    Pad Down and the Y Button to throw \n    stars below.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-3-2",
+      "type": "mechanic",
+      "subject": "Look Function",
+      "predicate": "performed_by",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Hold the A Button and move the Control Pad to use the Look Function and see what is just out of view.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#3",
+          "quote": "Look Function. To see Ga? con \n    what is just out of view, hold .. \n    \n    \n    the A Button and move the \n    Control Pad.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-3-3",
+      "type": "mechanic",
+      "subject": "Super Dive Tests",
+      "predicate": "purpose",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Super Dive Tests are practice areas for diving that are marked by a sign.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#3",
+          "quote": "In order to perfect \n    this technique there are areas to practice. These are called \n    Super Dive Tests and you’ll know you’ve reached one when \n    you see the sign.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-3-4",
+      "type": "mechanic",
+      "subject": "Super Dive Test #1",
+      "predicate": "how_to_complete",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "To maneuver through Super Dive Test #1: 1) walk or jump off the ledge (the farther you dive, the longer flight time you have), 2) start the dive by pressing the A Button, 3) use the Control Pad to steer left and right, 4) push the A Button and the Control Pad to fly horizontally, 5) push the A Button again to fly upward, and 6) steer with the Control Pad and break out of the dive by performing a new action.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#3",
+          "quote": "here are some guides to help you maneuver through Super \n    Dive Test #1....1) Walk or jump off the ledge. (Hint: The farther you dive, \n    the longer flight time you have.) \n    \n    \n    2) Start the dive by pressing the A Button. \n    \n    3) Use the Control Pad to steer left and right. \n    \n    4) Push the A Button and the Control Pad to fly horizontally. \n    5) Push the A Button again to fly upward. \n    \n    \n    6) Steer with the Control pad. Break out of dive by \n    performing a new action.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-3-5",
+      "type": "item",
+      "subject": "Red/Silver Star",
+      "predicate": "refills",
+      "object": "1 star",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Red/Silver Star refills the star inventory by 1.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#3",
+          "quote": "RED/SILVER STAR \n    Refill star inventory by 1",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-3-6",
+      "type": "item",
+      "subject": "Blue/Silver Star",
+      "predicate": "refills",
+      "object": "5 stars",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Blue/Silver Star refills the star inventory by 5.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#3",
+          "quote": "BLUE/SILVER STAR \n    Refill star inventory by 5",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-3-7",
+      "type": "item",
+      "subject": "Gold Star",
+      "predicate": "refills",
+      "object": "10 stars",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Gold Star refills the star inventory by 10.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#3",
+          "quote": "GOLD STAR \n    Refill star inventory by 10",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-3-8",
+      "type": "location",
+      "subject": "The Beach",
+      "predicate": "features",
+      "object": null,
+      "location": "The Beach",
+      "requires": [],
+      "achievement_ids": [
+        782
+      ],
+      "missable": false,
+      "text": "On The Beach, Zero can bounce off trees, use shovels as springboards, and release hot air balloons to reach pick-ups.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#3",
+          "quote": "On the beach, \n    Zero can bounce \n    off of trees, use \n    shovels as \n    springboards and release hot air balloons \n    to reach pick-ups.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-3-9",
+      "type": "location",
+      "subject": "The Cliffs",
+      "predicate": "features",
+      "object": null,
+      "location": "The Cliffs",
+      "requires": [],
+      "achievement_ids": [
+        783
+      ],
+      "missable": false,
+      "text": "In The Cliffs, Zero uses giant pods to soar upward, maneuvers on slippery green slime, keeps out of the shooting range of snipers, and practices dive techniques at Super Dive Tests #1-3.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#3",
+          "quote": "THE CLIFFS \n    \n    \n    Here, Zero will \n    use giant pods to \n    soar upward and \n    maneuver on slip- \n    pery green slime. Keep out of the shoot- \n    ing range of snipers and practice dive \n    techniques at the Super Dive Tests #1-3.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-3-10",
+      "type": "location",
+      "subject": "The Mountain Tunnels",
+      "predicate": "features",
+      "object": null,
+      "location": "The Mountain Tunnels",
+      "requires": [],
+      "achievement_ids": [
+        784
+      ],
+      "missable": false,
+      "text": "In The Mountain Tunnels, molten lava covers the floor of the ore-mining operation and Zero must jump from bucket to bucket without getting caught in the ore-processor.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#3",
+          "quote": "THE MOUNTAIN \n    TUNNELS \n    \n    \n    Molten lava covers \n    the floor of the ore- \n    mining operation. \n    Jump from bucket to bucket without getting \n    caught inthe ore-processor.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-3-11",
+      "type": "mechanic",
+      "subject": "Wind tunnel",
+      "predicate": "located_in",
+      "object": "The Mountain Tunnels",
+      "location": "The Mountain Tunnels",
+      "requires": [],
+      "achievement_ids": [
+        784
+      ],
+      "missable": false,
+      "text": "In the wind tunnel, grab onto stalagtites and stalagmites, breaking off what you can to use against enemies.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#3",
+          "quote": "In the wind \n    tunnel, grab onto stalagtites and \n    stalagmites, breaking off what you \n    \n    can to use against enemies..",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-3-12",
+      "type": "location",
+      "subject": "The River Rapids",
+      "predicate": "features",
+      "object": null,
+      "location": "The River Rapids",
+      "requires": [],
+      "achievement_ids": [
+        785,
+        648493
+      ],
+      "missable": false,
+      "text": "In The River Rapids, Zero rides his jetski around whirlpools and rocks, and logs set up as ramps can propel Zero and his vehicle onto spinning logs holding enemies to knock them down.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#3",
+          "quote": "THE RIVER \n    RAPIDS \n    \n    \n    Zero tames the \n    rapids with his \n    jetski, going \n    around whirlpools and rocks. Logs set up \n    as ramps can be used to propel Zero and \n    his vehicle onto spinning logs that hold \n    enemies, knocking them down.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-3-13",
+      "type": "location",
+      "subject": "The Forest",
+      "predicate": "features",
+      "object": null,
+      "location": "The Forest",
+      "requires": [],
+      "achievement_ids": [
+        786,
+        648494
+      ],
+      "missable": false,
+      "text": "In The Forest, Zero encounters chainsaw-carrying lumberjacks, can cut away bridges and landings with the nunchaku, and climbs vines and runs through tunnels cut in the trees to find Quicksliver.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#3",
+          "quote": "THE FOREST \n    Zero must maneuver the endan- \n    gered forest, covered with chain- \n    saw-carrying lumberjacks. Make \n    their job difficult by cutting away \n    bridges and landings with your \n    nunchaku. Climb vines and run \n    through tunnels cut in the trees \n    to find the vicious wolverine — \n    Quicksliver.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-3-14",
+      "type": "location",
+      "subject": "The Toxic Waste Pool",
+      "predicate": "features",
+      "object": null,
+      "location": "The Toxic Waste Pool",
+      "requires": [],
+      "achievement_ids": [
+        787,
+        648495
+      ],
+      "missable": false,
+      "text": "In The Toxic Waste Pool, there is no pulling yourself out once the toxic ooze makes contact, and Zero's only protection from the waste, barrels, and enemies is his speed boat.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#3",
+          "quote": "THE TOXIC WASTE POOL \n    \n    \n    Even more dangerous than the \n    rapids, there’s no pulling yourself \n    out once the toxic ooze makes \n    contact. The only protection Zero \n    has from the waste, barrels and \n    enemies is his speed boat.",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "manual1-3-15",
+      "type": "location",
+      "subject": "The Factory",
+      "predicate": "features",
+      "object": null,
+      "location": "The Factory",
+      "requires": [],
+      "achievement_ids": [
+        788
+      ],
+      "missable": false,
+      "text": "In The Factory, find LeSheets by avoiding giant saws and slicers, and defeat enemies in order to open door levers.",
+      "evidence": [
+        {
+          "chunk_id": "manual1#3",
+          "quote": "THE FACTORY...Find LeSheets by avoiding/giant \n    saws and slicers. Defeatyenemies in order \n    to open door levers",
+          "source_id": "manual1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual1"
+      ]
+    },
+    {
+      "id": "map-world-in-game-map-1-1",
+      "type": "map",
+      "subject": "World(In Game Map)",
+      "predicate": "has_map",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "World(In Game Map) Map by Tropicon.",
+      "evidence": [
+        {
+          "chunk_id": "map-world-in-game-map#1",
+          "quote": "Map: World(In Game Map) Map\nAuthor: Tropicon",
+          "source_id": "map-world-in-game-map",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "map-world-in-game-map"
+      ]
+    },
+    {
+      "id": "map-beach-stage1-1-1",
+      "type": "map",
+      "subject": "Beach Stage1",
+      "predicate": "has_map",
+      "object": null,
+      "location": "Beach Stage1",
+      "requires": [],
+      "achievement_ids": [
+        648484
+      ],
+      "missable": false,
+      "text": "Beach Stage1 Map by Tropicon.",
+      "evidence": [
+        {
+          "chunk_id": "map-beach-stage1#1",
+          "quote": "Map: Beach Stage1 Map\nAuthor: Tropicon",
+          "source_id": "map-beach-stage1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "map-beach-stage1"
+      ]
+    },
+    {
+      "id": "map-beach-stage2-1-1",
+      "type": "map",
+      "subject": "Beach Stage2",
+      "predicate": "has_map",
+      "object": null,
+      "location": "Beach Stage2",
+      "requires": [],
+      "achievement_ids": [
+        648485
+      ],
+      "missable": false,
+      "text": "Beach Stage2 Map by Tropicon.",
+      "evidence": [
+        {
+          "chunk_id": "map-beach-stage2#1",
+          "quote": "Map: Beach Stage2 Map\nAuthor: Tropicon",
+          "source_id": "map-beach-stage2",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "map-beach-stage2"
+      ]
+    },
+    {
+      "id": "map-cliff-stage1-1-1",
+      "type": "map",
+      "subject": "Cliff Stage1",
+      "predicate": "has_map",
+      "object": null,
+      "location": "Cliff Stage1",
+      "requires": [],
+      "achievement_ids": [
+        648486
+      ],
+      "missable": false,
+      "text": "Cliff Stage1 Map by Tropicon.",
+      "evidence": [
+        {
+          "chunk_id": "map-cliff-stage1#1",
+          "quote": "Map: Cliff Stage1 Map\nAuthor: Tropicon",
+          "source_id": "map-cliff-stage1",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "map-cliff-stage1"
+      ]
+    },
+    {
+      "id": "map-cliff-stage2-1-1",
+      "type": "map",
+      "subject": "Cliff Stage2",
+      "predicate": "has_map",
+      "object": null,
+      "location": "Cliff Stage2",
+      "requires": [],
+      "achievement_ids": [
+        648487
+      ],
+      "missable": false,
+      "text": "Cliff Stage2 Map by Tropicon.",
+      "evidence": [
+        {
+          "chunk_id": "map-cliff-stage2#1",
+          "quote": "Map: Cliff Stage2 Map\nAuthor: Tropicon",
+          "source_id": "map-cliff-stage2",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "map-cliff-stage2"
+      ]
+    },
+    {
+      "id": "ra-comments-1-1",
+      "type": "tip",
+      "subject": "Hardcore mode",
+      "predicate": "emulator_issue",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "A commenter could not get hardcore mode because the emulator unchecked the hardcore setting.",
+      "evidence": [
+        {
+          "chunk_id": "ra-comments#1",
+          "quote": "Só não consegui o hard core por quê a p**A do emulador corno desmarcou o hardcore",
+          "translation": "I just couldn't get hard core because the emulator unchecked hardcore",
+          "source_id": "ra-comments",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "ra-comments"
+      ]
+    },
+    {
+      "id": "ra-comments-1-2",
+      "type": "tip",
+      "subject": "Set",
+      "predicate": "emulator_issue",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "A commenter reports that the set worked flawlessly on MiSTer.",
+      "evidence": [
+        {
+          "chunk_id": "ra-comments#1",
+          "quote": "Excellent set, worked flawlessly on MiSTer.",
+          "source_id": "ra-comments",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "ra-comments"
+      ]
+    },
+    {
+      "id": "ra-comments-1-3",
+      "type": "tip",
+      "subject": "Tunnels and Factory",
+      "predicate": "difficulty_warning",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "A commenter says the Tunnels and Factory challenge frustrated them.",
+      "evidence": [
+        {
+          "chunk_id": "ra-comments#1",
+          "quote": "Jogo bonito, cores vivas e bem desenhadas... o desafio da Tunnels e a Factory me tiraram do sério.",
+          "translation": "Beautiful game, vivid and well-drawn colors... the challenge of Tunnels and Factory drove me crazy.",
+          "source_id": "ra-comments",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "ra-comments"
+      ]
+    },
+    {
+      "id": "ra-comments-1-4",
+      "type": "tip",
+      "subject": "Game",
+      "predicate": "difficulty_warning",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "A commenter says the game is punitive but pays off in the end.",
+      "evidence": [
+        {
+          "chunk_id": "ra-comments#1",
+          "quote": "Vou te falar, ja zerei ele 1 vez a muito tempo e vou te falar é um jogo punitivo, mas compensa no final das contas.",
+          "translation": "I'll tell you, I beat it once a long time ago and I'll tell you it's a punitive game, but it pays off in the end.",
+          "source_id": "ra-comments",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "ra-comments"
+      ]
+    },
+    {
+      "id": "ra-comments-23-1",
+      "type": "achievement",
+      "subject": "Firebug",
+      "predicate": "defeated_by",
+      "object": "turbo button",
+      "location": "Factory",
+      "requires": [],
+      "achievement_ids": [
+        648497
+      ],
+      "missable": false,
+      "text": "With the turbo button, Firebug in the Factory can be defeated in 3 second.",
+      "evidence": [
+        {
+          "chunk_id": "ra-comments#23",
+          "quote": "With the turbo button this boss can be defeated in 3 second",
+          "source_id": "ra-comments",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "ra-comments"
+      ]
+    }
+  ]
+}

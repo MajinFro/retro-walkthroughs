@@ -1,0 +1,52 @@
+[
+  {
+    "fact_id": "checklist-items-3-4",
+    "resolution": "reject",
+    "rationale": "Sega Retro describes the Mega Drive controller (A, B and C buttons); this walkthrough covers the SNES version, whose manual gives different buttons for this move."
+  },
+  {
+    "fact_id": "checklist-items-3-5",
+    "resolution": "reject",
+    "rationale": "Sega Retro describes the Mega Drive controller (A, B and C buttons); this walkthrough covers the SNES version, whose manual gives different buttons for this move."
+  },
+  {
+    "fact_id": "checklist-items-3-6",
+    "resolution": "reject",
+    "rationale": "Sega Retro describes the Mega Drive controller (A, B and C buttons); this walkthrough covers the SNES version, whose manual gives different buttons for this move."
+  },
+  {
+    "fact_id": "checklist-items-3-9",
+    "resolution": "reject",
+    "rationale": "Sega Retro describes the Mega Drive controller (A, B and C buttons); this walkthrough covers the SNES version, whose manual gives different buttons for this move."
+  },
+  {
+    "fact_id": "checklist-items-3-10",
+    "resolution": "reject",
+    "rationale": "Sega Retro describes the Mega Drive controller (A, B and C buttons); this walkthrough covers the SNES version, whose manual gives different buttons for this move."
+  },
+  {
+    "fact_id": "checklist-bosses-1-8",
+    "resolution": "reject",
+    "rationale": "The 1995 newspaper review swaps the vehicles: the SNES manual says Zero rides a jetski through the River Rapids and a speedboat through the Toxic Waste Pool."
+  },
+  {
+    "fact_id": "checklist-bosses-1-13",
+    "resolution": "reject",
+    "rationale": "The 1995 newspaper review swaps the vehicles: the SNES manual says Zero rides a jetski through the River Rapids and a speedboat through the Toxic Waste Pool."
+  },
+  {
+    "fact_id": "checklist-bosses-1-14",
+    "resolution": "reject",
+    "rationale": "The 1995 newspaper review swaps the vehicles: the SNES manual says Zero rides a jetski through the River Rapids and a speedboat through the Toxic Waste Pool."
+  },
+  {
+    "fact_id": "checklist-items-2-1",
+    "resolution": "accept",
+    "rationale": "The paper factory is the Factory world; both sources put the first LeSheets fight there, so the values agree."
+  },
+  {
+    "fact_id": "checklist-bosses-1-18",
+    "resolution": "accept",
+    "rationale": "Same location as the paper factory fact; naming variant."
+  }
+]

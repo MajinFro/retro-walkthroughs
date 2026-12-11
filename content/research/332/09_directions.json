@@ -1,0 +1,91 @@
+{
+  "generated_at": "2026-12-11T02:49:54.770Z",
+  "chapters": {
+    "1": {
+      "hash": "24fbcaad1a34",
+      "findings": []
+    },
+    "2": {
+      "hash": "6e045caed97d",
+      "findings": [
+        {
+          "line": 49,
+          "text": "1. Begin the stage and follow the map toward the first secret room .",
+          "issue": "The cited quote only names the Cliff Stage1 Map and its author, and does not state that there is a secret room or to follow the map toward a first secret room."
+        },
+        {
+          "line": 50,
+          "text": "2. At a pump-up door, jump on the bellows until the door is inflated, stand in front of it and press **Up**. If the entr",
+          "issue": "None of the cited quotes state that this is secret room 1 of 3 or that there are 3 secret rooms."
+        },
+        {
+          "line": 51,
+          "text": "3. Continue with the map and enter **secret room 2 of 3** the same way .",
+          "issue": "None of the cited quotes mention a secret room 2 of 3 or continuing with the map to a second secret room."
+        },
+        {
+          "line": 52,
+          "text": "4. Enter **secret room 3 of 3** before you finish the stage .",
+          "issue": "None of the cited quotes mention a secret room 3 of 3 or entering it before finishing the stage."
+        },
+        {
+          "line": 70,
+          "text": "1. Begin the stage and follow the map toward the first secret room .",
+          "issue": "The cited quote only names the Cliff Stage2 Map and its author, and does not state that there is a secret room or to follow the map toward a first secret room."
+        },
+        {
+          "line": 71,
+          "text": "2. Inflate the pump-up door by jumping on its bellows, stand in front of it and press **Up**, or enter the transporter i",
+          "issue": "None of the cited quotes state that this is secret room 1 of 2 or that there are 2 secret rooms."
+        },
+        {
+          "line": 72,
+          "text": "3. Enter **secret room 2 of 2** the same way before you finish the stage .",
+          "issue": "None of the cited quotes mention a secret room 2 of 2 or entering it before finishing the stage."
+        }
+      ]
+    },
+    "3": {
+      "hash": "e2c51d72d38d",
+      "findings": []
+    },
+    "4": {
+      "hash": "2c026908a82b",
+      "findings": []
+    },
+    "5": {
+      "hash": "e7e63fa10b4e",
+      "findings": []
+    },
+    "6": {
+      "hash": "74123776b9d2",
+      "findings": [
+        {
+          "line": 41,
+          "text": "2. **Watch the right side of your path for what is coming.** Anything ahead of you that counts as an obstacle is instant",
+          "issue": "The step directs the player to watch the right side of the path, whereas hcg1-3-6 only refers to obstacles ahead of you and never specifies the right side."
+        }
+      ]
+    },
+    "7": {
+      "hash": "788ecb4668bf",
+      "findings": [
+        {
+          "line": 110,
+          "text": "2. Use the flic-flac as your main attack: press L to go left or R to go right, through him .",
+          "issue": "The cited quote only describes how to perform the flic-flac move in general and does not state to use it as your main attack or to go through him."
+        }
+      ]
+    },
+    "8": {
+      "hash": "7cb8838585dc",
+      "findings": [
+        {
+          "line": 34,
+          "text": "6. **Keep glide speed:** after a long enough fall, entering the \"Superman\" pose with R or L lets you glide left or right",
+          "issue": "The step says to enter the Superman pose with R or L after a long enough fall, whereas the quotes state you must fall a great enough height while pressing R or L in the Superman pose."
+        }
+      ]
+    }
+  }
+}

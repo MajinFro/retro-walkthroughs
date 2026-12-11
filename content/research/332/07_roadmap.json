@@ -1,0 +1,558 @@
+{
+  "format": "prose",
+  "true_100_criteria": {
+    "genre": "2D Platformer",
+    "categories": [
+      {
+        "name": "Achievement Secret Rooms",
+        "description": "Every secret room the achievements count: three in Beach Stage 1, four in Beach Stage 2, three in Cliffs Stage 1, two in Cliffs Stage 2, three in Tunnels Stage 1 and three in Tunnels Stage 2. Secret rooms are entered through transporters or pump-up doors that must be inflated first.",
+        "tracked_per_chapter": true
+      },
+      {
+        "name": "Boss Challenges",
+        "description": "Every boss restriction the set asks for: the Boulder Men without nunchaku, Skreech without shurikens, Firebug without dying, Quicksilver in under 7 seconds, the Factory boss rush without a hit, Firebug in the Factory in under 10 seconds, LeSheets with bash attacks or flic-flacs only, and Ektor without a hit.",
+        "tracked_per_chapter": true
+      },
+      {
+        "name": "Stage Challenges and Score",
+        "description": "The no-death runs of the River Rapids and the Toxic Waste Pool, the Beach and Forest time trials, a 1-Up from 100 coins, the stage completion bonuses, and a final score over 300,000.",
+        "tracked_per_chapter": true
+      }
+    ],
+    "chapter_checkpoints": [
+      "secret rooms",
+      "boss challenges",
+      "stage challenges"
+    ]
+  },
+  "playthroughs": 2,
+  "playthrough_notes": "Play the whole game once from a new game, in order, without the stage select code or any other cheat code: this main run earns the seven world achievements, the secret rooms, the boss and no-death challenges, the score achievements and the ending. The score achievement (Doing It with Style) is the one marked missable, and no source says what resets the score, so keep the main run clean. The game has unlimited continues, and running out of lives restarts only the current stage. Afterwards, start a second session from a new game and enter the stage select code from the ConsoleClassix code list (Right, Up, B, Y, A during play) to run the Beach and Forest time trials, and to replay any stage whose challenge you missed in the main run: every challenge achievement says stage select is allowed. Never use the longer code that also gives unlimited HP, lives and shurikens, or the separate unlimited HP, lives or shuriken codes. No source reports achievements that lock each other out.",
+  "settings_notes": "Hardcore mode. Use the default options; the Options screen only changes the controller layout and tests music and sound effects.",
+  "fact_ids": [
+    "manual1-1-1",
+    "manual1-1-2",
+    "hcg1-3-4",
+    "cc1-2-12",
+    "cc1-2-13",
+    "cc1-2-14",
+    "cc1-2-15",
+    "cc1-2-16",
+    "manual1-1-4",
+    "manual1-2-2",
+    "checklist-bosses-1-1",
+    "checklist-items-3-1",
+    "checklist-items-3-12",
+    "checklist-items-5-1"
+  ],
+  "counter_totals": {
+    "Achievement Secret Rooms": 18
+  },
+  "missables": [
+    {
+      "achievement_id": 648503,
+      "label": "Doing It with Style: a score of over 300,000 points",
+      "deadline": "By the end of the main run, before the ending. No source says whether a continue, a game over or the stage select code resets the score, so play the main run without codes and try not to run out of lives.",
+      "chapter": 7,
+      "fact_ids": [
+        "cc1-2-3",
+        "manual1-1-3",
+        "manual1-1-2",
+        "hcg1-3-4"
+      ]
+    }
+  ],
+  "ponr": [],
+  "challenges": [
+    {
+      "achievement_id": 648488,
+      "chapter": 2,
+      "starts_at": "Boulder Men",
+      "restriction": "do not use the nunchaku (Down + B) and do not lose a life from the moment the Boulder Men fight starts until both are defeated; fight with the swoop, spin, dive, flic-flac and shurikens instead",
+      "fact_ids": [
+        "manual1-2-9",
+        "manual1-2-5",
+        "manual1-2-6",
+        "manual1-2-8",
+        "hcg1-3-5",
+        "checklist-bosses-1-3",
+        "checklist-items-3-3"
+      ]
+    },
+    {
+      "achievement_id": 648490,
+      "chapter": 3,
+      "starts_at": "Skreech",
+      "restriction": "do not throw a single shuriken (Y) and do not lose a life from the moment the Skreech fight starts until he is defeated; the nunchaku is allowed",
+      "fact_ids": [
+        "checklist-tas-2-4",
+        "manual1-2-9",
+        "manual1-3-1",
+        "checklist-bosses-1-5"
+      ]
+    },
+    {
+      "achievement_id": 648492,
+      "chapter": 3,
+      "starts_at": "Firebug",
+      "restriction": "do not lose a life from the moment the Firebug fight in Tunnels Stage 2 starts until he is defeated; arrive with full energy",
+      "fact_ids": [
+        "checklist-tas-2-5",
+        "hcg1-3-1",
+        "checklist-bosses-1-6"
+      ]
+    },
+    {
+      "achievement_id": 648493,
+      "chapter": 4,
+      "starts_at": "Rapids Stage 1",
+      "restriction": "do not lose a life from the first second of Rapids Stage 1 until the end of Rapids Stage 2; obstacles ahead of the jetski kill instantly, so slow down (Left) whenever unsure",
+      "fact_ids": [
+        "manual1-3-12",
+        "hcg1-3-6",
+        "manual1-2-4"
+      ]
+    },
+    {
+      "achievement_id": 648494,
+      "chapter": 5,
+      "starts_at": "Quicksilver",
+      "restriction": "defeat Quicksilver in under 7 seconds from the moment the fight starts: arrive with a full stock of shurikens and attack at once",
+      "fact_ids": [
+        "manual1-3-13",
+        "manual1-2-10",
+        "manual1-3-7",
+        "checklist-bosses-1-10"
+      ]
+    },
+    {
+      "achievement_id": 648495,
+      "chapter": 6,
+      "starts_at": "Toxic Waste Pool",
+      "restriction": "do not lose a life anywhere in the Toxic Waste Pool, from its first second to its end; contact with the toxic ooze cannot be undone",
+      "fact_ids": [
+        "manual1-3-14",
+        "hcg1-3-6",
+        "manual1-2-4"
+      ]
+    },
+    {
+      "achievement_id": 648496,
+      "chapter": 7,
+      "starts_at": "boss rush",
+      "restriction": "do not take a single hit from the moment the first Factory boss rush fight starts until the last boss rush fight is over; the achievement names the Boulder Men and Skreech, but no source gives the order of the fights, so stay hit-free through all of them",
+      "fact_ids": [
+        "hcg1-3-5",
+        "manual1-3-15",
+        "checklist-bosses-1-17",
+        "checklist-bosses-1-3",
+        "checklist-bosses-1-5"
+      ]
+    },
+    {
+      "achievement_id": 648497,
+      "chapter": 7,
+      "starts_at": "Firebug",
+      "restriction": "defeat Firebug in the Factory in under 10 seconds from the start of that fight; a commenter says the turbo button makes it possible in 3 seconds",
+      "fact_ids": [
+        "ra-comments-23-1",
+        "checklist-bosses-1-17",
+        "checklist-bosses-1-6"
+      ]
+    },
+    {
+      "achievement_id": 648498,
+      "chapter": 7,
+      "starts_at": "LeSheets",
+      "restriction": "from the moment the LeSheets fight starts, throw no shurikens and damage him only with bash attacks or flic-flacs (L or R)",
+      "fact_ids": [
+        "checklist-tas-2-10",
+        "manual1-2-8",
+        "manual1-3-1",
+        "checklist-bosses-1-18",
+        "checklist-items-2-1"
+      ]
+    },
+    {
+      "achievement_id": 648499,
+      "chapter": 7,
+      "starts_at": "Ektor",
+      "restriction": "do not take a single hit from the moment the Ektor fight aboard the flying ship starts until he is defeated",
+      "fact_ids": [
+        "hcg1-3-5",
+        "checklist-items-2-2"
+      ]
+    },
+    {
+      "achievement_id": 648500,
+      "chapter": 8,
+      "starts_at": "Beach Stage 1",
+      "restriction": "finish Beach Stage 1 and Beach Stage 2 within 1:35 in total; start the timed run at the first second of Beach Stage 1, skip the secret rooms and use the dive and swoop to keep your speed",
+      "fact_ids": [
+        "hcg1-2-8",
+        "hcg1-2-6",
+        "checklist-tas-1-2",
+        "cc1-2-12"
+      ]
+    },
+    {
+      "achievement_id": 648501,
+      "chapter": 8,
+      "starts_at": "Forest Stage 1",
+      "restriction": "finish Forest Stage 1 and Forest Stage 2 within 2:30 in total; start the timed run at the first second of Forest Stage 1 and skip everything optional",
+      "fact_ids": [
+        "hcg1-3-7",
+        "hcg1-2-8",
+        "checklist-tas-1-2",
+        "cc1-2-12"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "n": 1,
+      "title": "The Beach",
+      "areas": [
+        "The_Beach",
+        "Beach_Stage1",
+        "Beach_Stage2"
+      ],
+      "achievement_ids": [
+        648484,
+        648485,
+        782,
+        648502,
+        648504,
+        648505
+      ],
+      "fact_ids": [
+        "hcg1-1-1",
+        "manual1-3-8",
+        "map-beach-stage1-1-1",
+        "map-beach-stage2-1-1",
+        "manual1-2-2",
+        "cc1-2-2",
+        "cc1-2-3",
+        "cc1-2-4",
+        "cc1-2-5",
+        "manual1-1-3",
+        "manual1-1-4",
+        "manual1-2-1",
+        "manual1-3-5",
+        "manual1-3-6",
+        "manual1-3-7",
+        "hcg1-2-2",
+        "hcg1-2-3",
+        "hcg1-2-1",
+        "checklist-bosses-1-2",
+        "checklist-items-5-2",
+        "checklist-items-4-1",
+        "checklist-items-4-2",
+        "checklist-items-4-3",
+        "checklist-items-4-4",
+        "checklist-items-4-5",
+        "checklist-items-4-6",
+        "checklist-items-4-7",
+        "checklist-items-4-8",
+        "checklist-items-3-2",
+        "checklist-items-3-3",
+        "checklist-items-3-7",
+        "checklist-items-3-8",
+        "checklist-items-3-11",
+        "checklist-items-3-12",
+        "checklist-bosses-1-11",
+        "checklist-bosses-1-12"
+      ],
+      "counters": {
+        "Achievement Secret Rooms": 7
+      },
+      "notes": "Main run, new game, no codes. Call the two stages Beach Stage 1 and Beach Stage 2. Enter all three secret rooms in Beach Stage 1 and all four in Beach Stage 2 before finishing each stage; secret rooms are reached through transporters or pump-up doors that must be inflated first. No text source lists where the rooms are: point the player to the linked VGMaps maps of both stages. Collect every coin and every food item (candy, ice cream) from here on for the 100-coin 1-Up and the stage completion bonuses; no source says how the bonus is counted or which stage gives the biggest one. The Beach time trial (Flying over the Beach) is left for chapter 8 because searching for the secret rooms costs time."
+    },
+    {
+      "n": 2,
+      "title": "The Cliffs",
+      "areas": [
+        "The_Cliffs",
+        "Cliff_Stage1",
+        "Cliff_Stage2",
+        "Boulder_Men"
+      ],
+      "achievement_ids": [
+        648486,
+        648487,
+        648488,
+        783
+      ],
+      "fact_ids": [
+        "manual1-3-9",
+        "map-cliff-stage1-1-1",
+        "map-cliff-stage2-1-1",
+        "checklist-tas-2-1",
+        "checklist-tas-2-2",
+        "manual1-2-2",
+        "manual1-3-3",
+        "manual1-3-4",
+        "manual1-2-9",
+        "manual1-2-5",
+        "manual1-2-6",
+        "manual1-2-7",
+        "manual1-2-8",
+        "hcg1-2-9",
+        "hcg1-3-5",
+        "checklist-bosses-1-3",
+        "checklist-bosses-1-4",
+        "checklist-items-5-3",
+        "checklist-items-3-3",
+        "checklist-items-4-1"
+      ],
+      "counters": {
+        "Achievement Secret Rooms": 5
+      },
+      "notes": "Call the stages Cliffs Stage 1 and Cliffs Stage 2. Three secret rooms in Cliffs Stage 1 and two in Cliffs Stage 2; the VGMaps maps of both stages are the only location reference. The manual's Super Dive Tests #1-3 are here; teach the dive from the manual's Super Dive Test #1 steps. The Boulder Men fight in Cliffs Stage 2 is a challenge (Hardly Hardened): no nunchaku and no deaths, warned before the fight. The Boulder Men are a pair; a 1995 newspaper review says they dive and jump at Zero until he kills them. No source gives a fuller pattern, so give the restriction, the allowed moves and that description only."
+    },
+    {
+      "n": 3,
+      "title": "The Mountain Tunnels",
+      "areas": [
+        "The_Mountain_Tunnels",
+        "Tunnels_Stage_1",
+        "Skreech",
+        "Tunnels_Stage_2",
+        "Firebug"
+      ],
+      "achievement_ids": [
+        648489,
+        648490,
+        648491,
+        784,
+        648492
+      ],
+      "fact_ids": [
+        "manual1-3-10",
+        "manual1-3-11",
+        "checklist-tas-2-3",
+        "checklist-tas-2-4",
+        "checklist-tas-2-5",
+        "manual1-2-2",
+        "manual1-2-9",
+        "hcg1-3-3",
+        "hcg1-3-5",
+        "hcg1-3-1",
+        "checklist-bosses-1-5",
+        "checklist-bosses-1-6",
+        "checklist-bosses-1-7",
+        "checklist-items-5-4",
+        "checklist-items-4-1",
+        "checklist-items-3-12"
+      ],
+      "counters": {
+        "Achievement Secret Rooms": 6
+      },
+      "notes": "Call the stages Tunnels Stage 1 and Tunnels Stage 2. Three secret rooms in each; no map or text source shows where they are, so tell the player to check every pump-up door and transporter. Lava kills at once. Skreech (the Tunnels Stage 1 boss) is a no-shuriken, no-death challenge: a TASVideos run author says this boss is invulnerable for about a second after each hit and that the nunchaku, which does the most damage, only works on the ground. Firebug (the Tunnels Stage 2 boss), who shoots fireballs and laser beams according to a 1995 newspaper review, is a no-death challenge: the same author says he has a lot of health and the nunchaku does about three times the damage of a spin. Bosses keep the damage you dealt when you lose a life, but a lost life fails both challenges."
+    },
+    {
+      "n": 4,
+      "title": "Jetski on the River",
+      "areas": [
+        "The_River_Rapids"
+      ],
+      "achievement_ids": [
+        648493,
+        785
+      ],
+      "fact_ids": [
+        "manual1-3-12",
+        "manual1-2-4",
+        "hcg1-3-6",
+        "checklist-tas-2-6",
+        "checklist-bosses-1-9",
+        "checklist-items-5-5"
+      ],
+      "counters": {
+        "Achievement Secret Rooms": 0
+      },
+      "notes": "Call the two stages Rapids Stage 1 and Rapids Stage 2. Both auto-scroll on the jetski. Squirrels and Toads Both Ride with Style needs both stages without losing a life: warn before Rapids Stage 1 starts. Obstacles ahead are instant death, but the default speed is slow; Left slows down, Right speeds up, Up and Down move the jetski, B jumps and punches."
+    },
+    {
+      "n": 5,
+      "title": "The Forest",
+      "areas": [
+        "The_Forest",
+        "Quicksilver"
+      ],
+      "achievement_ids": [
+        648494,
+        786
+      ],
+      "fact_ids": [
+        "manual1-3-13",
+        "hcg1-3-7",
+        "manual1-2-9",
+        "manual1-2-10",
+        "manual1-3-7",
+        "hcg1-2-8",
+        "checklist-bosses-1-10",
+        "checklist-bosses-1-11",
+        "checklist-items-5-6"
+      ],
+      "counters": {
+        "Achievement Secret Rooms": 0
+      },
+      "notes": "Call the stages Forest Stage 1 and Forest Stage 2. The scenery repeats and it is easy to get turned around; the hardest dives of the game are here and almost all are mandatory. Quicksilver ends Forest Stage 2 and must fall in under 7 seconds (The Quick and the Dead): a 1995 newspaper review says only that he twists and turns around the screen, so tell the player to arrive with a full shuriken stock and attack at once, and to replay Forest Stage 2 through stage select in chapter 8 if it fails. The Forest time trial (Flying Through Trees) is in chapter 8."
+    },
+    {
+      "n": 6,
+      "title": "Speedboat Run",
+      "areas": [
+        "The_Toxic_Waste_Pool"
+      ],
+      "achievement_ids": [
+        648495,
+        787
+      ],
+      "fact_ids": [
+        "manual1-3-14",
+        "hcg1-3-6",
+        "manual1-2-4",
+        "checklist-tas-2-7",
+        "checklist-bosses-1-15",
+        "checklist-items-5-7"
+      ],
+      "counters": {
+        "Achievement Secret Rooms": 0
+      },
+      "notes": "The Toxic Waste Pool is a single speedboat stage. Some Things Aren't Worth Dying For needs it without losing a life: warn before it starts. Touching the toxic ooze cannot be undone; dodge the barrels and enemies with the same controls as the jetski."
+    },
+    {
+      "n": 7,
+      "title": "The Factory",
+      "areas": [
+        "The_Factory",
+        "Factory_Stage_1",
+        "Factory_Stage_2",
+        "Factory_Boss_Rush",
+        "Jacques_LeSheets",
+        "Ektor"
+      ],
+      "achievement_ids": [
+        648496,
+        648497,
+        648498,
+        648499,
+        788,
+        648503
+      ],
+      "fact_ids": [
+        "manual1-3-15",
+        "manual1-2-3",
+        "checklist-tas-2-8",
+        "checklist-tas-2-9",
+        "checklist-tas-2-10",
+        "ra-comments-23-1",
+        "manual1-2-8",
+        "hcg1-3-5",
+        "cc1-2-3",
+        "checklist-items-5-1",
+        "checklist-items-5-8",
+        "checklist-bosses-1-16",
+        "checklist-bosses-1-17",
+        "checklist-bosses-1-18",
+        "checklist-bosses-1-19",
+        "checklist-items-2-1",
+        "checklist-items-2-2",
+        "checklist-items-3-11",
+        "checklist-bosses-1-3",
+        "checklist-bosses-1-5",
+        "checklist-bosses-1-6"
+      ],
+      "counters": {
+        "Achievement Secret Rooms": 0
+      },
+      "notes": "The Factory has three levels (Sega Retro). Avoid the giant saws and slicers; defeat the enemies in each room to open the doors; the 1995 newspaper review adds rolling pins and falling boulders; the manual says Zero uses a jetpack here. The same review says the Factory brings back every boss Zero has already beaten except Quicksilver (the boss rush: the Boulder Men, Skreech and Firebug), then the final fight with Jacques LeSheets. After his first defeat Zero follows him onto a hot air balloon (the review) or flying ship (Sega Retro) for a rematch; aboard the ship the mastermind turns out to be Edgar Ektor, whom Zero defeats with Amy's help (Sega Retro). No source gives the order of the boss rush fights or any boss pattern beyond those lines. Four boss challenges come in this chapter, each warned before its fight: the Boulder Men and Skreech in the boss rush without a hit (Obligatory Boss Rush Stomp), so take no hit from the first boss rush fight until the last is beaten; Firebug in the boss rush in under 10 seconds (a commenter says turbo makes it a 3-second fight); LeSheets with bash attacks or flic-flacs only (Blind Rage); and Ektor aboard the flying ship without a hit (No Time to Clown Around). Finishing the game earns Amy in His Arms; check the score is over 300,000 before the ending."
+    },
+    {
+      "n": 8,
+      "title": "Stage Select Time Trials",
+      "areas": [
+        "Beach_Stage1",
+        "Beach_Stage2",
+        "The_Forest"
+      ],
+      "achievement_ids": [
+        648500,
+        648501
+      ],
+      "fact_ids": [
+        "cc1-2-12",
+        "hcg1-2-8",
+        "hcg1-2-6",
+        "checklist-tas-1-2",
+        "checklist-tas-1-4",
+        "hcg1-3-7",
+        "manual1-3-4"
+      ],
+      "counters": {
+        "Achievement Secret Rooms": 0
+      },
+      "notes": "Second session, from a new game, after the main run. Enter the stage select code (Right, Up, B, Y, A during play). Run Beach Stage 1 and Beach Stage 2 back to back within 1:35, then Forest Stage 1 and Forest Stage 2 within 2:30, skipping every secret room and pickup. Speed comes from the dive: dive down, press the dive button again to go horizontal at speed, and again to rise (the review explains this); the swoop also gives a burst of forward speed. A TASVideos run author adds that tapping L or R briefly while accelerating gives a small speed bump. Replay here any stage whose challenge achievement failed in the main run: each one says stage select is allowed."
+    }
+  ],
+  "unverifiable_achievement_ids": [],
+  "open_questions": [
+    {
+      "question": "Does the stage select code count as the 'stage select allowed' in the achievement descriptions, and does it work with hardcore mode?",
+      "guidance": "The only stage select the sources describe is the code Right, Up, B, Y, A entered during play. Use only that code, and only in the second session. Never enter the longer code or the unlimited HP, lives or shuriken codes. If the code does not work, start a new game and play to the stage instead.",
+      "chapters": [
+        8
+      ]
+    },
+    {
+      "question": "What resets the score: a continue, a game over, or the stage select code?",
+      "guidance": "No source says. Play the main run from a new game without any code and try not to run out of lives, so the score keeps growing toward 300,000.",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "question": "Where are the secret rooms in each stage?",
+      "guidance": "No text source lists them. Secret rooms are reached through transporters or pump-up doors that must be inflated first. Use the linked VGMaps maps for Beach Stages 1 and 2 and Cliffs Stages 1 and 2; in the Tunnels, check every pump-up door and transporter you pass.",
+      "chapters": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "question": "When does the clock start for the Beach and Forest time trials, and does it count the stage-end tally?",
+      "guidance": "No source says. Start moving the moment Stage 1 begins and go straight into Stage 2 without pausing.",
+      "chapters": [
+        8
+      ]
+    },
+    {
+      "question": "How is the stage completion bonus counted, and do coins carry over between stages toward the 100-coin 1-Up?",
+      "guidance": "No source says. Collect every coin and every food item (candy, ice cream) in every stage of the main run, and enter the secret rooms, which hold many items.",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "question": "In what order do the Factory boss rush fights come, and where exactly does the Ektor fight start?",
+      "guidance": "The sources say only that the Factory brings back every earlier boss except Quicksilver, and that Ektor is fought aboard the flying ship after LeSheets. Arrive at each with full energy and a full shuriken stock, take no hits from the first boss rush fight to the last, and replay the Factory through stage select in the second session if a no-hit attempt fails.",
+      "chapters": [
+        7
+      ]
+    }
+  ]
+}

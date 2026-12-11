@@ -1,0 +1,131 @@
+{
+  "beginner_friendliness": 80,
+  "issues": [
+    {
+      "id": "ISS-1",
+      "severity": "major",
+      "category": "hallucination",
+      "status": "fixed",
+      "file": "08_chapters/07.md",
+      "line": 110,
+      "description": "Blind Rage section gave an invented LeSheets tactic (flic-flac 'through him', line up on one side, flic-flac back the other way). No source describes LeSheets's pattern; replaced with the manual's flic-flac description and an explicit 'not described in any collected source' line."
+    },
+    {
+      "id": "ISS-2",
+      "severity": "major",
+      "category": "route-accuracy",
+      "status": "fixed",
+      "file": "08_chapters/02.md",
+      "line": 49,
+      "description": "Cliffs Stage 1 and 2 numbered steps ('follow the map toward the first secret room', 'this is secret room 1 of 3 / 2 of 3 / 3 of 3') implied a room order and route that no source gives (QA directions/route warnings). Rewritten as an honest search-and-count procedure citing only the door/transporter mechanics."
+    },
+    {
+      "id": "ISS-3",
+      "severity": "major",
+      "category": "route-accuracy",
+      "status": "fixed",
+      "file": "08_chapters/01.md",
+      "line": 74,
+      "description": "Beach Stage 1 and 2 had per-room tables ('Room 1 of 3 ... Unable to verify') that read as a route but contained nothing (7 QA route-mismatch warnings). Replaced with a sentence stating no text source gives the rooms' positions or order."
+    },
+    {
+      "id": "ISS-4",
+      "severity": "major",
+      "category": "accuracy",
+      "status": "fixed",
+      "file": "08_chapters/08.md",
+      "line": 79,
+      "description": "Chapter 8 said which Forest stage holds Quicksilver was unverifiable and hedged 'if Quicksilver is in your way', contradicting the achievement text (Forest Stage 2) and Chapter 5. Now states the fight is in Forest Stage 2 per the achievement description and notes the Quick and the Dead retry chance."
+    },
+    {
+      "id": "ISS-5",
+      "severity": "major",
+      "category": "accuracy",
+      "status": "fixed",
+      "file": "08_chapters/08.md",
+      "line": 4,
+      "description": "Time-trial warnings asserted 'the timed run starts at the first second of Stage 1' while the same chapter (and roadmap) say the clock start is unconfirmed. Warnings now say the start is unconfirmed and to treat Stage 1's first second as the start."
+    },
+    {
+      "id": "ISS-6",
+      "severity": "minor",
+      "category": "accuracy",
+      "status": "fixed",
+      "file": "08_chapters/08.md",
+      "line": 27,
+      "description": "'Each world has two linear stages' (hcg1) contradicts Sega Retro (Toxic Waste Pool one level, Factory three). Scoped the sentence to the Beach and Forest and added checklist-items-5-1."
+    },
+    {
+      "id": "ISS-7",
+      "severity": "minor",
+      "category": "accuracy",
+      "status": "fixed",
+      "file": "08_chapters/07.md",
+      "line": 22,
+      "description": "Chapter claims three Factory levels but covers only Stages 1 and 2 then the bosses. Added a sourced note that the TAS names only 7-1 and 7-2 (bosses counted with 7-2), so where the third level begins is not in the sources."
+    },
+    {
+      "id": "ISS-8",
+      "severity": "minor",
+      "category": "hallucination",
+      "status": "fixed",
+      "file": "08_chapters/07.md",
+      "line": 126,
+      "description": "'LeSheets escapes' is not in any source (sources only say Zero follows him onto the ship/balloon). Removed the word."
+    },
+    {
+      "id": "ISS-9",
+      "severity": "minor",
+      "category": "accuracy",
+      "status": "fixed",
+      "file": "08_chapters/00_overview.md",
+      "line": 36,
+      "description": "Overview paraphrased the manual's ambiguous 'he receives double hit points' (running star hit) as 'double damage'. Now quotes the manual wording."
+    },
+    {
+      "id": "ISS-10",
+      "severity": "minor",
+      "category": "citation",
+      "status": "fixed",
+      "file": "08_chapters/00_overview.md",
+      "line": 79,
+      "description": "Code warning (longer stage select + unlimited code, unlimited HP/lives/shuriken codes) was uncited; added cc1-2-13..16."
+    },
+    {
+      "id": "ISS-11",
+      "severity": "minor",
+      "category": "accuracy",
+      "status": "fixed",
+      "file": "08_chapters/05.md",
+      "line": 53,
+      "description": "'Quicksilver is at the end of this stage' was cited to manual1-3-13, which does not say so. Now attributes the Forest Stage 2 placement to the achievement description and limits the manual claim to what it says."
+    },
+    {
+      "id": "ISS-12",
+      "severity": "minor",
+      "category": "accuracy",
+      "status": "fixed",
+      "file": "08_chapters/03.md",
+      "line": 58,
+      "description": "Cannonball advice dropped the TAS context (the runner was hovering with a glitch when waiting for the cannonball to sink). Restated with that context; also cited the uncited Firebug 'land more often' line (checklist-tas-2-5)."
+    },
+    {
+      "id": "ISS-13",
+      "severity": "minor",
+      "category": "hallucination",
+      "status": "fixed",
+      "file": "08_chapters/06.md",
+      "line": 41,
+      "description": "'Watch the right side of your path' is not in hcg1-3-6 (QA directions warning). Changed to 'watch the water ahead of you'."
+    },
+    {
+      "id": "ISS-14",
+      "severity": "minor",
+      "category": "source-conflict",
+      "status": "open",
+      "file": "08_chapters/06.md",
+      "line": 10,
+      "description": "Vehicle assignment conflict kept as is: the manual puts the jetski on the Rapids and the speedboat on the Toxic Waste Pool; the Spokesman-Review says the reverse, and hcg1 calls the river vehicle a speedboat. Chapter 4 states the disagreement; Chapter 6 follows the manual. Not settled by any source."
+    }
+  ]
+}

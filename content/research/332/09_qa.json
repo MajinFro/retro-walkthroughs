@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-12-11T02:53:26.308Z",
+  "inputs": "d17d0e8d5f33da72",
+  "metrics": {
+    "chapters_expected": 9,
+    "chapters_present": 9,
+    "paragraphs": 337,
+    "paragraphs_cited": 337,
+    "paragraphs_plan_logic": 12,
+    "citations": 682,
+    "citations_broken": 0,
+    "route_mismatches": 0,
+    "missables": 1,
+    "missables_warned": 1,
+    "ponr": 0,
+    "ponr_warned": 0,
+    "areas": 25,
+    "areas_mentioned": 25,
+    "code_blocks": 0,
+    "code_blocks_verbatim": 0,
+    "unable_to_verify": 31,
+    "achievements_total": 29,
+    "achievements_placed_correctly": 29,
+    "achievements_supported": 29,
+    "words": 12263,
+    "chapters_with_checkpoints": 8,
+    "maps_available": 5,
+    "map_links_present": 6,
+    "sparse_areas": 0
+  },
+  "errors": [],
+  "warnings": []
+}
