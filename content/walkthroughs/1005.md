@@ -1947,9 +1947,9 @@ All 60 achievements (520 points).
 This guide was built only from these sources:
 
 - **RetroAchievements** — Lufia II: Rise of the Sinistrals — RetroAchievements community comments: [link](https://retroachievements.org/game/1005)
-- **GameFAQs** — Lufia II: Rise of the Sinistrals — Walkthrough by G_Paladin by G_Paladin: C:\Users\Kneig\OneDrive\Documents\GitHub\RetroAchievements\retro-walkthroughs\scratch\gf1.txt
-- **GameFAQs** — Lufia II: Rise of the Sinistrals — Ancient Cave Guide by Iron Knuckle by Iron Knuckle: C:\Users\Kneig\OneDrive\Documents\GitHub\RetroAchievements\retro-walkthroughs\scratch\gf2.txt
-- **GameFAQs** — Lufia II: Rise of the Sinistrals — Walkthrough by Oddbob by Oddbob: C:\Users\Kneig\OneDrive\Documents\GitHub\RetroAchievements\retro-walkthroughs\scratch\gf3.txt
+- **GameFAQs** — Lufia II: Rise of the Sinistrals — Walkthrough by G_Paladin by G_Paladin: [link](https://gamefaqs.gamespot.com/snes/588451-lufia-ii-rise-of-the-sinistrals/faqs/21868)
+- **GameFAQs** — Lufia II: Rise of the Sinistrals — Ancient Cave Guide by _Altrus_ by _Altrus_: [link](https://gamefaqs.gamespot.com/snes/588451-lufia-ii-rise-of-the-sinistrals/faqs/5546)
+- **GameFAQs** — Lufia II: Rise of the Sinistrals — Walkthrough by Oddbob by Oddbob: [link](https://gamefaqs.gamespot.com/snes/588451-lufia-ii-rise-of-the-sinistrals/faqs/8288)
 - **GameFAQs** — Lake Cave Map by snesmaster1: [link](https://gamefaqs.gamespot.com/snes/588451-lufia-ii-rise-of-the-sinistrals/map/3633-lake-cave-map)
 - **GameFAQs** — Alunze Castle Basement Map by snesmaster1: [link](https://gamefaqs.gamespot.com/snes/588451-lufia-ii-rise-of-the-sinistrals/map/3636-alunze-castle-basement-map)
 - **GameFAQs** — Alunze Northwest Cave Map by snesmaster1: [link](https://gamefaqs.gamespot.com/snes/588451-lufia-ii-rise-of-the-sinistrals/map/3635-alunze-northwest-cave-map)
