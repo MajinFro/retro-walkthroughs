@@ -1,0 +1,59 @@
+{
+  "beginner_friendliness": 91,
+  "issues": [
+    {
+      "id": "ISS-1",
+      "severity": "major",
+      "category": "accuracy",
+      "status": "fixed",
+      "file": "02_sources/sources.json",
+      "line": 86,
+      "description": "The gf1 (DEngel FAQ) source URL was a local scratchpad file path, which leaked into the walkthrough's source list. Replaced it with the GameFAQs FAQ URL recorded in _fewer_guides.txt (nes/563428-jeopardy-junior-edition/faqs/16505)."
+    },
+    {
+      "id": "ISS-2",
+      "severity": "major",
+      "category": "beginner",
+      "status": "fixed",
+      "file": "08_chapters/03.md",
+      "line": 3,
+      "description": "Chapter 3 copied the manual's wording 'all three games combined' in three places, which reads as if the player must play three separate games to be Tonight's Big Winner. Reworded to 'all three rounds' and explained that the manual calls the rounds games."
+    },
+    {
+      "id": "ISS-3",
+      "severity": "minor",
+      "category": "accuracy",
+      "status": "fixed",
+      "file": "08_chapters/02.md",
+      "line": 12,
+      "description": "The goal table and two sentences cited manual1-3-4 (correct questions add to winnings) as the source for the achievement descriptions and the single-game $25,000 advice. Replaced the mis-citations with 'Achievement description' or removed them."
+    },
+    {
+      "id": "ISS-4",
+      "severity": "minor",
+      "category": "missable",
+      "status": "fixed",
+      "file": "08_chapters/01.md",
+      "line": 57,
+      "description": "They Never Stood a Chance starts at the first clue, but no numbered step named that moment. Added it to step 1 of Answering."
+    },
+    {
+      "id": "ISS-5",
+      "severity": "minor",
+      "category": "beginner",
+      "status": "fixed",
+      "file": "08_chapters/00_overview.md",
+      "line": 49,
+      "description": "The overview pointed players to DEngel's answer-key FAQ without a link. Added the GameFAQs link."
+    },
+    {
+      "id": "ISS-6",
+      "severity": "minor",
+      "category": "conflict",
+      "status": "fixed",
+      "file": "08_chapters/02.md",
+      "line": 43,
+      "description": "Checked the open source conflict (manual: two Daily Doubles in Double Jeopardy!; DEngel: one per round). The overview, Chapter 1 and Chapter 2 all state both values with citations and give play advice that works either way. No change needed."
+    }
+  ]
+}

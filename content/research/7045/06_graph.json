@@ -1,0 +1,35 @@
+{
+  "nodes": [
+    { "id": "Game_Setup", "label": "Game Setup", "kind": "area", "fact_ids": ["manual1-2-2", "manual1-2-3", "manual1-2-4", "manual1-2-5", "manual1-2-6", "manual1-2-7", "manual1-2-8", "gf1-3-6", "gf1-3-7"] },
+    { "id": "Jeopardy_Round", "label": "Jeopardy!", "kind": "area", "fact_ids": ["manual1-2-9", "manual1-2-10", "manual1-2-11", "manual1-2-12", "manual1-3-1", "manual1-3-2", "manual1-3-3", "manual1-3-4", "manual1-3-5", "manual1-3-6"] },
+    { "id": "Daily_Double", "label": "Daily Double", "kind": "area", "fact_ids": ["manual1-3-7", "manual1-3-8", "manual1-3-9", "manual1-3-10", "gf1-3-4"] },
+    { "id": "Double_Jeopardy", "label": "Double Jeopardy!", "kind": "area", "fact_ids": ["manual1-3-11", "manual1-3-12", "manual1-3-13"] },
+    { "id": "Final_Jeopardy", "label": "Final Jeopardy!", "kind": "area", "fact_ids": ["manual1-3-14", "manual1-3-15", "manual1-4-1", "gf1-62-1"] },
+    { "id": "Big_Winner", "label": "Tonight's Big Winner", "kind": "quest", "fact_ids": ["manual1-4-2"] },
+    { "id": "Ach_653375", "label": "Not Doing the \"What Is\" Bit Here Sorry.", "kind": "achievement", "achievement_id": 653375 },
+    { "id": "Ach_653376", "label": "Free Money Seal of Disapproval", "kind": "achievement", "achievement_id": 653376 },
+    { "id": "Ach_654585", "label": "Row, Row, Row Your Boat", "kind": "achievement", "achievement_id": 654585 },
+    { "id": "Ach_654589", "label": "Totally Didn't Look Up Answers?", "kind": "achievement", "achievement_id": 654589 },
+    { "id": "Ach_654590", "label": "Double (Double Trouble) Trouble", "kind": "achievement", "achievement_id": 654590 },
+    { "id": "Ach_656562", "label": "You've Won, Now Go Play Something Else!", "kind": "achievement", "achievement_id": 656562 },
+    { "id": "Ach_656563", "label": "10 Second Difference, Oh My!", "kind": "achievement", "achievement_id": 656563 },
+    { "id": "Ach_656570", "label": "They Never Stood a Chance", "kind": "achievement", "achievement_id": 656570 }
+  ],
+  "edges": [
+    { "from": "Game_Setup", "to": "Jeopardy_Round", "kind": "leads_to", "label": "board appears", "fact_ids": ["manual1-2-9"] },
+    { "from": "Jeopardy_Round", "to": "Daily_Double", "kind": "contains", "label": "1 hidden square", "fact_ids": ["manual1-3-7", "gf1-3-4"] },
+    { "from": "Jeopardy_Round", "to": "Double_Jeopardy", "kind": "leads_to", "label": "board completed", "fact_ids": ["manual1-3-11"] },
+    { "from": "Double_Jeopardy", "to": "Daily_Double", "kind": "contains", "label": "hidden squares", "fact_ids": ["manual1-3-12", "gf1-3-4"] },
+    { "from": "Double_Jeopardy", "to": "Final_Jeopardy", "kind": "leads_to", "label": "players with winnings", "fact_ids": ["manual1-3-14"] },
+    { "from": "Final_Jeopardy", "to": "Big_Winner", "kind": "leads_to", "label": "most money", "fact_ids": ["manual1-4-2"] },
+    { "from": "Jeopardy_Round", "to": "Ach_654585", "kind": "unlocks", "label": "all 6 in one row", "fact_ids": ["ra-comments-4-1"] },
+    { "from": "Jeopardy_Round", "to": "Ach_654589", "kind": "unlocks", "label": "3 fast answers", "fact_ids": ["manual1-3-3", "manual1-2-4"] },
+    { "from": "Daily_Double", "to": "Ach_654590", "kind": "unlocks", "label": "2 different Daily Doubles", "fact_ids": ["gf1-3-4", "manual1-3-12"] },
+    { "from": "Double_Jeopardy", "to": "Ach_653375", "kind": "unlocks", "label": "$7,500", "fact_ids": ["manual1-3-4"] },
+    { "from": "Double_Jeopardy", "to": "Ach_653376", "kind": "unlocks", "label": "$25,000", "fact_ids": ["manual1-3-4", "manual1-3-12"] },
+    { "from": "Big_Winner", "to": "Ach_656562", "kind": "unlocks", "fact_ids": ["manual1-4-2"] },
+    { "from": "Big_Winner", "to": "Ach_656563", "kind": "unlocks", "label": "Skill Level 3", "fact_ids": ["manual1-2-4", "gf1-3-7"] },
+    { "from": "Big_Winner", "to": "Ach_656570", "kind": "unlocks", "label": "no wrong answers", "fact_ids": ["manual1-3-5", "gf1-3-5"] },
+    { "from": "Game_Setup", "to": "Ach_656563", "kind": "requires", "label": "Skill Level 3", "fact_ids": ["manual1-2-4"] }
+  ]
+}

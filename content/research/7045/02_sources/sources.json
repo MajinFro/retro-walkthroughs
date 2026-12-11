@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ra-comments",
+    "site": "RetroAchievements",
+    "title": "Jeopardy! Junior Edition — RetroAchievements community comments",
+    "url": "https://retroachievements.org/game/7045",
+    "kind": "ra-comments",
+    "file": "ra-comments.txt",
+    "chars": 3137,
+    "collected_at": "2026-12-11T03:09:53.428Z"
+  },
+  {
+    "id": "manual1",
+    "site": "Internet Archive",
+    "title": "Jeopardy! Junior Edition Instruction Manual (USA)",
+    "author": "GameTek",
+    "url": "https://archive.org/download/NESManuals/Jeopardy%21%20Junior%20Edition%20%28USA%29_djvu.txt",
+    "kind": "guide",
+    "file": "manual1.txt",
+    "chars": 19241,
+    "collected_at": "2026-12-11T03:11:01.377283+00:00",
+    "platform": {
+      "target": "nes",
+      "match": "same",
+      "counts": {
+        "nes": 6
+      }
+    }
+  },
+  {
+    "id": "checklist-cheats",
+    "site": "GameSpot",
+    "title": "Jeopardy! Junior Edition cheats",
+    "author": null,
+    "url": "https://www.gamespot.com/games/jeopardy-junior-edition/cheats/",
+    "kind": "guide",
+    "file": "checklist-cheats.txt",
+    "chars": 11610,
+    "collected_at": "2026-12-11T03:12:07.324033+00:00",
+    "platform": {
+      "target": "nes",
+      "match": "other",
+      "counts": {
+        "xbox": 15,
+        "ps1": 8,
+        "nes": 2
+      }
+    },
+    "use": false,
+    "decision": "user-declined"
+  },
+  {
+    "id": "wiki1",
+    "site": "Nintendo Fandom",
+    "title": "Jeopardy! Junior Edition",
+    "author": null,
+    "url": "https://nintendo.fandom.com/wiki/Jeopardy!_Junior_Edition",
+    "kind": "guide",
+    "file": "wiki1.txt",
+    "chars": 43235,
+    "collected_at": "2026-12-11T03:12:14.534070+00:00",
+    "platform": {
+      "target": "nes",
+      "match": "multi",
+      "counts": {
+        "nes": 36,
+        "wii": 18,
+        "snes": 12,
+        "gamecube": 10,
+        "gba": 9,
+        "n64": 8,
+        "gb": 6,
+        "nds": 5,
+        "gbc": 4,
+        "switch": 2
+      }
+    },
+    "use": false,
+    "decision": "user-declined"
+  },
+  {
+    "id": "gf1",
+    "site": "GameFAQs",
+    "title": "Jeopardy! Junior Edition FAQ",
+    "author": "DEngel",
+    "url": "https://gamefaqs.gamespot.com/nes/563428-jeopardy-junior-edition/faqs/16505",
+    "kind": "guide",
+    "file": "gf1.txt",
+    "chars": 156019,
+    "collected_at": "2026-12-11T03:35:38.336387+00:00",
+    "platform": {
+      "target": "nes",
+      "match": "other",
+      "counts": {
+        "saturn": 2,
+        "jaguar": 1
+      }
+    },
+    "use": true,
+    "decision": "user-approved"
+  }
+]

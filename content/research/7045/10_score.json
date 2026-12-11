@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-11T03:46:41.737Z",
+  "inputs": {
+    "qa": "23c1e9a8ae63d559",
+    "review": "9959202764070303",
+    "verified": "03d6c6997005b643",
+    "chapters": "4af5556ed5821574"
+  },
+  "scores": {
+    "source_coverage": 98,
+    "accuracy": 100,
+    "achievement_coverage": 100,
+    "missable_coverage": 100,
+    "beginner_friendliness": 91,
+    "route_completeness": 100,
+    "true_100_coverage": 100
+  },
+  "overall": 98,
+  "verdict": "ACCEPTED",
+  "blockers": []
+}

@@ -1,0 +1,102 @@
+{
+  "format": "prose",
+  "true_100_criteria": {
+    "genre": "Game Show (trivia quiz)",
+    "categories": [
+      {
+        "name": "Board Milestones",
+        "description": "Inside a single game: a full horizontal row answered correctly in one round, three fast correct answers, two different Daily Doubles answered correctly, and $7,500 then $25,000 in winnings.",
+        "tracked_per_chapter": true
+      },
+      {
+        "name": "Winning Conditions",
+        "description": "Finish a full game (Jeopardy!, Double Jeopardy! and Final Jeopardy!) as Tonight's Big Winner on Skill Level 3 against computer opponents, without one incorrect answer.",
+        "tracked_per_chapter": true
+      }
+    ],
+    "chapter_checkpoints": ["achievements"]
+  },
+  "playthroughs": 1,
+  "playthrough_notes": "Every achievement fits in one perfect game: one player, computer opponents on, Skill Level 3. A commenter calls it a really easy set and says everything can be done in one run [[ra-comments-1-1]]. The game is one board of Jeopardy!, one of Double Jeopardy! and a Final Jeopardy! clue, so the route is a single game played round by round. If you answer a question incorrectly, the no-mistakes win is gone for that game: press RESET, which starts a new game and reshuffles the categories [[manual1-4-3]], and play again. Achievements you already earned stay earned. Another commenter played on the honor system for most of the set and used an answer key near the end [[ra-comments-1-2]]; DEngel's GameFAQs FAQ lists the correct question for every clue, grouped by the fixed sets of six categories that appear together in a round [[gf1-4-1]].",
+  "settings_notes": "Hardcore Mode. The set's own rule: every achievement must be earned in single-player with computer opponents enabled (achievement 653375's description). At setup choose 1 player, Skill Level 3 (40 seconds to answer, the hardest computer players) and YES to playing against the computer [[manual1-2-3]] [[manual1-2-4]] [[manual1-2-5]] [[gf1-3-7]].",
+  "fact_ids": ["ra-comments-1-1", "ra-comments-1-2", "manual1-4-3", "gf1-4-1", "manual1-2-3", "manual1-2-4", "manual1-2-5", "gf1-3-7"],
+  "counter_totals": {},
+  "missables": [],
+  "ponr": [],
+  "challenges": [
+    {
+      "achievement_id": 656570,
+      "chapter": 3,
+      "starts_chapter": 1,
+      "starts_at": "first clue",
+      "restriction": "from the first clue of the Jeopardy! round to the end of Final Jeopardy!, never lock in an incorrect question; only buzz in when you know the answer, since a wrong reply costs the wager",
+      "fact_ids": ["manual1-3-5", "gf1-3-5"]
+    },
+    {
+      "achievement_id": 654589,
+      "chapter": 1,
+      "starts_at": "buzz in",
+      "restriction": "on three questions, answer correctly in 10 seconds or less each; buzz in at once and spell a short question quickly",
+      "fact_ids": ["manual1-3-3", "manual1-2-4", "manual1-1-6", "manual1-4-10"]
+    }
+  ],
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Game Setup and the Jeopardy! Round",
+      "areas": ["Game_Setup", "Jeopardy_Round", "Daily_Double"],
+      "achievement_ids": [654585, 654589],
+      "fact_ids": [
+        "manual1-1-1", "manual1-1-4", "manual1-1-5", "manual1-1-6", "manual1-2-1", "manual1-2-2", "manual1-2-3", "manual1-2-4", "manual1-2-5", "manual1-2-6", "manual1-2-7", "manual1-2-8",
+        "gf1-2-1", "gf1-2-2", "gf1-2-3", "gf1-2-4", "gf1-3-1", "gf1-3-2", "gf1-3-3", "gf1-3-5", "gf1-3-6", "gf1-3-7", "gf1-4-1",
+        "manual1-2-9", "manual1-2-10", "manual1-2-11", "manual1-2-12", "manual1-3-1", "manual1-3-2", "manual1-3-3", "manual1-3-4", "manual1-3-5", "manual1-3-6",
+        "manual1-3-7", "manual1-3-8", "manual1-3-9", "manual1-3-10", "gf1-3-4",
+        "manual1-4-3", "manual1-4-4", "manual1-4-5", "manual1-4-6", "manual1-4-7", "manual1-4-8", "manual1-4-9", "manual1-4-10", "manual1-4-11",
+        "ra-comments-1-1", "ra-comments-1-2", "ra-comments-4-1"
+      ],
+      "counters": {},
+      "notes": "Setup: 1 player, Skill Level 3, YES to computer opponents, enter a name and pick a character. Warn before the first clue that They Never Stood a Chance (656570) needs a game with no incorrect answer from here to Final Jeopardy!, and that a wrong reply both costs the wager and ends that attempt (press RESET for a new game). Row, Row, Row Your Boat (654585): a row is one dollar value across all six categories; a commenter says all six must be answered correctly within the same round (Jeopardy! or Double Jeopardy!), and three in one round plus three in the other does not count. DEngel suggests starting each category at the lowest (easiest) dollar value, so the $100 row is the natural target here; if a computer player takes a square of it, finish a row in Double Jeopardy! instead. Totally Didn't Look Up Answers? (654589): three correct answers in 10 seconds or less each; the timer for spelling is at the lower right of the screen. Spacing between words is optional and the cursor wraps around the letter board, both of which save time. Explain the fixed category groups and the spelling rules (plural for WHO ARE / WHAT ARE, first and last names, numbers, common word order). The Daily Double in this round counts toward Double (Double Trouble) Trouble, which is placed in chapter 2."
+    },
+    {
+      "n": 2,
+      "title": "Double Jeopardy!",
+      "areas": ["Double_Jeopardy"],
+      "achievement_ids": [654590, 653375, 653376],
+      "fact_ids": ["manual1-3-11", "manual1-3-12", "manual1-3-13", "manual1-3-4", "manual1-3-5", "manual1-3-7", "manual1-3-8", "manual1-3-9", "manual1-3-10", "gf1-3-4", "gf1-3-5", "ra-comments-4-1"],
+      "counters": {},
+      "notes": "Double Jeopardy! has new categories and doubled values ($200-$1,000); the player with the lowest Jeopardy! score starts it. Daily Doubles: the manual says two are hidden on the Double Jeopardy! board, while DEngel's FAQ says one is hidden in each of the first two rounds; give both. Either way, Double (Double Trouble) Trouble (654590) needs two different Daily Doubles answered correctly, so the one found in the Jeopardy! round counts too. With money banked, a Daily Double wager can be anything from $5 up to your current winnings; a wrong Daily Double is deducted and also breaks They Never Stood a Chance, so wager only on a clue you are sure of. Cash: Not Doing the \"What Is\" Bit Here Sorry (653375) at $7,500 and Free Money Seal of Disapproval (653376) at $25,000. The board values add up to $9,000 in Jeopardy! (six categories of $100-$500) and $18,000 in Double Jeopardy! ($200-$1,000), so $25,000 means taking almost every square, using Daily Double wagers, or both. If the second Row attempt is needed, it happens here."
+    },
+    {
+      "n": 3,
+      "title": "Final Jeopardy! and Tonight's Big Winner",
+      "areas": ["Final_Jeopardy", "Big_Winner"],
+      "achievement_ids": [656562, 656563, 656570],
+      "fact_ids": ["manual1-3-14", "manual1-3-15", "manual1-4-1", "manual1-4-2", "manual1-2-4", "gf1-3-7", "manual1-3-5", "gf1-3-5", "gf1-62-1", "gf1-63-1"],
+      "counters": {},
+      "notes": "Every player with winnings plays Final Jeopardy!: the category is shown, each player bets all, part or none of their money, then spells the question; wrong wagers are deducted. The player with the most money is the winner, which earns You've Won, Now Go Play Something Else! (656562), plus 10 Second Difference, Oh My! (656563) on Skill Level 3 and They Never Stood a Chance (656570) if no answer all game was incorrect. Bet only what keeps you in first place if you miss. DEngel's FAQ lists the Final Jeopardy! categories with their correct questions; a compact table of them is allowed here as an optional reference (honor-system players can skip it)."
+    }
+  ],
+  "unverifiable_achievement_ids": [],
+  "open_questions": [
+    {
+      "question": "Does an incorrect Final Jeopardy! answer void They Never Stood a Chance (656570)?",
+      "guidance": "No source says. Treat Final Jeopardy! as a question that must be right: if you do not know it, bet only an amount that still leaves you in first place, and expect to replay the game for 656570 if the answer is wrong.",
+      "chapters": [3]
+    },
+    {
+      "question": "Does the 10-second limit for Totally Didn't Look Up Answers? (654589) count from when the clue appears or from when you buzz in, and does the time shown include the buzz-in countdown?",
+      "guidance": "No source says. Buzz in the moment the clue appears and lock in END as fast as you can, on short questions you know; the spelling timer is in the lower right of the screen.",
+      "chapters": [1]
+    },
+    {
+      "question": "Is the $25,000 for Free Money Seal of Disapproval (653376) counted on your score during one game, or on winnings added up across games?",
+      "guidance": "No source says. Play for $25,000 on your score inside one game; if it does not unlock, keep playing more games.",
+      "chapters": [2]
+    },
+    {
+      "question": "How many Daily Doubles does Double Jeopardy! hide: two (the manual) or one (DEngel's FAQ)?",
+      "guidance": "The sources disagree. Take every Daily Double you find in both rounds and answer only when sure; any two different ones answered correctly earn 654590.",
+      "chapters": [1, 2]
+    }
+  ]
+}
