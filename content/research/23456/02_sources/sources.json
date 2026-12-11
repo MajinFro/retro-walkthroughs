@@ -1,0 +1,105 @@
+[
+  {
+    "id": "ra-comments",
+    "site": "RetroAchievements",
+    "title": "Super Caesars Palace — RetroAchievements community comments",
+    "url": "https://retroachievements.org/game/23456",
+    "kind": "ra-comments",
+    "file": "ra-comments.txt",
+    "chars": 27631,
+    "collected_at": "2026-12-11T01:56:45.634Z"
+  },
+  {
+    "id": "gf1",
+    "site": "GameFAQs",
+    "title": "FAQ",
+    "author": "KeyBlade999",
+    "url": "https://gamefaqs.gamespot.com/snes/588725-super-caesars-palace/faqs/63107",
+    "kind": "guide",
+    "file": "gf1.txt",
+    "chars": 62310,
+    "collected_at": "2026-12-11T01:58:02.879215+00:00",
+    "platform": {
+      "target": "snes",
+      "match": "same",
+      "counts": {
+        "snes": 3
+      }
+    }
+  },
+  {
+    "id": "wiki1",
+    "site": "Giant Bomb",
+    "title": "Super Caesars Palace",
+    "author": null,
+    "url": "https://giantbomb.com/wiki/Games/Super_Caesars_Palace",
+    "kind": "guide",
+    "file": "wiki1.txt",
+    "chars": 13362,
+    "collected_at": "2026-12-11T01:58:18.004089+00:00",
+    "platform": {
+      "target": "snes",
+      "match": "multi",
+      "counts": {
+        "snes": 7,
+        "genesis": 7,
+        "nes": 5,
+        "gb": 1
+      }
+    },
+    "use": false,
+    "decision": "user-declined"
+  },
+  {
+    "id": "wiki3",
+    "site": "HonestGamers",
+    "title": "Review",
+    "author": null,
+    "url": "https://www.honestgamers.com/5114/snes/super-caesars-palace/review.html",
+    "kind": "guide",
+    "file": "wiki3.txt",
+    "chars": 4811,
+    "collected_at": "2026-12-11T01:58:33.674831+00:00",
+    "platform": {
+      "target": "snes",
+      "match": "multi",
+      "counts": {
+        "snes": 4,
+        "xbox": 4
+      }
+    },
+    "use": false,
+    "decision": "user-declined"
+  },
+  {
+    "id": "map-caesars-palace",
+    "site": "VGMaps",
+    "title": "Caesars Palace Map",
+    "author": "zagato blackfist",
+    "url": "https://www.vgmaps.com/Atlas/SuperNES/SuperCaesarsPalace-CaesarsPalace.png",
+    "kind": "map",
+    "file": "map-caesars-palace.txt",
+    "chars": 220,
+    "collected_at": "2026-12-11T01:58:59.406204+00:00",
+    "image_url": "https://www.vgmaps.com/Atlas/SuperNES/SuperCaesarsPalace-CaesarsPalace.png"
+  },
+  {
+    "id": "manual1",
+    "site": "Internet Archive",
+    "title": "Super Caesars Palace Instruction Manual (USA)",
+    "author": "Virgin Games",
+    "url": "https://archive.org/download/snes-manual-archive/Super%20Caesars%20Palace%20(USA)_djvu.txt",
+    "kind": "guide",
+    "file": "manual1.txt",
+    "chars": 52322,
+    "collected_at": "2026-12-11T02:03:09.807768+00:00",
+    "platform": {
+      "target": "snes",
+      "match": "same",
+      "counts": {
+        "snes": 3,
+        "nes": 2
+      }
+    }
+  }
+]

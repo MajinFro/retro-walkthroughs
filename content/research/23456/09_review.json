@@ -1,0 +1,77 @@
+{
+  "beginner_friendliness": 88,
+  "issues": [
+    {
+      "id": "ISS-1",
+      "severity": "major",
+      "category": "navigation",
+      "status": "fixed",
+      "file": "08_chapters/07.md",
+      "line": 21,
+      "description": "Red Dog controls and the 'Playing a hand' steps never said how to bring up the chip tray (A button / drag to bottom, manual1-4-6 lists Red Dog explicitly), so a beginner could not reach their chips. Added the control row and the A step."
+    },
+    {
+      "id": "ISS-2",
+      "severity": "major",
+      "category": "accuracy",
+      "status": "fixed",
+      "file": "08_chapters/07.md",
+      "line": 83,
+      "description": "Big Dog's Gotta Eat note implied A is not a Red Dog control when contrasting the commenter's 'fast forward and hit A' tip with the manual. The manual says A brings up the chip tray; reworded to state what A, B and Y each do."
+    },
+    {
+      "id": "ISS-3",
+      "severity": "major",
+      "category": "navigation",
+      "status": "fixed",
+      "file": "08_chapters/09.md",
+      "line": 25,
+      "description": "Blackjack controls omitted the A button chip tray (manual1-4-6 lists Blackjack). Added it as the first control step."
+    },
+    {
+      "id": "ISS-4",
+      "severity": "major",
+      "category": "accuracy",
+      "status": "fixed",
+      "file": "08_chapters/08.md",
+      "line": 62,
+      "description": "Point 11 source slip: gf1's roulette table lists Even at 10 in 19 while Odd is 9 in 19, and the chapter recommended Even because of it. On a 38-position wheel (manual1-7-12) Even covers 18 numbers like Odd. Now states the guide's row is a slip and that all six even-money squares are equal."
+    },
+    {
+      "id": "ISS-5",
+      "severity": "major",
+      "category": "achievement-route",
+      "status": "fixed",
+      "file": "08_chapters/08.md",
+      "line": 122,
+      "description": "The Grass is Always Greener told the player to use 'the other trio the table offers', a bet no source describes (the manual's nine bet types have no trio), and overstated a commenter's question as a confirmed report. Rewrote the step to say the trio position is unconfirmed, avoid 0-1-2, and try other three-number positions one at a time."
+    },
+    {
+      "id": "ISS-6",
+      "severity": "minor",
+      "category": "accuracy",
+      "status": "open",
+      "file": "08_chapters/08.md",
+      "line": 44,
+      "description": "Street, Line, Dozen and even-money payouts read 'Unable to verify': the manual's payout table is OCR-garbled on those rows ('lltol', '[tol') and the verified facts conservatively omit them. Left as is rather than guessing."
+    },
+    {
+      "id": "ISS-7",
+      "severity": "minor",
+      "category": "accuracy",
+      "status": "open",
+      "file": "08_chapters/08.md",
+      "line": 13,
+      "description": "The 'up to three bets' allowance for Indecision Pay Off comes from the achievement description, but is cited to manual1-7-14 (the split payout fact)."
+    },
+    {
+      "id": "ISS-8",
+      "severity": "minor",
+      "category": "clarity",
+      "status": "open",
+      "file": "08_chapters/07.md",
+      "line": 9,
+      "description": "Chapter 7 is thin because the sources only cover Red Dog rules (17 packet facts, all cited). Table minimum and table location remain 'Unable to verify'; no source gives them. Spread-to-achievement mapping, payouts and checkpoint totals (53/78, 941/1115) checked against manual1 and gf1 and are correct."
+    }
+  ]
+}

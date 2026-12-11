@@ -1,0 +1,1605 @@
+{
+  "nodes": [
+    {
+      "id": "Caesars_Palace",
+      "label": "Caesars Palace",
+      "kind": "area",
+      "fact_ids": [
+        "map-caesars-palace-1-1"
+      ]
+    },
+    {
+      "id": "ATM",
+      "label": "ATM",
+      "kind": "area",
+      "fact_ids": [
+        "manual1-1-3",
+        "manual1-3-4",
+        "manual1-3-5",
+        "manual1-3-6",
+        "manual1-3-7",
+        "manual1-3-8"
+      ]
+    },
+    {
+      "id": "Sixty_Yard_Fight",
+      "label": "60 Yard Fight",
+      "kind": "area",
+      "fact_ids": [
+        "manual1-3-12",
+        "manual1-3-13",
+        "manual1-3-14",
+        "manual1-3-15"
+      ]
+    },
+    {
+      "id": "Match_Two",
+      "label": "Match Two",
+      "kind": "area",
+      "fact_ids": [
+        "manual1-4-1"
+      ]
+    },
+    {
+      "id": "Triple_Jacks",
+      "label": "Triple Jacks",
+      "kind": "area",
+      "fact_ids": [
+        "manual1-4-2",
+        "manual1-4-3",
+        "manual1-4-5"
+      ]
+    },
+    {
+      "id": "Video_Poker",
+      "label": "Video Poker",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-9-5",
+        "gf1-9-6",
+        "gf1-9-7",
+        "gf1-9-8",
+        "gf1-9-9",
+        "gf1-9-10"
+      ]
+    },
+    {
+      "id": "Slots",
+      "label": "Slots",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-10-1",
+        "gf1-10-2",
+        "gf1-10-3",
+        "gf1-10-4",
+        "gf1-10-5",
+        "gf1-10-6"
+      ]
+    },
+    {
+      "id": "Champions",
+      "label": "Champions",
+      "kind": "area",
+      "fact_ids": [
+        "manual1-5-9",
+        "manual1-5-10",
+        "manual1-5-11",
+        "manual1-5-12",
+        "manual1-5-13",
+        "manual1-5-14"
+      ]
+    },
+    {
+      "id": "Home_Run",
+      "label": "Home Run",
+      "kind": "area",
+      "fact_ids": [
+        "manual1-5-18",
+        "manual1-5-19"
+      ]
+    },
+    {
+      "id": "Jackpot_Jungle",
+      "label": "Jackpot Jungle",
+      "kind": "area",
+      "fact_ids": [
+        "manual1-5-1",
+        "manual1-5-2",
+        "manual1-5-3",
+        "manual1-5-4",
+        "manual1-5-5",
+        "manual1-5-6"
+      ]
+    },
+    {
+      "id": "Keno",
+      "label": "Keno",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-11-1",
+        "gf1-11-2",
+        "gf1-11-3",
+        "manual1-3-2",
+        "manual1-10-12",
+        "manual1-10-13"
+      ]
+    },
+    {
+      "id": "Horse_Racing",
+      "label": "Horse Racing",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-11-4",
+        "gf1-11-5",
+        "gf1-11-6",
+        "gf1-11-7",
+        "gf1-11-8",
+        "gf1-11-9"
+      ]
+    },
+    {
+      "id": "Red_Dog",
+      "label": "Red Dog",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-4-8",
+        "gf1-4-9",
+        "gf1-4-10",
+        "gf1-4-12",
+        "manual1-3-1",
+        "manual1-10-3"
+      ]
+    },
+    {
+      "id": "Roulette",
+      "label": "Roulette",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-8-1",
+        "gf1-8-2",
+        "gf1-8-3",
+        "gf1-8-4",
+        "gf1-8-5",
+        "gf1-8-6"
+      ]
+    },
+    {
+      "id": "Blackjack",
+      "label": "Blackjack",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-3-5",
+        "gf1-3-7",
+        "gf1-3-8",
+        "gf1-3-9",
+        "gf1-3-10",
+        "gf1-3-11"
+      ]
+    },
+    {
+      "id": "Craps",
+      "label": "Craps",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-9-1",
+        "gf1-9-2",
+        "gf1-9-3",
+        "gf1-9-4",
+        "manual1-2-12",
+        "manual1-2-13"
+      ]
+    },
+    {
+      "id": "ATM_Password",
+      "label": "ATM password save",
+      "kind": "save_point",
+      "fact_ids": [
+        "manual1-3-8",
+        "gf1-3-2"
+      ]
+    },
+    {
+      "id": "Private_Blackjack_Room",
+      "label": "Private Blackjack Room",
+      "kind": "quest",
+      "fact_ids": [
+        "manual1-13-9",
+        "ra-comments-1-2",
+        "ra-comments-1-7"
+      ]
+    },
+    {
+      "id": "Private_Craps_Room",
+      "label": "Private Craps Room",
+      "kind": "quest",
+      "fact_ids": [
+        "manual1-13-9",
+        "ra-comments-1-9",
+        "ra-comments-73-1"
+      ]
+    },
+    {
+      "id": "Bankroll_1M",
+      "label": "$1,000,000 bankroll",
+      "kind": "quest",
+      "fact_ids": [
+        "gf1-3-4",
+        "ra-comments-66-1",
+        "manual1-13-5"
+      ]
+    },
+    {
+      "id": "Ach_651142",
+      "label": "First Down",
+      "kind": "achievement",
+      "achievement_id": 651142
+    },
+    {
+      "id": "Ach_651143",
+      "label": "Touchdown",
+      "kind": "achievement",
+      "achievement_id": 651143
+    },
+    {
+      "id": "Ach_651144",
+      "label": "All Over the Map",
+      "kind": "achievement",
+      "achievement_id": 651144
+    },
+    {
+      "id": "Ach_651145",
+      "label": "Death Dot",
+      "kind": "achievement",
+      "achievement_id": 651145
+    },
+    {
+      "id": "Ach_651146",
+      "label": "Padding the Account",
+      "kind": "achievement",
+      "achievement_id": 651146
+    },
+    {
+      "id": "Ach_651147",
+      "label": "Better Lucky Than Good",
+      "kind": "achievement",
+      "achievement_id": 651147
+    },
+    {
+      "id": "Ach_651118",
+      "label": "Sackin' Up",
+      "kind": "achievement",
+      "achievement_id": 651118
+    },
+    {
+      "id": "Ach_651119",
+      "label": "Two-Way Attack",
+      "kind": "achievement",
+      "achievement_id": 651119
+    },
+    {
+      "id": "Ach_651120",
+      "label": "Three's Company",
+      "kind": "achievement",
+      "achievement_id": 651120
+    },
+    {
+      "id": "Ach_651121",
+      "label": "Straight and Narrow",
+      "kind": "achievement",
+      "achievement_id": 651121
+    },
+    {
+      "id": "Ach_651122",
+      "label": "Flushed Out",
+      "kind": "achievement",
+      "achievement_id": 651122
+    },
+    {
+      "id": "Ach_651123",
+      "label": "Tanner",
+      "kind": "achievement",
+      "achievement_id": 651123
+    },
+    {
+      "id": "Ach_651124",
+      "label": "Found 'Em All",
+      "kind": "achievement",
+      "achievement_id": 651124
+    },
+    {
+      "id": "Ach_651125",
+      "label": "Straight Killer",
+      "kind": "achievement",
+      "achievement_id": 651125
+    },
+    {
+      "id": "Ach_651126",
+      "label": "Royalty",
+      "kind": "achievement",
+      "achievement_id": 651126
+    },
+    {
+      "id": "Ach_651083",
+      "label": "Journeyman",
+      "kind": "achievement",
+      "achievement_id": 651083
+    },
+    {
+      "id": "Ach_651084",
+      "label": "Prospect",
+      "kind": "achievement",
+      "achievement_id": 651084
+    },
+    {
+      "id": "Ach_651085",
+      "label": "Championship Round",
+      "kind": "achievement",
+      "achievement_id": 651085
+    },
+    {
+      "id": "Ach_651086",
+      "label": "In the Pocket",
+      "kind": "achievement",
+      "achievement_id": 651086
+    },
+    {
+      "id": "Ach_651087",
+      "label": "Unanimous Decision",
+      "kind": "achievement",
+      "achievement_id": 651087
+    },
+    {
+      "id": "Ach_651088",
+      "label": "Blueside",
+      "kind": "achievement",
+      "achievement_id": 651088
+    },
+    {
+      "id": "Ach_651089",
+      "label": "Better Red Than Dead",
+      "kind": "achievement",
+      "achievement_id": 651089
+    },
+    {
+      "id": "Ach_651090",
+      "label": "Down For the Count",
+      "kind": "achievement",
+      "achievement_id": 651090
+    },
+    {
+      "id": "Ach_651110",
+      "label": "Base Knock",
+      "kind": "achievement",
+      "achievement_id": 651110
+    },
+    {
+      "id": "Ach_651111",
+      "label": "Keystone Hit",
+      "kind": "achievement",
+      "achievement_id": 651111
+    },
+    {
+      "id": "Ach_651112",
+      "label": "Three-Bagger",
+      "kind": "achievement",
+      "achievement_id": 651112
+    },
+    {
+      "id": "Ach_651113",
+      "label": "Went Yard",
+      "kind": "achievement",
+      "achievement_id": 651113
+    },
+    {
+      "id": "Ach_651114",
+      "label": "Batter Up",
+      "kind": "achievement",
+      "achievement_id": 651114
+    },
+    {
+      "id": "Ach_651115",
+      "label": "Stand Up Double",
+      "kind": "achievement",
+      "achievement_id": 651115
+    },
+    {
+      "id": "Ach_651116",
+      "label": "Triple Play",
+      "kind": "achievement",
+      "achievement_id": 651116
+    },
+    {
+      "id": "Ach_651117",
+      "label": "Seventh Inning Stretch",
+      "kind": "achievement",
+      "achievement_id": 651117
+    },
+    {
+      "id": "Ach_651136",
+      "label": "With a Cherry on Top",
+      "kind": "achievement",
+      "achievement_id": 651136
+    },
+    {
+      "id": "Ach_651137",
+      "label": "Barred Up",
+      "kind": "achievement",
+      "achievement_id": 651137
+    },
+    {
+      "id": "Ach_651138",
+      "label": "Double Up to Catch Up",
+      "kind": "achievement",
+      "achievement_id": 651138
+    },
+    {
+      "id": "Ach_651139",
+      "label": "Tree Top Triple",
+      "kind": "achievement",
+      "achievement_id": 651139
+    },
+    {
+      "id": "Ach_651140",
+      "label": "Seven Up",
+      "kind": "achievement",
+      "achievement_id": 651140
+    },
+    {
+      "id": "Ach_651141",
+      "label": "King of the Jungle",
+      "kind": "achievement",
+      "achievement_id": 651141
+    },
+    {
+      "id": "Ach_651150",
+      "label": "Plebian of Video Poker",
+      "kind": "achievement",
+      "achievement_id": 651150
+    },
+    {
+      "id": "Ach_651151",
+      "label": "Centurion of the Strip",
+      "kind": "achievement",
+      "achievement_id": 651151
+    },
+    {
+      "id": "Ach_651152",
+      "label": "Senator of Slots",
+      "kind": "achievement",
+      "achievement_id": 651152
+    },
+    {
+      "id": "Ach_651153",
+      "label": "Consul of Craps",
+      "kind": "achievement",
+      "achievement_id": 651153
+    },
+    {
+      "id": "Ach_651154",
+      "label": "Hail Caesar",
+      "kind": "achievement",
+      "achievement_id": 651154
+    },
+    {
+      "id": "Ach_651098",
+      "label": "Beginner's Luck",
+      "kind": "achievement",
+      "achievement_id": 651098
+    },
+    {
+      "id": "Ach_651099",
+      "label": "Triple Charm",
+      "kind": "achievement",
+      "achievement_id": 651099
+    },
+    {
+      "id": "Ach_651100",
+      "label": "Lucky Four",
+      "kind": "achievement",
+      "achievement_id": 651100
+    },
+    {
+      "id": "Ach_651101",
+      "label": "High Five",
+      "kind": "achievement",
+      "achievement_id": 651101
+    },
+    {
+      "id": "Ach_651096",
+      "label": "Winner, Winner, Chicken Dinner",
+      "kind": "achievement",
+      "achievement_id": 651096
+    },
+    {
+      "id": "Ach_651097",
+      "label": "Parlay All Day",
+      "kind": "achievement",
+      "achievement_id": 651097
+    },
+    {
+      "id": "Ach_651091",
+      "label": "Split the Difference",
+      "kind": "achievement",
+      "achievement_id": 651091
+    },
+    {
+      "id": "Ach_651092",
+      "label": "Triple Threat",
+      "kind": "achievement",
+      "achievement_id": 651092
+    },
+    {
+      "id": "Ach_651093",
+      "label": "Double Trouble",
+      "kind": "achievement",
+      "achievement_id": 651093
+    },
+    {
+      "id": "Ach_651094",
+      "label": "Lucky Dog",
+      "kind": "achievement",
+      "achievement_id": 651094
+    },
+    {
+      "id": "Ach_651095",
+      "label": "Big Dog's Gotta Eat",
+      "kind": "achievement",
+      "achievement_id": 651095
+    },
+    {
+      "id": "Ach_651127",
+      "label": "Death By a Thousand Cuts",
+      "kind": "achievement",
+      "achievement_id": 651127
+    },
+    {
+      "id": "Ach_651128",
+      "label": "Green Means Go",
+      "kind": "achievement",
+      "achievement_id": 651128
+    },
+    {
+      "id": "Ach_651129",
+      "label": "Indecision Pay Off",
+      "kind": "achievement",
+      "achievement_id": 651129
+    },
+    {
+      "id": "Ach_651130",
+      "label": "Down on the Corner",
+      "kind": "achievement",
+      "achievement_id": 651130
+    },
+    {
+      "id": "Ach_651131",
+      "label": "Street Walker",
+      "kind": "achievement",
+      "achievement_id": 651131
+    },
+    {
+      "id": "Ach_651132",
+      "label": "Down and Back",
+      "kind": "achievement",
+      "achievement_id": 651132
+    },
+    {
+      "id": "Ach_651133",
+      "label": "Dirty Dozen",
+      "kind": "achievement",
+      "achievement_id": 651133
+    },
+    {
+      "id": "Ach_651134",
+      "label": "The Grass is Always Greener",
+      "kind": "achievement",
+      "achievement_id": 651134
+    },
+    {
+      "id": "Ach_651135",
+      "label": "Top Five",
+      "kind": "achievement",
+      "achievement_id": 651135
+    },
+    {
+      "id": "Ach_651077",
+      "label": "That's the Name of the Game",
+      "kind": "achievement",
+      "achievement_id": 651077
+    },
+    {
+      "id": "Ach_651078",
+      "label": "Better Safe Than Sorry",
+      "kind": "achievement",
+      "achievement_id": 651078
+    },
+    {
+      "id": "Ach_651079",
+      "label": "Doubled Down",
+      "kind": "achievement",
+      "achievement_id": 651079
+    },
+    {
+      "id": "Ach_651080",
+      "label": "Wherefore Art Thou, Monte?",
+      "kind": "achievement",
+      "achievement_id": 651080
+    },
+    {
+      "id": "Ach_651081",
+      "label": "Splitting Hairs",
+      "kind": "achievement",
+      "achievement_id": 651081
+    },
+    {
+      "id": "Ach_651082",
+      "label": "Never Tell Me the Odds",
+      "kind": "achievement",
+      "achievement_id": 651082
+    },
+    {
+      "id": "Ach_651149",
+      "label": "Hit Me",
+      "kind": "achievement",
+      "achievement_id": 651149
+    },
+    {
+      "id": "Ach_651102",
+      "label": "A Natural",
+      "kind": "achievement",
+      "achievement_id": 651102
+    },
+    {
+      "id": "Ach_651103",
+      "label": "Preying on the Weak",
+      "kind": "achievement",
+      "achievement_id": 651103
+    },
+    {
+      "id": "Ach_651104",
+      "label": "Come Again",
+      "kind": "achievement",
+      "achievement_id": 651104
+    },
+    {
+      "id": "Ach_651105",
+      "label": "Field of Dreams",
+      "kind": "achievement",
+      "achievement_id": 651105
+    },
+    {
+      "id": "Ach_651106",
+      "label": "Like Them Odds",
+      "kind": "achievement",
+      "achievement_id": 651106
+    },
+    {
+      "id": "Ach_651107",
+      "label": "Buyer's Market",
+      "kind": "achievement",
+      "achievement_id": 651107
+    },
+    {
+      "id": "Ach_651108",
+      "label": "There's the Easy Way And There's This",
+      "kind": "achievement",
+      "achievement_id": 651108
+    },
+    {
+      "id": "Ach_651109",
+      "label": "Here's Looking at You",
+      "kind": "achievement",
+      "achievement_id": 651109
+    },
+    {
+      "id": "Ach_651148",
+      "label": "No Crapping Out",
+      "kind": "achievement",
+      "achievement_id": 651148
+    }
+  ],
+  "edges": [
+    {
+      "from": "Caesars_Palace",
+      "to": "ATM",
+      "kind": "contains",
+      "fact_ids": [
+        "manual1-1-3"
+      ]
+    },
+    {
+      "from": "ATM",
+      "to": "ATM_Password",
+      "kind": "contains",
+      "fact_ids": [
+        "manual1-3-8"
+      ]
+    },
+    {
+      "from": "ATM",
+      "to": "Sixty_Yard_Fight",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-11-12"
+      ]
+    },
+    {
+      "from": "ATM",
+      "to": "Match_Two",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-11-12"
+      ]
+    },
+    {
+      "from": "ATM",
+      "to": "Triple_Jacks",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-11-12"
+      ]
+    },
+    {
+      "from": "Caesars_Palace",
+      "to": "Video_Poker",
+      "kind": "contains",
+      "fact_ids": [
+        "manual1-1-1",
+        "map-caesars-palace-1-1"
+      ]
+    },
+    {
+      "from": "Caesars_Palace",
+      "to": "Slots",
+      "kind": "contains",
+      "fact_ids": [
+        "manual1-1-1",
+        "map-caesars-palace-1-1"
+      ]
+    },
+    {
+      "from": "Caesars_Palace",
+      "to": "Keno",
+      "kind": "contains",
+      "fact_ids": [
+        "manual1-1-1",
+        "map-caesars-palace-1-1"
+      ]
+    },
+    {
+      "from": "Caesars_Palace",
+      "to": "Horse_Racing",
+      "kind": "contains",
+      "fact_ids": [
+        "manual1-1-1",
+        "map-caesars-palace-1-1"
+      ]
+    },
+    {
+      "from": "Caesars_Palace",
+      "to": "Red_Dog",
+      "kind": "contains",
+      "fact_ids": [
+        "manual1-1-1",
+        "map-caesars-palace-1-1"
+      ]
+    },
+    {
+      "from": "Caesars_Palace",
+      "to": "Roulette",
+      "kind": "contains",
+      "fact_ids": [
+        "manual1-1-1",
+        "map-caesars-palace-1-1"
+      ]
+    },
+    {
+      "from": "Caesars_Palace",
+      "to": "Blackjack",
+      "kind": "contains",
+      "fact_ids": [
+        "manual1-1-1",
+        "map-caesars-palace-1-1"
+      ]
+    },
+    {
+      "from": "Caesars_Palace",
+      "to": "Craps",
+      "kind": "contains",
+      "fact_ids": [
+        "manual1-1-1",
+        "map-caesars-palace-1-1"
+      ]
+    },
+    {
+      "from": "Slots",
+      "to": "Champions",
+      "kind": "contains",
+      "fact_ids": [
+        "manual1-4-11"
+      ]
+    },
+    {
+      "from": "Slots",
+      "to": "Home_Run",
+      "kind": "contains",
+      "fact_ids": [
+        "manual1-4-11"
+      ]
+    },
+    {
+      "from": "Slots",
+      "to": "Jackpot_Jungle",
+      "kind": "contains",
+      "fact_ids": [
+        "manual1-4-11"
+      ]
+    },
+    {
+      "from": "Jackpot_Jungle",
+      "to": "Bankroll_1M",
+      "kind": "leads_to",
+      "label": "build the bankroll",
+      "fact_ids": [
+        "ra-comments-66-1"
+      ]
+    },
+    {
+      "from": "Bankroll_1M",
+      "to": "Private_Blackjack_Room",
+      "kind": "leads_to",
+      "label": "money to wager",
+      "fact_ids": [
+        "manual1-13-5",
+        "ra-comments-1-5"
+      ]
+    },
+    {
+      "from": "Blackjack",
+      "to": "Private_Blackjack_Room",
+      "kind": "leads_to",
+      "label": "play until recognized as a high roller",
+      "fact_ids": [
+        "manual1-13-9",
+        "ra-comments-1-2"
+      ]
+    },
+    {
+      "from": "Craps",
+      "to": "Private_Craps_Room",
+      "kind": "leads_to",
+      "label": "play until recognized as a high roller",
+      "fact_ids": [
+        "manual1-13-9",
+        "ra-comments-73-1"
+      ]
+    },
+    {
+      "from": "Bankroll_1M",
+      "to": "Private_Craps_Room",
+      "kind": "leads_to",
+      "label": "money to wager",
+      "fact_ids": [
+        "manual1-13-5",
+        "ra-comments-1-9"
+      ]
+    },
+    {
+      "from": "ATM",
+      "to": "Ach_651142",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-11-13"
+      ]
+    },
+    {
+      "from": "ATM",
+      "to": "Ach_651143",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-11-13"
+      ]
+    },
+    {
+      "from": "ATM",
+      "to": "Ach_651144",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-11-14"
+      ]
+    },
+    {
+      "from": "ATM",
+      "to": "Ach_651145",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-11-14"
+      ]
+    },
+    {
+      "from": "ATM",
+      "to": "Ach_651146",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-11-15",
+        "manual1-4-3"
+      ]
+    },
+    {
+      "from": "ATM",
+      "to": "Ach_651147",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-11-15",
+        "manual1-4-3"
+      ]
+    },
+    {
+      "from": "Video_Poker",
+      "to": "Ach_651118",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-9-7",
+        "manual1-7-2"
+      ]
+    },
+    {
+      "from": "Video_Poker",
+      "to": "Ach_651119",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-9-8",
+        "manual1-7-3"
+      ]
+    },
+    {
+      "from": "Video_Poker",
+      "to": "Ach_651120",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-9-9",
+        "manual1-7-4"
+      ]
+    },
+    {
+      "from": "Video_Poker",
+      "to": "Ach_651121",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-9-10",
+        "manual1-7-5"
+      ]
+    },
+    {
+      "from": "Video_Poker",
+      "to": "Ach_651122",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-9-11",
+        "manual1-7-6"
+      ]
+    },
+    {
+      "from": "Video_Poker",
+      "to": "Ach_651123",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-9-12",
+        "manual1-7-7"
+      ]
+    },
+    {
+      "from": "Video_Poker",
+      "to": "Ach_651124",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-9-13",
+        "manual1-7-8"
+      ]
+    },
+    {
+      "from": "Video_Poker",
+      "to": "Ach_651125",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-9-14",
+        "manual1-7-9",
+        "ra-comments-50-1"
+      ]
+    },
+    {
+      "from": "Video_Poker",
+      "to": "Ach_651126",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-9-15",
+        "manual1-7-10",
+        "ra-comments-1-11",
+        "ra-comments-1-12"
+      ]
+    },
+    {
+      "from": "Slots",
+      "to": "Ach_651083",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-10-10",
+        "manual1-5-10"
+      ]
+    },
+    {
+      "from": "Slots",
+      "to": "Ach_651084",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-10-10",
+        "manual1-5-10"
+      ]
+    },
+    {
+      "from": "Slots",
+      "to": "Ach_651085",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-10-10",
+        "manual1-5-10"
+      ]
+    },
+    {
+      "from": "Slots",
+      "to": "Ach_651086",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-10-8",
+        "manual1-5-12"
+      ]
+    },
+    {
+      "from": "Slots",
+      "to": "Ach_651087",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-10-7",
+        "manual1-5-11"
+      ]
+    },
+    {
+      "from": "Slots",
+      "to": "Ach_651088",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-10-6",
+        "manual1-5-17"
+      ]
+    },
+    {
+      "from": "Slots",
+      "to": "Ach_651089",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-10-5",
+        "manual1-5-16"
+      ]
+    },
+    {
+      "from": "Slots",
+      "to": "Ach_651090",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-10-4",
+        "manual1-5-15"
+      ]
+    },
+    {
+      "from": "Home_Run",
+      "to": "Ach_651110",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-5-18",
+        "ra-comments-36-5"
+      ]
+    },
+    {
+      "from": "Home_Run",
+      "to": "Ach_651111",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-5-18",
+        "ra-comments-36-1",
+        "ra-comments-36-3",
+        "ra-comments-36-4"
+      ]
+    },
+    {
+      "from": "Slots",
+      "to": "Ach_651112",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-10-11",
+        "manual1-5-18"
+      ]
+    },
+    {
+      "from": "Slots",
+      "to": "Ach_651113",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-10-11",
+        "manual1-5-18"
+      ]
+    },
+    {
+      "from": "Slots",
+      "to": "Ach_651114",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-10-14"
+      ]
+    },
+    {
+      "from": "Slots",
+      "to": "Ach_651115",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-10-13"
+      ]
+    },
+    {
+      "from": "Slots",
+      "to": "Ach_651116",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-10-12",
+        "manual1-5-19"
+      ]
+    },
+    {
+      "from": "Slots",
+      "to": "Ach_651117",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-10-11",
+        "manual1-5-19"
+      ]
+    },
+    {
+      "from": "Jackpot_Jungle",
+      "to": "Ach_651136",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-5-7",
+        "ra-comments-1-16"
+      ]
+    },
+    {
+      "from": "Jackpot_Jungle",
+      "to": "Ach_651137",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-5-6",
+        "ra-comments-1-16"
+      ]
+    },
+    {
+      "from": "Jackpot_Jungle",
+      "to": "Ach_651138",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-5-5",
+        "ra-comments-1-16"
+      ]
+    },
+    {
+      "from": "Jackpot_Jungle",
+      "to": "Ach_651139",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-5-4",
+        "ra-comments-1-16"
+      ]
+    },
+    {
+      "from": "Jackpot_Jungle",
+      "to": "Ach_651140",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-5-3",
+        "ra-comments-1-16"
+      ]
+    },
+    {
+      "from": "Jackpot_Jungle",
+      "to": "Ach_651141",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-5-2",
+        "ra-comments-1-16",
+        "ra-comments-66-1"
+      ]
+    },
+    {
+      "from": "Bankroll_1M",
+      "to": "Ach_651150",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-3-4",
+        "manual1-3-10",
+        "manual1-13-4",
+        "manual1-13-5"
+      ]
+    },
+    {
+      "from": "Bankroll_1M",
+      "to": "Ach_651151",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-3-4",
+        "manual1-3-10",
+        "manual1-13-4",
+        "manual1-13-5"
+      ]
+    },
+    {
+      "from": "Bankroll_1M",
+      "to": "Ach_651152",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-3-4",
+        "manual1-3-10",
+        "manual1-13-4",
+        "manual1-13-5"
+      ]
+    },
+    {
+      "from": "Bankroll_1M",
+      "to": "Ach_651153",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-3-4",
+        "manual1-3-10",
+        "manual1-13-4",
+        "manual1-13-5"
+      ]
+    },
+    {
+      "from": "Bankroll_1M",
+      "to": "Ach_651154",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-3-4",
+        "manual1-3-10",
+        "manual1-13-4",
+        "manual1-13-5"
+      ]
+    },
+    {
+      "from": "Keno",
+      "to": "Ach_651098",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-1-14"
+      ]
+    },
+    {
+      "from": "Keno",
+      "to": "Ach_651099",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-1-14"
+      ]
+    },
+    {
+      "from": "Keno",
+      "to": "Ach_651100",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-1-14"
+      ]
+    },
+    {
+      "from": "Keno",
+      "to": "Ach_651101",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-1-14",
+        "ra-comments-26-1",
+        "ra-comments-26-2"
+      ]
+    },
+    {
+      "from": "Horse_Racing",
+      "to": "Ach_651096",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-11-4",
+        "manual1-12-2",
+        "ra-comments-21-1",
+        "ra-comments-21-2"
+      ]
+    },
+    {
+      "from": "Horse_Racing",
+      "to": "Ach_651097",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-11-6",
+        "manual1-12-4",
+        "manual1-12-5",
+        "ra-comments-22-1"
+      ]
+    },
+    {
+      "from": "Red_Dog",
+      "to": "Ach_651091",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-4-8",
+        "gf1-4-10",
+        "manual1-10-6"
+      ]
+    },
+    {
+      "from": "Red_Dog",
+      "to": "Ach_651092",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-4-8",
+        "gf1-4-10",
+        "manual1-10-6"
+      ]
+    },
+    {
+      "from": "Red_Dog",
+      "to": "Ach_651093",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-4-8",
+        "gf1-4-10",
+        "manual1-10-6"
+      ]
+    },
+    {
+      "from": "Red_Dog",
+      "to": "Ach_651094",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-4-8",
+        "gf1-4-10",
+        "manual1-10-5"
+      ]
+    },
+    {
+      "from": "Red_Dog",
+      "to": "Ach_651095",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-10-7",
+        "ra-comments-20-1"
+      ]
+    },
+    {
+      "from": "Roulette",
+      "to": "Ach_651127",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-8-6",
+        "gf1-8-7",
+        "gf1-8-8",
+        "gf1-8-9"
+      ]
+    },
+    {
+      "from": "Roulette",
+      "to": "Ach_651128",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-8-3",
+        "manual1-7-13"
+      ]
+    },
+    {
+      "from": "Roulette",
+      "to": "Ach_651129",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-7-14"
+      ]
+    },
+    {
+      "from": "Roulette",
+      "to": "Ach_651130",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-7-16"
+      ]
+    },
+    {
+      "from": "Roulette",
+      "to": "Ach_651131",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-7-15"
+      ]
+    },
+    {
+      "from": "Roulette",
+      "to": "Ach_651132",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-7-18"
+      ]
+    },
+    {
+      "from": "Roulette",
+      "to": "Ach_651133",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-8-5",
+        "manual1-7-19",
+        "manual1-7-20"
+      ]
+    },
+    {
+      "from": "Roulette",
+      "to": "Ach_651134",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-59-1"
+      ]
+    },
+    {
+      "from": "Roulette",
+      "to": "Ach_651135",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-7-17"
+      ]
+    },
+    {
+      "from": "Blackjack",
+      "to": "Ach_651077",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-3-10",
+        "manual1-5-24"
+      ]
+    },
+    {
+      "from": "Blackjack",
+      "to": "Ach_651078",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-4-3",
+        "manual1-6-6"
+      ]
+    },
+    {
+      "from": "Blackjack",
+      "to": "Ach_651079",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-4-1",
+        "manual1-6-5"
+      ]
+    },
+    {
+      "from": "Blackjack",
+      "to": "Ach_651080",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-3-11",
+        "gf1-3-12",
+        "manual1-5-22"
+      ]
+    },
+    {
+      "from": "Blackjack",
+      "to": "Ach_651081",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-4-2",
+        "manual1-6-4"
+      ]
+    },
+    {
+      "from": "Blackjack",
+      "to": "Ach_651082",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-3-7",
+        "gf1-3-8",
+        "gf1-3-12",
+        "gf1-4-4"
+      ]
+    },
+    {
+      "from": "Private_Blackjack_Room",
+      "to": "Ach_651149",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-13-9",
+        "ra-comments-1-1",
+        "ra-comments-1-2",
+        "ra-comments-1-3"
+      ]
+    },
+    {
+      "from": "Craps",
+      "to": "Ach_651102",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-8-7",
+        "manual1-9-2"
+      ]
+    },
+    {
+      "from": "Craps",
+      "to": "Ach_651103",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-9-4"
+      ]
+    },
+    {
+      "from": "Craps",
+      "to": "Ach_651104",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-9-8"
+      ]
+    },
+    {
+      "from": "Craps",
+      "to": "Ach_651105",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-9-1"
+      ]
+    },
+    {
+      "from": "Craps",
+      "to": "Ach_651106",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-9-10",
+        "manual1-10-1",
+        "ra-comments-31-2",
+        "ra-comments-31-3"
+      ]
+    },
+    {
+      "from": "Craps",
+      "to": "Ach_651107",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-8-10"
+      ]
+    },
+    {
+      "from": "Craps",
+      "to": "Ach_651108",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-9-5"
+      ]
+    },
+    {
+      "from": "Craps",
+      "to": "Ach_651109",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-9-6"
+      ]
+    },
+    {
+      "from": "Private_Craps_Room",
+      "to": "Ach_651148",
+      "kind": "unlocks",
+      "fact_ids": [
+        "manual1-13-9",
+        "ra-comments-1-1",
+        "ra-comments-1-3",
+        "ra-comments-1-4"
+      ]
+    }
+  ]
+}

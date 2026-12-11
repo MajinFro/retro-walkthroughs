@@ -1,0 +1,600 @@
+{
+  "format": "prose",
+  "true_100_criteria": {
+    "genre": "Casino / gambling simulation",
+    "categories": [
+      {
+        "name": "Every Casino Game",
+        "description": "Every game in the casino played to its listed payouts: the three ATM scratch-offs, video poker, the Champions, Home Run and Jackpot Jungle slot machines, Keno, video horse racing, Red Dog, roulette, blackjack and craps.",
+        "tracked_per_chapter": false
+      },
+      {
+        "name": "High-Roller Rooms",
+        "description": "Admission to both private rooms: the high-roller blackjack room and the high-roller craps room.",
+        "tracked_per_chapter": true
+      },
+      {
+        "name": "Bankroll",
+        "description": "An account balance of $1,000,000.",
+        "tracked_per_chapter": false
+      }
+    ],
+    "chapter_checkpoints": [
+      "high-roller rooms"
+    ]
+  },
+  "playthroughs": 1,
+  "playthrough_notes": "One account earns all 78 achievements; none is missable and none locks out another. The game saves only through passwords: get a new one from any ATM with PASSWORD/EXIT before every risky bet, and reload your own password if a bad run empties your account. The chapters go from cheap games to expensive ones: the scratch-offs, video poker and slots first, then Jackpot Jungle to build a bankroll of $1,000,000, the low-stakes table games, and finally blackjack and craps, whose private rooms need you to wager hundreds of thousands of dollars. Commenters say the royal flush and the rarest slot payouts are the longest grinds, so keep playing those machines between other chapters.",
+  "settings_notes": "Hardcore Mode: no save states. Commenters used the emulator's fast-forward to speed up the long grinds. The SNES Mouse works too, but this guide gives controller buttons.",
+  "fact_ids": [
+    "gf1-3-2",
+    "gf1-3-4",
+    "manual1-3-8",
+    "manual1-13-4",
+    "manual1-13-7",
+    "ra-comments-1-15",
+    "ra-comments-20-1"
+  ],
+  "counter_totals": {
+    "High-Roller Rooms": 2
+  },
+  "missables": [],
+  "ponr": [],
+  "challenges": [],
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Opening an Account: The ATM and the Scratch-Offs",
+      "areas": [
+        "Caesars_Palace",
+        "ATM",
+        "Sixty_Yard_Fight",
+        "Match_Two",
+        "Triple_Jacks"
+      ],
+      "achievement_ids": [
+        651142,
+        651143,
+        651144,
+        651145,
+        651146,
+        651147
+      ],
+      "fact_ids": [
+        "map-caesars-palace-1-1",
+        "manual1-1-3",
+        "manual1-3-4",
+        "manual1-3-5",
+        "manual1-3-6",
+        "manual1-3-7",
+        "manual1-3-8",
+        "manual1-3-9",
+        "manual1-3-10",
+        "manual1-3-11",
+        "gf1-11-11",
+        "gf1-11-12",
+        "gf1-11-13",
+        "gf1-11-14",
+        "gf1-11-15",
+        "gf1-11-16",
+        "manual1-3-12",
+        "manual1-3-13",
+        "manual1-3-14",
+        "manual1-3-15",
+        "manual1-4-1",
+        "manual1-4-2",
+        "manual1-4-3",
+        "manual1-4-5",
+        "gf1-3-1",
+        "gf1-3-2",
+        "gf1-3-3",
+        "gf1-3-4",
+        "manual1-1-1",
+        "manual1-1-2",
+        "manual1-1-4",
+        "manual1-1-5",
+        "manual1-1-6",
+        "manual1-13-4",
+        "manual1-13-7"
+      ],
+      "counters": {
+        "High-Roller Rooms": 0
+      },
+      "notes": "A new account starts with $2,000. Write down the password the ATM gives you, and get a fresh one from any ATM (PASSWORD/EXIT) before every risky bet for the rest of the guide. Each scratch-off card costs $100. 60-Yard Fight: First Down needs the $100 yard line, Touchdown a $1,500 win; each higher row pays more but holds more bombs, so collect with Select once you have the prize you need. Match Two: All Over the Map needs one of each prize uncovered without completing a match; Death Dot needs a $2,500 match. Triple Jacks: Padding the Account needs $250 or more; Better Lucky Than Good needs three Jacks."
+    },
+    {
+      "n": 2,
+      "title": "Video Poker",
+      "areas": [
+        "Video_Poker"
+      ],
+      "achievement_ids": [
+        651118,
+        651119,
+        651120,
+        651121,
+        651122,
+        651123,
+        651124,
+        651125,
+        651126
+      ],
+      "fact_ids": [
+        "gf1-9-5",
+        "gf1-9-6",
+        "gf1-9-7",
+        "gf1-9-8",
+        "gf1-9-9",
+        "gf1-9-10",
+        "gf1-9-11",
+        "gf1-9-12",
+        "gf1-9-13",
+        "gf1-9-14",
+        "gf1-9-15",
+        "manual1-2-6",
+        "manual1-2-7",
+        "manual1-6-8",
+        "manual1-7-1",
+        "manual1-7-2",
+        "manual1-7-3",
+        "manual1-7-4",
+        "manual1-7-5",
+        "manual1-7-6",
+        "manual1-7-7",
+        "manual1-7-8",
+        "manual1-7-9",
+        "manual1-7-10",
+        "manual1-7-11",
+        "ra-comments-50-1",
+        "ra-comments-51-1",
+        "ra-comments-51-2",
+        "ra-comments-51-3",
+        "ra-comments-51-4",
+        "ra-comments-51-5",
+        "ra-comments-51-6",
+        "ra-comments-1-11",
+        "ra-comments-1-12",
+        "ra-comments-1-13",
+        "ra-comments-1-15"
+      ],
+      "counters": {
+        "High-Roller Rooms": 0
+      },
+      "notes": "Each hand from a pair of Jacks or better up to a royal flush is its own achievement; every win only has to pay money. For Royalty, the royal flush pays 5,000 coins with 5 coins against 1,000 with 4, so play 5 coins once your bankroll allows. Commenters say the royal flush is a long grind (odds of about 1 in 40,000) and that slots and video poker take several times longer than the rest of the set; keep playing this machine between other chapters."
+    },
+    {
+      "n": 3,
+      "title": "Champions and Home Run Slot Machines",
+      "areas": [
+        "Slots",
+        "Champions",
+        "Home_Run"
+      ],
+      "achievement_ids": [
+        651083,
+        651084,
+        651085,
+        651086,
+        651087,
+        651088,
+        651089,
+        651090,
+        651110,
+        651111,
+        651112,
+        651113,
+        651114,
+        651115,
+        651116,
+        651117
+      ],
+      "fact_ids": [
+        "gf1-10-1",
+        "gf1-10-2",
+        "gf1-10-3",
+        "gf1-10-4",
+        "gf1-10-5",
+        "gf1-10-6",
+        "gf1-10-7",
+        "gf1-10-8",
+        "gf1-10-9",
+        "gf1-10-10",
+        "gf1-10-11",
+        "gf1-10-12",
+        "gf1-10-13",
+        "gf1-10-14",
+        "gf1-10-15",
+        "gf1-10-16",
+        "manual1-2-4",
+        "manual1-2-5",
+        "manual1-4-9",
+        "manual1-4-10",
+        "manual1-4-11",
+        "manual1-5-20",
+        "manual1-5-21",
+        "manual1-5-9",
+        "manual1-5-10",
+        "manual1-5-11",
+        "manual1-5-12",
+        "manual1-5-13",
+        "manual1-5-14",
+        "manual1-5-15",
+        "manual1-5-16",
+        "manual1-5-17",
+        "manual1-5-18",
+        "manual1-5-19",
+        "ra-comments-36-1",
+        "ra-comments-36-3",
+        "ra-comments-36-4",
+        "ra-comments-36-5",
+        "ra-comments-1-15"
+      ],
+      "counters": {
+        "High-Roller Rooms": 0
+      },
+      "notes": "Every slot machine has a denomination and can be played from its front or back. Champions: each Champ Belt advances the round (Journeyman Round 5, Prospect Round 9, Championship Round Round 12); 3 Red Sevens, 3 Blue Sevens and 3 Knockout symbols (the guide calls them Two Gloves) only pay on the 3rd coin, while 3 Bells and 3 Referee Bars (the guide calls them 3 Blue Bars) pay only with 1 or 2 coins, so switch coin counts to match the achievement you are hunting. Home Run: the \"?\" symbol is a Joker (the Clown) with 1 coin, a Double Jackpot with 2 coins, and a Triple Jackpot or Home Run with 3 coins, so play exactly 2 coins for Keystone Hit and 3 coins for Three-Bagger and Went Yard. A commenter got Base Knock with any-any-Clown."
+    },
+    {
+      "n": 4,
+      "title": "Jackpot Jungle and the $1,000,000 Bankroll",
+      "areas": [
+        "Jackpot_Jungle"
+      ],
+      "achievement_ids": [
+        651136,
+        651137,
+        651138,
+        651139,
+        651140,
+        651141,
+        651150,
+        651151,
+        651152,
+        651153,
+        651154
+      ],
+      "fact_ids": [
+        "manual1-5-1",
+        "manual1-5-2",
+        "manual1-5-3",
+        "manual1-5-4",
+        "manual1-5-5",
+        "manual1-5-6",
+        "manual1-5-7",
+        "manual1-5-8",
+        "ra-comments-1-16",
+        "ra-comments-66-1",
+        "gf1-3-4",
+        "manual1-3-10",
+        "manual1-13-4",
+        "manual1-13-5",
+        "manual1-13-6",
+        "manual1-13-7"
+      ],
+      "counters": {
+        "High-Roller Rooms": 0
+      },
+      "notes": "Jackpot Jungle machines are on the backs of the other slot machines (a commenter found them by interacting with the backs). Each coin lights another pay line and each line pays separately: cherries, single, double and triple bars, sevens, and three Jackpot Jungle markers (1,000 / 2,000 / 5,000 coins on lines 1 / 2 / 3). A commenter went from about $2,000 to $255,000 on the way to King of the Jungle, so this is where to build the bankroll for the money achievements ($10,000, $50,000, $250,000, $500,000 and $1,000,000). The smaller money achievements may already pop in earlier chapters. Get a new password from an ATM each time you pass a milestone; the high-roller rooms in the last two chapters need several hundred thousand dollars to burn."
+    },
+    {
+      "n": 5,
+      "title": "Keno",
+      "areas": [
+        "Keno"
+      ],
+      "achievement_ids": [
+        651098,
+        651099,
+        651100,
+        651101
+      ],
+      "fact_ids": [
+        "gf1-11-1",
+        "gf1-11-2",
+        "gf1-11-3",
+        "manual1-3-2",
+        "manual1-10-12",
+        "manual1-10-13",
+        "manual1-11-2",
+        "manual1-11-3",
+        "ra-comments-26-1",
+        "ra-comments-26-2",
+        "ra-comments-1-14"
+      ],
+      "counters": {
+        "High-Roller Rooms": 0
+      },
+      "notes": "Mark up to 10 numbers on a Keno card; results are shown wherever you are in the casino, so you can buy tickets and keep playing other games while they draw. Use the cheapest ticket. A commenter got High Five and only got the stake back, and advises never to play Keno outside these four achievements."
+    },
+    {
+      "n": 6,
+      "title": "Video Horse Racing",
+      "areas": [
+        "Horse_Racing"
+      ],
+      "achievement_ids": [
+        651096,
+        651097
+      ],
+      "fact_ids": [
+        "gf1-11-4",
+        "gf1-11-5",
+        "gf1-11-6",
+        "gf1-11-7",
+        "gf1-11-8",
+        "gf1-11-9",
+        "gf1-11-10",
+        "manual1-3-3",
+        "manual1-11-4",
+        "manual1-12-1",
+        "manual1-12-2",
+        "manual1-12-3",
+        "manual1-12-4",
+        "manual1-12-5",
+        "manual1-12-6",
+        "manual1-12-7",
+        "manual1-12-8",
+        "manual1-12-9",
+        "ra-comments-21-1",
+        "ra-comments-21-2",
+        "ra-comments-22-1",
+        "ra-comments-22-2",
+        "manual1-13-1",
+        "manual1-13-2",
+        "manual1-13-3",
+        "manual1-13-8"
+      ],
+      "counters": {
+        "High-Roller Rooms": 0
+      },
+      "notes": "Winner, Winner, Chicken Dinner needs one Single bet with no other bet wagered: back a low-odds horse to WIN, as the manual advises. Parlay All Day needs one Quiniella or Trifecta bet with no other bet; a commenter reports the Trifecta worked while the Quiniella did not seem to, so the route uses a single Trifecta. Results come later wherever you are, and you cannot bet during a race."
+    },
+    {
+      "n": 7,
+      "title": "Red Dog",
+      "areas": [
+        "Red_Dog"
+      ],
+      "achievement_ids": [
+        651091,
+        651092,
+        651093,
+        651094,
+        651095
+      ],
+      "fact_ids": [
+        "gf1-4-8",
+        "gf1-4-9",
+        "gf1-4-10",
+        "gf1-4-12",
+        "manual1-3-1",
+        "manual1-10-3",
+        "manual1-10-4",
+        "manual1-10-5",
+        "manual1-10-6",
+        "manual1-10-7",
+        "manual1-10-8",
+        "manual1-10-9",
+        "manual1-10-10",
+        "manual1-10-11",
+        "ra-comments-20-1"
+      ],
+      "counters": {
+        "High-Roller Rooms": 0
+      },
+      "notes": "The spread is the number of card ranks between the first two cards. One card between pays 4 to 1 (Lucky Dog), two pay 3 to 1 (Double Trouble), three pay 2 to 1 (Triple Threat), four or more pay 1 to 1 (Split the Difference); consecutive cards push. Three of a kind pays 11 to 1 (Big Dog's Gotta Eat); a commenter advises fast-forwarding and pressing A until it comes. Bet the table minimum."
+    },
+    {
+      "n": 8,
+      "title": "Roulette",
+      "areas": [
+        "Roulette"
+      ],
+      "achievement_ids": [
+        651127,
+        651128,
+        651129,
+        651130,
+        651131,
+        651132,
+        651133,
+        651134,
+        651135
+      ],
+      "fact_ids": [
+        "gf1-8-1",
+        "gf1-8-2",
+        "gf1-8-3",
+        "gf1-8-4",
+        "gf1-8-5",
+        "gf1-8-6",
+        "gf1-8-7",
+        "gf1-8-8",
+        "gf1-8-9",
+        "manual1-2-10",
+        "manual1-2-11",
+        "manual1-7-12",
+        "manual1-7-13",
+        "manual1-7-14",
+        "manual1-7-15",
+        "manual1-7-16",
+        "manual1-7-17",
+        "manual1-7-18",
+        "manual1-7-19",
+        "manual1-7-20",
+        "manual1-7-21",
+        "manual1-7-22",
+        "manual1-7-23",
+        "manual1-8-1",
+        "manual1-8-2",
+        "manual1-8-3",
+        "ra-comments-59-1"
+      ],
+      "counters": {
+        "High-Roller Rooms": 0
+      },
+      "notes": "Almost every roulette achievement needs a single bet on the table: one chip on one betting space, nothing else. Indecision Pay Off allows up to three bets. Even money (red/black, odd/even, 1-18/19-36), straight up on 0 or 00, split, street, corner, double street (line, six numbers), dozen or column, trio, and topline (the five-number bet) each have their own achievement. A commenter says the 0-1-2 trio does not trigger The Grass is Always Greener."
+    },
+    {
+      "n": 9,
+      "title": "Blackjack and the Private Blackjack Room",
+      "areas": [
+        "Blackjack"
+      ],
+      "achievement_ids": [
+        651077,
+        651078,
+        651079,
+        651080,
+        651081,
+        651082,
+        651149
+      ],
+      "fact_ids": [
+        "gf1-3-5",
+        "gf1-3-7",
+        "gf1-3-8",
+        "gf1-3-9",
+        "gf1-3-10",
+        "gf1-3-11",
+        "gf1-3-12",
+        "gf1-3-13",
+        "gf1-3-14",
+        "gf1-4-1",
+        "gf1-4-2",
+        "gf1-4-3",
+        "gf1-4-4",
+        "gf1-4-5",
+        "gf1-4-6",
+        "gf1-4-7",
+        "manual1-2-8",
+        "manual1-2-9",
+        "manual1-5-22",
+        "manual1-5-23",
+        "manual1-5-24",
+        "manual1-6-1",
+        "manual1-6-2",
+        "manual1-6-3",
+        "manual1-6-4",
+        "manual1-6-5",
+        "manual1-6-6",
+        "manual1-6-7",
+        "ra-comments-1-1",
+        "ra-comments-1-2",
+        "ra-comments-1-3",
+        "ra-comments-1-4",
+        "ra-comments-1-5",
+        "ra-comments-1-6",
+        "ra-comments-1-7",
+        "ra-comments-1-8",
+        "ra-comments-74-1",
+        "manual1-13-9",
+        "manual1-13-5"
+      ],
+      "counters": {
+        "High-Roller Rooms": 1
+      },
+      "notes": "Earn the hand achievements first at a low-minimum table: a natural blackjack, a winning insurance bet, a win after doubling down, splitting twice in one round, five cards without busting (keep hitting small cards), and a hard 16 made of a six and a ten that beats a dealer showing a ten. Then save a password and work toward Hit Me: the manual says to play one table consecutively until you are recognized as a high roller; commenters were admitted after pouring roughly $180,000-$500,000 into the high-minimum tables, or after turning $7,000 into $15,000 with $500 bets. Check the private room door between sessions."
+    },
+    {
+      "n": 10,
+      "title": "Craps and the Private Craps Room",
+      "areas": [
+        "Craps"
+      ],
+      "achievement_ids": [
+        651102,
+        651103,
+        651104,
+        651105,
+        651106,
+        651107,
+        651108,
+        651109,
+        651148
+      ],
+      "fact_ids": [
+        "gf1-9-1",
+        "gf1-9-2",
+        "gf1-9-3",
+        "gf1-9-4",
+        "manual1-2-12",
+        "manual1-2-13",
+        "manual1-8-4",
+        "manual1-8-5",
+        "manual1-8-6",
+        "manual1-8-7",
+        "manual1-8-8",
+        "manual1-8-9",
+        "manual1-8-10",
+        "manual1-8-11",
+        "manual1-9-1",
+        "manual1-9-2",
+        "manual1-9-3",
+        "manual1-9-4",
+        "manual1-9-5",
+        "manual1-9-6",
+        "manual1-9-7",
+        "manual1-9-8",
+        "manual1-9-9",
+        "manual1-9-10",
+        "manual1-10-1",
+        "manual1-10-2",
+        "ra-comments-31-2",
+        "ra-comments-31-3",
+        "ra-comments-1-1",
+        "ra-comments-1-3",
+        "ra-comments-1-4",
+        "ra-comments-1-5",
+        "ra-comments-1-6",
+        "ra-comments-1-9",
+        "ra-comments-1-10",
+        "ra-comments-73-1",
+        "manual1-13-9"
+      ],
+      "counters": {
+        "High-Roller Rooms": 1
+      },
+      "notes": "Each bet type is its own achievement: a natural (7 or 11) on the Pass Line come-out roll, a Don't Pass come-out win (2 or 3) with no Pass Line bet down, a Come bet, a Field bet (2, 3, 4, 9, 10, 11 or 12), a Pass Line Odds bet (bet the Pass Line first; the Odds bet goes below the point numbers after the point is set), a bet on point number 4 or 10, a Hardways pair, and a snake eyes or box cars One Roll bet. For No Crapping Out, save a password, then bet heavily at a craps table: a commenter was admitted after betting snake eyes every roll at the $5,000 table, another says a large total amount wagered on craps does it."
+    }
+  ],
+  "unverifiable_achievement_ids": [],
+  "open_questions": [
+    {
+      "question": "What exactly gets you into the private blackjack and craps rooms: total money wagered at that game, number of hands played, or money won?",
+      "guidance": "No source settles it. The manual says to play one table consecutively until you are recognized as a high roller; commenters were admitted after wagering roughly $180,000 to $500,000 at high-minimum tables. Save a password first, then bet large at one table and check the private room between sessions.",
+      "chapters": [
+        9,
+        10
+      ]
+    },
+    {
+      "question": "Do the money achievements ($10,000 to $1,000,000) count chips you are holding at a table, or only the account balance?",
+      "guidance": "No source says. Treat the ATM balance as the measure: check it at an ATM and get a new password each time you pass a milestone.",
+      "chapters": [
+        4
+      ]
+    },
+    {
+      "question": "Does Keystone Hit still need exactly 2 coins?",
+      "guidance": "A commenter got it playing exactly 2 coins per pull; another saw an any-any-Double-Jackpot pay without triggering it, and the set author says the coin-count issue was fixed. Play exactly 2 coins, which is also when the \"?\" symbol is a Double Jackpot.",
+      "chapters": [
+        3
+      ]
+    },
+    {
+      "question": "Which trio bet counts for The Grass is Always Greener?",
+      "guidance": "A commenter says the 0-1-2 trio does not trigger it, and no source confirms another one. Avoid 0-1-2 and try the other trio the table offers, as the only bet on the table.",
+      "chapters": [
+        8
+      ]
+    },
+    {
+      "question": "Does a Quiniella bet count for Parlay All Day?",
+      "guidance": "The achievement names both, but one commenter says the Quiniella did not seem to work while a Trifecta did. Use one Trifecta bet and nothing else.",
+      "chapters": [
+        6
+      ]
+    }
+  ]
+}

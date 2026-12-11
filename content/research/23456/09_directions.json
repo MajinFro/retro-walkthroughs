@@ -1,0 +1,74 @@
+{
+  "generated_at": "2026-12-11T02:12:30.479Z",
+  "chapters": {
+    "1": {
+      "hash": "968d52758f7b",
+      "findings": []
+    },
+    "2": {
+      "hash": "cc552b464c76",
+      "findings": []
+    },
+    "3": {
+      "hash": "fbbffe1f1803",
+      "findings": []
+    },
+    "4": {
+      "hash": "4f6f6e095312",
+      "findings": []
+    },
+    "5": {
+      "hash": "0feeca4bbe29",
+      "findings": []
+    },
+    "6": {
+      "hash": "70f8719fb11a",
+      "findings": [
+        {
+          "line": 40,
+          "text": "6. Select **Done/Exit** if shown, to finalize the bet .",
+          "issue": "The step adds the condition 'if shown' for selecting Done/Exit, which the cited quote does not state."
+        }
+      ]
+    },
+    "7": {
+      "hash": "8802357717a1",
+      "findings": []
+    },
+    "8": {
+      "hash": "096e87f1c82f",
+      "findings": [
+        {
+          "line": 30,
+          "text": "4. Move the hand to the betting space. Parts of the table are off the main screen, so move the hand left or right to see",
+          "issue": "The step adds the action to move the hand to the betting space, which the cited quote does not state."
+        },
+        {
+          "line": 104,
+          "text": "1. Place one chip as a **corner bet** on four numbers, with no other bets .",
+          "issue": "The step adds placing one chip with no other bets, whereas the cited quote only states that a Corner bet on four numbers pays 8 to 1."
+        }
+      ]
+    },
+    "9": {
+      "hash": "45b0eaf9ba4e",
+      "findings": [
+        {
+          "line": 69,
+          "text": "1. Look for a deal of small cards, which leaves room for three more .",
+          "issue": "Neither cited quote mentions looking for a deal of small cards or leaving room for three more cards."
+        }
+      ]
+    },
+    "10": {
+      "hash": "ea5deb57746d",
+      "findings": [
+        {
+          "line": 144,
+          "text": "5. **Try the private craps room.** If you are not let in, go back to the same table and keep wagering .",
+          "issue": "The cited quote only says to pick a table and play consecutively until recognized as a high rolling gamer to enter the special gaming rooms, without mentioning a private craps room or trying to enter and returning to the same table if not l"
+        }
+      ]
+    }
+  }
+}
