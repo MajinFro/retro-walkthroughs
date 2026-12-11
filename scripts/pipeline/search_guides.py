@@ -29,6 +29,20 @@ GAME_PAGE = re.compile(r"^(https://gamefaqs\.gamespot\.com/[a-z0-9-]+/\d+-[a-z0-
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 
 
+def _exit_if_blocked(page, url: str) -> None:
+    """A Cloudflare bot check looks like an empty listing ("Found 0 guide(s)"). Stop with a clear
+    message instead, so Stage 2 never records "no guides" for a page it could not read (332)."""
+    try:
+        blocked = "just a moment" in page.title().lower() or "Performing security verification" in page.content()
+    except Exception:
+        blocked = False
+    if blocked:
+        print(f"BLOCKED: {url} returned a Cloudflare bot check, not the guide list. This says nothing about whether "
+              "guides exist. Do not try to get around it; find the guide list another way (web search "
+              "site:gamefaqs.gamespot.com) or tell the coordinator.", file=sys.stderr)
+        sys.exit(3)
+
+
 def search_gamefaqs(query: str) -> list[dict[str, str]]:
     """Search GameFAQs for game titles and return matching FAQ listing URLs."""
     url = f"https://gamefaqs.gamespot.com/search?game={quote_plus(query)}"
@@ -40,6 +54,7 @@ def search_gamefaqs(query: str) -> list[dict[str, str]]:
         try:
             page.goto(url, wait_until="domcontentloaded", timeout=20000)
             page.wait_for_timeout(2000)
+            _exit_if_blocked(page, url)
             items = page.evaluate('''() => {
                 const out = [];
                 document.querySelectorAll('a').forEach(a => {
@@ -82,6 +97,7 @@ def list_faqs(faqs_url: str) -> list[dict[str, str]]:
         try:
             page.goto(faqs_url, wait_until="domcontentloaded", timeout=20000)
             page.wait_for_timeout(2500)
+            _exit_if_blocked(page, faqs_url)
             items = page.evaluate('''() => {
                 const out = [];
                 document.querySelectorAll('li').forEach(li => {

@@ -52,6 +52,13 @@ def browse(url: str) -> tuple[str, list[tuple[str, str]]]:
             page.goto(url, wait_until="domcontentloaded", timeout=gd.NAV_TIMEOUT_MS)
             gd._wait_for_cloudflare(page)
             page.wait_for_timeout(1500)
+            if gd._has_cloudflare_challenge(page):
+                # The site's bot check did not let the headless browser through: say so plainly
+                # instead of printing the challenge page as if it were content (332: RA forum).
+                print(f"BLOCKED: {url} is behind a Cloudflare bot check that the headless browser does not pass. "
+                      "Do not try to get around it; use another source or ask the coordinator to ask the user for the page text.",
+                      file=sys.stderr)
+                sys.exit(3)
             html = page.content()
             links = page.eval_on_selector_all(
                 "a[href]", "els => els.map(e => [e.innerText.trim().replace(/\\s+/g, ' '), e.getAttribute('href')])"

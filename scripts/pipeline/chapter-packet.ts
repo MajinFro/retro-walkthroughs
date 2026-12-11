@@ -131,6 +131,14 @@ if (which === "overview") {
     }), "",
   );
   lines.push(...openQuestions(n));
+  // details no source gives: one plain sentence each, never a table, an "N of M" sequence or a tactic
+  // (332: an invented LeSheets tactic and per-room tables of "Unable to verify" rows reached the review)
+  if (ch.undocumented?.length)
+    lines.push(
+      "## 🚫 Not documented in any collected source", "",
+      "For each item, write ONE plain sentence where the player needs it saying the sources do not give it (plus any search advice the open questions give). Never build a table, a numbered or \"1 of 3\" sequence, a route order or a fight tactic for it, and never fill it in from general game knowledge.", "",
+      ...ch.undocumented.map((u) => `- ${u}`), "",
+    );
   if (missables.length) lines.push("## ⚠ Missables in this chapter (each needs a `> [!WARNING]` BEFORE the point it can be missed)", "", ...missables.map((m) => `- ${m.label}${m.achievement_id ? ` (achievement ${m.achievement_id})` : ""} — deadline: ${m.deadline} [${m.fact_ids.join(", ")}]`), "");
   const challenges = (roadmap.challenges ?? []).filter((c) => (c.starts_chapter ?? c.chapter) === n || c.chapter === n);
   if (challenges.length)

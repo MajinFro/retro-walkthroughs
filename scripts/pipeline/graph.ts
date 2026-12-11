@@ -56,8 +56,11 @@ export interface Roadmap {
    * game_chapter: the game's own chapter number when the roadmap splits or merges the game's chapters.
    * collectibles: for a counter whose items the guides number ("Gold Skulltula [012]"), the numbers this
    * chapter collects, e.g. {"Gold Skulltulas": [8, 9, 10]}; rw:qa warns when a chapter routes to another's.
+   * undocumented: details the chapter needs that no source gives ("positions and order of Beach Stage 1's
+   * 3 secret rooms", "LeSheets's attack pattern"). The packet tells the writer to say so in one sentence
+   * and never build a table, numbered sequence or tactic for them (332: invented boss tactic, empty room tables).
    */
-  chapters: { n: number; title: string; game_chapter?: number; areas: string[]; achievement_ids: number[]; fact_ids: string[]; notes?: string; counters?: Record<string, number>; collectibles?: Record<string, number[]>; no_optional_chests?: boolean }[];
+  chapters: { n: number; title: string; game_chapter?: number; areas: string[]; achievement_ids: number[]; fact_ids: string[]; notes?: string; counters?: Record<string, number>; collectibles?: Record<string, number[]>; no_optional_chests?: boolean; undocumented?: string[] }[];
   unverifiable_achievement_ids?: number[];
   /**
    * Questions no source answers (e.g. "are in-game codes allowed during the V.Hard run?"). Every packet
@@ -361,6 +364,7 @@ export function validateRoadmap(r: Roadmap, g: Graph, usable: Set<string>, achs:
   r.chapters.forEach((c, i) => {
     if (c.n !== i + 1) errors.push(`chapter ${c.n}: chapters must be numbered 1..N in order`);
     if (!c.title) errors.push(`chapter ${c.n}: missing title`);
+    if (c.undocumented && (!Array.isArray(c.undocumented) || c.undocumented.some((u) => typeof u !== "string" || !u.trim()))) errors.push(`chapter ${c.n}: undocumented must be a list of non-empty strings`);
     for (const a of c.areas) if (!nodeIds.has(a)) errors.push(`chapter ${c.n}: area "${a}" is not a graph node`);
     for (const f of c.fact_ids) if (!usable.has(f)) errors.push(`chapter ${c.n}: fact ${f} is missing, rejected or in conflict`);
     for (const a of c.achievement_ids) placed.set(a, [...(placed.get(a) ?? []), c.n]);

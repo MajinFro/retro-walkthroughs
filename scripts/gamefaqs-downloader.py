@@ -84,9 +84,15 @@ _JUNK_PATTERNS: list[re.Pattern[str]] = [
 _CF_CHALLENGE_INDICATORS = (
     "text='Verify you are human'",
     "text='Just a moment'",
+    # Cloudflare's newer interstitial (2026), e.g. on retroachievements.org forum topics (332)
+    "text=Performing security verification",
+    "text=Verification successful. Waiting for",
     "#challenge-running",
     "#cf-challenge-running",
 )
+
+# Interstitial text only: Cloudflare also injects /cdn-cgi/challenge-platform/ scripts into normal pages.
+_CF_HTML_MARKERS = ("Performing security verification",)
 
 # Content selectors, in priority order.
 _CONTENT_SELECTORS = '[id^="faqspan-"], .faqtext, .ffaq, #content, pre'
@@ -161,6 +167,16 @@ def _clean_content(text: str) -> str:
 # ---------------------------------------------------------------------------
 def _has_cloudflare_challenge(page: Page) -> bool:
     """Return True if the page is currently showing a Cloudflare challenge."""
+    # The 2026 interstitial is not always matched by the locators (hidden or late-rendered text):
+    # check the title and raw HTML too, so callers wait for the redirect instead of reading the wall.
+    try:
+        if "just a moment" in page.title().lower():
+            return True
+        html = page.content()
+        if any(m in html for m in _CF_HTML_MARKERS):
+            return True
+    except Exception:
+        pass
     for selector in _CF_CHALLENGE_INDICATORS:
         try:
             if page.locator(selector).count() > 0:

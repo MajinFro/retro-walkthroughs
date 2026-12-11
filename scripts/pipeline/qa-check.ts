@@ -335,6 +335,20 @@ function audit(file: string, chapterN: number | null) {
     if (take.length) warnings.push(`${tag}: roadmap marks this chapter no_optional_chests but ${take.length} line(s) tell the player to take/open chests, e.g. "${take[0].trim().slice(0, 80)}"`);
   }
 
+  // a table whose rows are all "Unable to verify" reads as a route but holds nothing (332: Beach per-room
+  // tables, 7 route warnings, a major review issue); say it once in a sentence instead
+  {
+    let rows: string[] = [];
+    const flush = () => {
+      const body = rows.filter((r) => !/^\s*\|[\s:|-]+\|\s*$/.test(r)).slice(1);
+      if (body.length >= 2 && body.every((r) => /unable to verify/i.test(r)))
+        warnings.push(`${tag}: a table of ${body.length} rows holds only "Unable to verify" entries (e.g. "${body[0].trim().slice(0, 70)}"); replace it with one sentence saying the sources do not give these details`);
+      rows = [];
+    };
+    for (const l of lines) if (/^\s*\|/.test(l)) rows.push(l); else if (rows.length) flush();
+    if (rows.length) flush();
+  }
+
   // unverifiable achievements must say so near the placeholder
   for (const aid of ch.achievement_ids) {
     if (!achLines.has(aid)) continue;
