@@ -27,27 +27,43 @@ const chapters = roadmap.chapters.map((c) => c.n).filter((n) => !wanted.length |
 const DIRECTIONISH = /\b(room|floor|north|south|east|west|left|right|upstairs|downstairs|stairs?|door|exit|entrance|corner|wall|path|bridge|ladder|warp)\b/i;
 const sha = (s: string) => crypto.createHash("sha1").update(s).digest("hex").slice(0, 12);
 
-interface Step { line: number; text: string; quotes: string[] }
+interface Step { line: number; text: string; fids: string[] }
+
+// A cited fact's text and supporting quotes, whole: a maze or warp sequence is one long quote, and cutting it
+// (420 chars until game 980) made every later step of the sequence look unsupported. Each fact is sent once per
+// batch, so a long quote that many steps cite costs its length once.
+const QUOTE_CAP = 4000;
+function quotesOf(fid: string): string[] {
+  const f = factById.get(fid);
+  if (!f) return [];
+  return [...new Set([f.text, ...(f.evidence ?? []).filter((e) => e.stance !== "contradicts").map((e) => e.quote ?? "")]
+    .map((q) => q.replace(/\s+/g, " ").trim().slice(0, QUOTE_CAP)).filter(Boolean))];
+}
 
 function stepsOf(text: string): Step[] {
   const out: Step[] = [];
   text.split(/\r?\n/).forEach((l, i) => {
     if (/^\s*(#|\||>\s*\[!)/.test(l)) return;
-    const fids = [...l.matchAll(CITE_RE)].flatMap((m) => m[1].split(",").map((s) => s.trim()));
+    const fids = [...new Set([...l.matchAll(CITE_RE)].flatMap((m) => m[1].split(",").map((s) => s.trim())))].filter((fid) => quotesOf(fid).length);
     if (!fids.length) return;
     if (!routeTokens(l).length && !(/^\s*(\d+\.|[-*])\s/.test(l) && DIRECTIONISH.test(l))) return;
-    const quotes = [...new Set(fids.flatMap((fid) => {
-      const f = factById.get(fid);
-      return f ? [`${f.text}`, ...(f.evidence ?? []).filter((e) => e.stance !== "contradicts").map((e) => e.quote ?? "")] : [];
-    }))].map((q) => q.replace(/\s+/g, " ").trim().slice(0, 420)).filter(Boolean);
-    if (quotes.length) out.push({ line: i + 1, text: l.replace(CITE_RE, "").replace(/\s+/g, " ").trim(), quotes });
+    out.push({ line: i + 1, text: l.replace(CITE_RE, "").replace(/\s+/g, " ").trim(), fids });
   });
   return out;
 }
 
+function batchMessage(batch: Step[]): string {
+  const fids = [...new Set(batch.flatMap((s) => s.fids))];
+  const facts = fids.map((fid) => `[${fid}]\n${quotesOf(fid).map((q) => `- ${q}`).join("\n")}`).join("\n\n");
+  const steps = batch.map((s, k) => `STEP ${k + 1} (cites ${s.fids.join(", ")}): ${s.text}`).join("\n");
+  return `FACTS (each with its source quotes):\n\n${facts}\n\nSTEPS:\n${steps}`;
+}
+
 const SYSTEM = `You check the route steps of a video-game walkthrough against the source quotes each step cites. You reply with JSON only.
 
-For every STEP decide whether the step is supported by its QUOTES. Mark "issue" only when the step
+FACTS lists every cited fact once, with its full source quotes; each STEP names the facts it cites. Several steps often split one long quote (a maze or a warp sequence) between them: a step is supported when its part of that quote says it, wherever in the quote that part is.
+
+For every STEP decide whether the step is supported by the quotes of the facts it cites. Mark "issue" only when the step
 - gives a direction, step count, room number, floor or order that differs from the quotes (north/up/forward count the same; "left" is not "right"),
 - adds a route action, item location or condition that no quote states (including turning an "if" branch into a plain statement),
 - puts rooms, floors or actions in an order the quotes contradict, or repeats a room the quotes mention once.
@@ -73,7 +89,7 @@ for (const n of chapters) {
       key,
       tier: "extract",
       system: SYSTEM,
-      user: batch.map((s, k) => `STEP ${k + 1}: ${s.text}\nQUOTES:\n${s.quotes.map((q) => `- ${q}`).join("\n")}`).join("\n\n"),
+      user: batchMessage(batch),
       maxTokens: 4000,
     });
   }

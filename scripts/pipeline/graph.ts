@@ -41,6 +41,15 @@ export interface Roadmap {
   fact_ids?: string[];
   missables: { achievement_id?: number; label: string; deadline: string; chapter: number; fact_ids: string[] }[];
   ponr: { label: string; chapter: number; warning: string; fact_ids: string[] }[];
+  /**
+   * Restriction achievements ("beat Bash without moving", "all staff pieces in one session"): the restriction
+   * starts at a moment the player passes on the way (`starts_at`: a phrase the chapter uses for that moment, such
+   * as a boss name). The packet tells the writer to warn before it; rw:qa checks the warning comes before the
+   * first step of that moment. `starts_chapter`: the chapter where it starts, when earlier than the one that
+   * places the achievement (980: the one-session Staff run starts at Slasher's defeat, a chapter before the Staff).
+   * In 980 both such warnings came late or were ambiguous (1 critical, 1 major review issue).
+   */
+  challenges?: { achievement_id: number; chapter: number; starts_chapter?: number; starts_at: string; restriction: string; fact_ids: string[] }[];
   /** chapter.counters: how many of each tracked collectible the chapter collects; totals here (e.g. {"Hidden Treasure Boxes": 39}) */
   counter_totals?: Record<string, number>;
   /**
@@ -100,6 +109,18 @@ export function chapterMaps(sources: SourceEntry[], g: Graph, ch: Roadmap["chapt
     const title = new Set(mapWords(s.title));
     return wanted.some((ws) => ws.every((w) => title.has(w)));
   });
+}
+
+/**
+ * Whole-game maps that no chapter claims (chapterMaps matches none): world/overworld maps and collectible-location
+ * maps ("Heart Piece Seashell Locations"). The overview links them. 980's "Overworld Map" matched no chapter's
+ * place names, so no packet carried it and the walkthrough never linked it; only the Stage 9 review caught that.
+ * Other unclaimed maps (a level or shop map whose title the chapter matching missed) are not the overview's.
+ */
+const WHOLE_GAME_MAP = /\b(world|over-?world|locations?)\b/i;
+export function gameMaps(sources: SourceEntry[], g: Graph, roadmap: Roadmap, aliases?: Map<string, string>): SourceEntry[] {
+  const claimed = new Set(roadmap.chapters.flatMap((c) => chapterMaps(sources, g, c, aliases, roadmap.chapters).map((s) => s.id)));
+  return sources.filter((s) => s.kind === "map" && !claimed.has(s.id) && WHOLE_GAME_MAP.test(s.title));
 }
 
 /**
@@ -244,6 +265,7 @@ export function packetFactIds(
     for (const f of usable) if (f.location && labels.has(canonLabel(f.location))) ids.add(f.id);
     for (const m of roadmap.missables) if (m.chapter === ch.n) m.fact_ids.forEach((f) => ids.add(f));
     for (const p of roadmap.ponr) if (p.chapter === ch.n) p.fact_ids.forEach((f) => ids.add(f));
+    for (const c of roadmap.challenges ?? []) if (c.chapter === ch.n || c.starts_chapter === ch.n) c.fact_ids.forEach((f) => ids.add(f));
     chapters.set(ch.n, ids);
   }
   // a graph or roadmap written before rw:verify merged duplicates may still name them
@@ -343,6 +365,15 @@ export function validateRoadmap(r: Roadmap, g: Graph, usable: Set<string>, achs:
     if (p.chapter < 1 || p.chapter > maxCh) errors.push(`PONR "${p.label}": bad chapter ${p.chapter}`);
     if (!p.fact_ids?.length) errors.push(`PONR "${p.label}": needs fact_ids`);
     for (const f of p.fact_ids ?? []) if (!usable.has(f)) errors.push(`PONR "${p.label}": fact ${f} unusable`);
+  }
+  for (const c of r.challenges ?? []) {
+    const tag = `challenge ${c.achievement_id}`;
+    if (!achs.some((a) => a.id === c.achievement_id)) errors.push(`${tag}: unknown achievement id`);
+    else if (!(placed.get(c.achievement_id) ?? []).includes(c.chapter)) errors.push(`${tag}: chapter ${c.chapter} is not the chapter that places this achievement (${(placed.get(c.achievement_id) ?? []).join(", ") || "none"})`);
+    if (c.starts_chapter !== undefined && (c.starts_chapter < 1 || c.starts_chapter > c.chapter)) errors.push(`${tag}: starts_chapter ${c.starts_chapter} must be between 1 and its chapter ${c.chapter}`);
+    if (!c.starts_at?.trim() || !c.restriction?.trim()) errors.push(`${tag}: needs starts_at (a phrase the chapter uses for the moment the restriction starts) and restriction`);
+    if (!c.fact_ids?.length) errors.push(`${tag}: needs fact_ids`);
+    for (const f of c.fact_ids ?? []) if (!usable.has(f)) errors.push(`${tag}: fact ${f} unusable`);
   }
   const totals = r.counter_totals ?? {};
   for (const c of r.chapters)

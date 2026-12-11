@@ -783,12 +783,16 @@ const DIR_ALT = "up|down|left|right|north|south|east|west";
 const UNIT = "(?:more\\s+)?(?:(?:steps?|tiles?|squares?|screens?|spaces?|times?|panels?|blocks?|rooms?)\\s+)?(?:to\\s+the\\s+|toward\\s+the\\s+)?";
 const COUNT_DIR_RE = new RegExp(`\\b(\\d+)\\s*${UNIT}(${DIR_ALT})\\b`, "g");
 const DIR_COUNT_RE = new RegExp(`\\b(${DIR_ALT})\\s+(?:for\\s+|by\\s+)?(\\d+)\\b(?!\\s*(?:hp|%|hearts?|damage|coins?|gold|exp|xp))`, "g");
-const WORD_COUNT_RE = new RegExp(`\\b(${Object.keys(NUM_WORDS).join("|")})\\b(?=\\s+(?:more\\s+)?(?:(?:steps?|tiles?|squares?|screens?|spaces?|rooms?)\\s+)?(?:to\\s+the\\s+)?(?:${DIR_ALT})\\b)`, "g");
+const WORD_COUNT_RE = new RegExp(`\\b(${Object.keys(NUM_WORDS).join("|")})\\b(?=\\s+(?:more\\s+)?(?:(?:steps?|tiles?|squares?|screens?|spaces?|blocks?|rooms?)\\s+)?(?:to\\s+the\\s+)?(?:${DIR_ALT})\\b)`, "g");
+// the direction first: "go east one more screen" (980: the source said this, the draft "one screen east", and the
+// check saw "1 right" missing from the source, costing 2 repair calls). Needs a unit, so "north one of the doors" stays.
+const DIR_WORD_COUNT_RE = new RegExp(`\\b(${DIR_ALT})\\s+(?:for\\s+|by\\s+)?(${Object.keys(NUM_WORDS).join("|")})\\b(?=\\s+(?:more\\s+)?(?:steps?|tiles?|squares?|screens?|spaces?|blocks?|rooms?)\\b)`, "g");
 export function routeTokens(text: string): string[] {
   const t = text
     .replace(/\[\[[^\]\n]*\]\]|\[ACHIEVEMENT:\s*\d+\s*\]/g, " ")
     .toLowerCase()
-    .replace(WORD_COUNT_RE, (w) => NUM_WORDS[w]);
+    .replace(WORD_COUNT_RE, (w) => NUM_WORDS[w])
+    .replace(DIR_WORD_COUNT_RE, (_m, dir: string, w: string) => `${dir} ${NUM_WORDS[w]}`);
   const out = new Set<string>();
   for (const m of t.matchAll(COUNT_DIR_RE)) out.add(`${m[1]} ${DIR_WORD[m[2]]}`);
   for (const m of t.matchAll(DIR_COUNT_RE)) out.add(`${m[2]} ${DIR_WORD[m[1]]}`);

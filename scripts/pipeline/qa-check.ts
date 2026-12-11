@@ -9,7 +9,7 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { buildAuditDigest } from "./audit-prep.ts";
-import { chapterMaps, chapterMermaid, checkpointTotals, gameChapterOf, collectibleMentionRe, sourceUrl, type Graph, type Roadmap } from "./graph.ts";
+import { chapterMaps, chapterMermaid, gameMaps, checkpointTotals, gameChapterOf, collectibleMentionRe, sourceUrl, type Graph, type Roadmap } from "./graph.ts";
 import {
   ACH_RE,
   type AchievementsFile,
@@ -320,7 +320,11 @@ function audit(file: string, chapterN: number | null) {
   });
   const calloutLines = lines.map((l, i) => ({ i, l })).filter((x) => /^>\s*\[!(WARNING|CAUTION)\]/i.test(x.l.trim()));
 
-  if (!chapterN) return;
+  if (!chapterN) {
+    // whole-game maps (no chapter's places match them) are the overview's to link; an error, so --fix acts on it
+    for (const s of gameMaps(sources, graph, roadmap, aliases)) if (!text.includes(sourceUrl(s))) errors.push(`${tag}: whole-game map "${s.title}" matches no chapter, so the overview must link it (${sourceUrl(s)})`);
+    return;
+  }
   const ch = roadmap.chapters.find((c) => c.n === chapterN)!;
 
   // a chapter of a no-chest challenge run must not tell the player to take optional chests (Final Fantasy 1449: 3 critical lockouts)
@@ -351,6 +355,29 @@ function audit(file: string, chapterN: number | null) {
     if (ms.achievement_id && achLines.has(Number(ms.achievement_id))) ok = calloutLines.some((c) => c.i < achLines.get(Number(ms.achievement_id))!);
     if (ok) m.missables_warned++;
     else errors.push(`${tag}: missable "${ms.label}" has no > [!WARNING]/[!CAUTION] callout before it`);
+  }
+  // restriction achievements: a warning naming the achievement must come before the first step of the moment the
+  // restriction starts (980: the one-session Staff warning came after the Slasher fight that starts it). That step is
+  // the first numbered step under the first heading naming starts_at, else the first numbered step naming it; an
+  // intro paragraph, table row or checklist line that mentions the boss in passing is not the start.
+  for (const c of (roadmap.challenges ?? []).filter((x) => (x.starts_chapter ?? x.chapter) === chapterN)) {
+    const title = ach.achievements.find((a) => a.id === c.achievement_id)?.title ?? "";
+    const startRe = new RegExp(`\\b${c.starts_at.trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`, "i");
+    const isStep = (l: string) => /^\s*\d+\.\s/.test(l);
+    const heading = lines.findIndex((l) => /^#{1,6}\s/.test(l) && startRe.test(l));
+    const start = heading >= 0 ? lines.findIndex((l, i) => i > heading && isStep(l)) : lines.findIndex((l) => isStep(l) && startRe.test(l));
+    if (start < 0) {
+      warnings.push(`${tag}: restriction achievement ${c.achievement_id} "${title}" starts at "${c.starts_at}", but no heading or numbered step names it — check the warning comes before that moment`);
+      continue;
+    }
+    const warned = lines.slice(0, start).some((l, i) => {
+      if (!/^>\s*\[!(WARNING|CAUTION|IMPORTANT)\]/i.test(l.trim())) return false;
+      let end = i;
+      while (end + 1 < start && /^\s*>/.test(lines[end + 1])) end++;
+      const block = lines.slice(i, end + 1).join(" ").toLowerCase();
+      return block.includes(String(c.achievement_id)) || (title.length >= 4 && block.includes(title.toLowerCase()));
+    });
+    if (!warned) errors.push(`${tag}:${start + 1}: restriction achievement ${c.achievement_id} "${title}" (${c.restriction}) starts at "${c.starts_at}", but no > [!WARNING] naming the achievement (title or id) comes before this step`);
   }
   // writers label retryable trigger conditions "missable"; only the roadmap's missables are sourced
   const missableLabels = lines.filter((l) => /^>\s*(\[![A-Z]+\]\s*)?\*\*[^*]*\bmissable\b[^*]*\*\*/i.test(l.trim()) && !/\bnot missable\b/i.test(l)).length;

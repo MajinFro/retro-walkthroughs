@@ -10,7 +10,7 @@
  * The writer must not use anything outside the packet.
  */
 import path from "node:path";
-import { chapterLabel, chapterMaps, chapterMermaid, chapterTitle, checkpointTotals, duplicateMap, packetFactIds, sourceUrl, type Graph, type Roadmap } from "./graph.ts";
+import { chapterLabel, chapterMaps, chapterMermaid, gameMaps, chapterTitle, checkpointTotals, duplicateMap, packetFactIds, sourceUrl, type Graph, type Roadmap } from "./graph.ts";
 import {
   type AchievementsFile,
   type Chunk,
@@ -92,6 +92,12 @@ if (which === "overview") {
     "Refer to chapters only by these names (\"Chapter 3\" is the game's own chapter 3), never by a position in this list.", "",
     ...openQuestions(null),
   );
+  const maps = gameMaps(sources, graph, roadmap, aliases);
+  if (maps.length)
+    lines.push(
+      "## Whole-game maps (link EACH one in the overview, e.g. under a \"Map and getting around\" heading; no chapter links them, and `rw:qa` checks every URL)", "",
+      ...maps.map((s) => `- 🗺️ **Map:** [View ${s.title}${s.author ? ` by ${s.author}` : ""}](${sourceUrl(s)})`), "",
+    );
 } else {
   const n = Number(which);
   const ch = roadmap.chapters.find((c) => c.n === n);
@@ -126,6 +132,17 @@ if (which === "overview") {
   );
   lines.push(...openQuestions(n));
   if (missables.length) lines.push("## ⚠ Missables in this chapter (each needs a `> [!WARNING]` BEFORE the point it can be missed)", "", ...missables.map((m) => `- ${m.label}${m.achievement_id ? ` (achievement ${m.achievement_id})` : ""} — deadline: ${m.deadline} [${m.fact_ids.join(", ")}]`), "");
+  const challenges = (roadmap.challenges ?? []).filter((c) => (c.starts_chapter ?? c.chapter) === n || c.chapter === n);
+  if (challenges.length)
+    lines.push(
+      "## ⏱ Restriction achievements (where one starts in this chapter: a `> [!WARNING]` naming the achievement by title or id BEFORE the first step of its start; `rw:qa` checks the order)", "",
+      "From that start the player must already be obeying the restriction: give only instructions that obey it from the first moment (never \"walk to the center\" for a no-moving challenge; say \"stay where you get control\").", "",
+      ...challenges.map((c) => {
+        const from = c.starts_chapter ?? c.chapter;
+        const where = from === n ? (c.chapter === n ? "starts and is earned in this chapter" : "starts in this chapter, earned in a later one: warn here, keep the restriction to the chapter's end") : "started in an earlier chapter: remind the player it is still running";
+        return `- **${c.achievement_id}** ${achById.get(c.achievement_id)?.title ?? ""} (${where}) — starts at: **${c.starts_at}**; restriction: ${c.restriction} [${c.fact_ids.join(", ")}]`;
+      }), "",
+    );
   if (ponrs.length) lines.push("## ⛔ Points of no return in this chapter (each needs a `> [!CAUTION]` containing the words \"Point of No Return\"; write no others)", "", ...ponrs.map((p) => `- ${p.label}: ${p.warning} [${p.fact_ids.join(", ")}]`), "");
   else lines.push("## ⛔ Points of no return in this chapter", "", "None. Do not write any \"Point of No Return\" callout. To remind the player to finish an area before moving on, use a `> [!TIP]` (\"Before you leave …\").", "");
   const maps = chapterMaps(sources, graph, ch, aliases, roadmap.chapters);

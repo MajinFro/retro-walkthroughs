@@ -108,6 +108,7 @@ Each chapter file (e.g. `01.md`) MUST include:
    > **Missable Achievement Warning:** Do NOT talk to Percy yet. Select the Special command menu and use Diospyros first to earn [ACHIEVEMENT:1234] [[ra-7-1]].
    ```
    Use the word "missable" only for the missables the packet lists (its "⚠ Missables in this chapter" section). A condition the player can simply retry (don't take damage, finish under a time, don't flame the bulls) is not missable: call it `**Achievement Trigger Warning:**`. rw:qa warns about a "Missable" callout in a chapter whose packet lists no missable.
+   For each entry in the packet's "⏱ Restriction achievements" section, put an `**Achievement Trigger Warning:**` callout that names the achievement (its title or `[ACHIEVEMENT:<id>]`) before the first line that mentions its "starts at" phrase, and give only instructions that obey the restriction from that moment ("stay where you get control", never "walk to the center" for a no-moving challenge). rw:qa errors when the warning comes later.
 
 6. **Point of No Return Warnings:**
    Write one for each point of no return the packet lists, and no others. Leaving a level, world or area is not a point of no return unless a source says the player cannot come back (rw:qa warns about extra ones). When the packet lists none, remind the player to finish an area with a `> [!TIP]` ("Before you leave …") instead. Each listed one must include:

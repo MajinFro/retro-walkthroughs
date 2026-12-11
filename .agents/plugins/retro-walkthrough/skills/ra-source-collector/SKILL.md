@@ -53,7 +53,8 @@ description: Stage 2 of the walkthrough pipeline. Finds and downloads 3+ complet
    - Never retype, summarize, or "clean up" source text.
    - Id convention: `gf1, gf2, neo1, sw1, wiki1, steam1, raforum1, map-<area>, checklist-<topic>`.
 5. Open the start of each downloaded file to confirm it is the real guide (not a cookie wall, TOC-only, wrong game, or wrong console). Delete and re-collect if not. This step is required; list in your report which console each kept guide says it covers.
-6. Run `npm run rw:chunk -- <id>` and report the source table it prints.
+6. **Achievement coverage and a guide site's own sub-pages.** For each achievement whose description names a boss, an enemy, a challenge condition ("without moving", "in 10 seconds", "with only X") or a secret, search the downloaded guides for its key name (your file search tool on `02_sources/*.txt`). A walkthrough rarely explains challenge conditions; the site that hosts it often has separate boss/enemy strategy, secrets or items pages. List each kept guide site's links (`npm run rw:browse -- "<guide index url>" --links --grep "boss|enem|secret|item|strateg"`) and collect the pages that cover uncovered achievements as `checklist-<topic>`. In 980, the strategy for 6 boss-challenge achievements was on the Flying Omelette guide's linked enemies page; Stage 2 missed it, so the Opus route agent had to collect, chunk and extract it in Stages 6–7. In your report, name every achievement that still has no source.
+7. Run `npm run rw:chunk -- <id>` and report the source table it prints.
 
 ## Blocked Sites (Headless Browser Required)
 

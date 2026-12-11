@@ -1,13 +1,25 @@
-"""Stop when PowerShell made npm swallow a --flag meant for this script.
+"""Shared start-up for the pipeline's Python CLIs.
 
-PowerShell runs `npm` as npm.ps1 and strips the `--` before npm sees it, so npm keeps
-`--id gf1` as its own config (npm_config_id=true) and passes only the value `gf1` on.
+Prints UTF-8 whatever the console code page is: on Windows, stdout piped to an agent defaults to
+cp1252, and printing a page with any other character (Japanese titles, curly quotes, emoji) crashed
+rw:browse until PYTHONIOENCODING=utf-8 was set.
+
+Stops when PowerShell made npm swallow a --flag meant for this script: PowerShell runs `npm` as
+npm.ps1 and strips the `--` before npm sees it, so npm keeps `--id gf1` as its own config
+(npm_config_id=true) and passes only the value `gf1` on.
 """
 import os
 import sys
 
 
+def _utf8_output():
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure") and (stream.encoding or "").lower().replace("-", "") != "utf8":
+            stream.reconfigure(encoding="utf-8", errors="replace")
+
+
 def check(parser):
+    _utf8_output()
     event = os.environ.get("npm_lifecycle_event")
     if not event:
         return
