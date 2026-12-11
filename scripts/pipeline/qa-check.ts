@@ -74,6 +74,15 @@ const errors: string[] = [];
 const warnings: string[] = [];
 const sourceLines = new Set<string>();
 for (const c of chunks) for (const l of c.text.split(/\r?\n/)) if (l.trim()) sourceLines.add(l.replace(/\s+$/, "").trim());
+// Source links are published in the walkthrough's source list: a local file path there leaks the user's
+// folder names (7045 and 1005 shipped C:\Users\... paths). Each used source needs a web link.
+const LOCAL_PATH_RE = /(?:^|[\s(<"'])(?:[A-Za-z]:[\\/]|\/(?:Users|home|tmp)\/|\\\\)/;
+for (const s of sources) {
+  const urls = (Array.isArray(s.url) ? s.url : [s.url]).filter(Boolean) as string[];
+  for (const u of urls)
+    if (!/^https?:\/\//.test(u) || LOCAL_PATH_RE.test(u))
+      errors.push(`sources.json: source '${s.id}' has a non-web link (${u.slice(0, 60)}) — set its url to the page the text came from (http/https)`);
+}
 
 const placements = new Map<number, string[]>();
 const texts = new Map<string, string>(); // tag -> chapter text, for cross-chapter checks
@@ -130,6 +139,8 @@ function audit(file: string, chapterN: number | null) {
   const labels = internalLabels(text);
   if (labels.length) errors.push(`${tag}: internal source label(s) in the text (${labels.slice(0, 5).join(", ")}) — name a guide by its author or title, or just say "one guide"`);
   if (/\b(TODO|TBD|FIXME)\b|\[INSERT|lorem ipsum/i.test(text)) errors.push(`${tag}: contains placeholder text (TODO/TBD/[INSERT…])`);
+  const localPath = lines.find((l) => LOCAL_PATH_RE.test(l));
+  if (localPath) errors.push(`${tag}: contains a local file path ("${localPath.trim().slice(0, 80)}") — link the web page instead`);
   for (const p of layoutProblems(text, tag === "overview")) warnings.push(`${tag}: ${p}`);
   for (const l of saveStateAdvice(text)) warnings.push(`${tag}: mentions save states (not allowed in hardcore): "${l}"`);
   // writer drafting notes and uncited markers that leak into the published guide

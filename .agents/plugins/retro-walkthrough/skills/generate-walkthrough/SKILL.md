@@ -68,6 +68,13 @@ The loop:
 
 - **`WHO: user`** (held guides): Stage 2 saved a multi-version guide, or an other-console guide while fewer than 3 same-console guides exist. Ask the user once about every guide NEXT lists (title, what consoles it names, what the Stage 2 report says about it), then run `npm run rw:collect -- <id> --id <sourceId> --approve` (use it) or `--decline` (keep it unused) for each, then `rw:chunk`. `rw:auto` stops here too.
 
+**Blocked guides** (a `BLOCKED GUIDE:` line in the Stage 2 report, `_fewer_guides.txt` or `_blocked_guides.txt`): GameFAQs and other sites sometimes show a Cloudflare check the headless browser cannot pass. Ask the user once whether to fetch the guide through their own Chrome, together with any held-guide questions. If yes (Claude in Chrome):
+1. Open the guide URL in a new tab. If the security check shows, ask the user to complete it; never click or solve it yourself.
+2. Start `npm run rw:receive -- <id> <sourceId>` in the background. It listens on 127.0.0.1:47045 for one POST and writes `scratch/<id>-<sourceId>.txt`.
+3. In the page, POST the guide text (GameFAQs: `document.querySelector('#faqtext').innerText`; check for `?page=N` links first and send each page) with `fetch('http://127.0.0.1:47045/', {method: 'POST', body: text, targetAddressSpace: 'loopback'})`. Chrome asks the user once to allow the site to reach the local network; that is their click, not yours. A browser blob download does not work here (nothing lands on disk).
+4. Register it with `npm run rw:collect -- <id> "<guide url>" --file scratch/<id>-<sourceId>.txt --id <sourceId> --site … --title … --author …` (the URL is required: it is the published link), then `rw:chunk`. Close the tab.
+A console hold on such a guide is decided like any other held guide.
+
 Fewer agents, fewer questions:
 - When `rw:verify` passes (exit 0), go straight to Stages 6–7: that agent does the alias, corroboration and possible-conflict cleanup first (route-planner skill, "Step 0"). Spawn a separate Stage 5 agent only for real conflicts (exit 2).
 - Unsupported achievements: the agent that finds them searches for a source itself before reporting. Ask the user once, with everything that is still unsupported, and keep going on other work while they decide.

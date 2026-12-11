@@ -17,8 +17,9 @@ Usage:
     # Multi-page guides: call once per page with --append to build one source
     python scripts/pipeline/collect_source.py <gameId> <page2-url> --id neo1 --append
 
-    # Register text you already saved by hand (never agent fetch-tool output; see ra-source-collector "Blocked Sites")
-    python scripts/pipeline/collect_source.py <gameId> --file path/to/text.txt --id wiki1 --site Fandom --title "..."
+    # Register text you already saved by hand (never agent fetch-tool output; see ra-source-collector "Blocked Sites").
+    # The URL is required: it is the public link shown in the walkthrough's source list.
+    python scripts/pipeline/collect_source.py <gameId> <page url> --file path/to/text.txt --id wiki1 --site Fandom --title "..."
 """
 from __future__ import annotations
 
@@ -149,6 +150,16 @@ PLATFORMS: dict[str, str] = {
     "mobile": r"\bios\b|\bandroid\b|iphone",
 }
 
+# Console names that are also ordinary words (a planet, an animal, a book of the Bible). In a guide for
+# another console they count only with the maker's name: 7045 (a quiz game) was held as "other-console"
+# because its answer key says "Saturn" and "Jaguar". A guide for that console itself still counts the bare word.
+AMBIGUOUS_PLATFORMS: dict[str, str] = {
+    "saturn": r"sega saturn",
+    "jaguar": r"atari jaguar",
+    "lynx": r"atari lynx",
+    "genesis": r"sega genesis|mega ?drive",
+}
+
 # RetroAchievements console name (01_achievements.json "console") -> platform id
 RA_CONSOLE = [
     (r"^snes|super nintendo|super famicom", "snes"),
@@ -222,7 +233,10 @@ def classify_platform(text: str, target: str | None, title: str = "") -> dict | 
     if not target:
         return None
     low = text.lower()
-    counts = {k: len(re.findall(p, low)) for k, p in PLATFORMS.items()}
+    counts = {
+        k: len(re.findall(AMBIGUOUS_PLATFORMS[k] if k in AMBIGUOUS_PLATFORMS and k != target else p, low))
+        for k, p in PLATFORMS.items()
+    }
     if not re.search(DX_EDITION, title.lower()):
         counts["dx-edition"] = len(re.findall(DX_EDITION, low))
     counts = {k: n for k, n in counts.items() if n}
@@ -309,6 +323,13 @@ def main() -> None:
         return
     if not args.url and not args.file:
         ap.error("Provide a URL or --file")
+    # The url is published in the walkthrough's source list. A local path there leaks the user's folder
+    # names (7045 and 1005 both shipped C:\Users\... paths), so --file needs the page the text came from.
+    if args.file and not args.url:
+        ap.error("--file needs the page the text came from as the URL argument "
+                 "(rw:collect -- <gameId> <page url> --file <path> ...); it is the source's public link")
+    if args.url and not re.match(r"https?://", args.url):
+        ap.error(f"URL must start with http:// or https:// (got {args.url!r}); local paths are never stored as a source link")
     manifest = []
     if os.path.exists(manifest_path):
         with open(manifest_path, encoding="utf-8-sig") as fh:
@@ -322,7 +343,7 @@ def main() -> None:
 
     image_url = args.image_url
     if args.kind == "map":
-        origin = args.url or (os.path.abspath(args.file) if args.file else "")
+        origin = args.url
         if not image_url and "gamefaqs.gamespot.com" in origin and "/map/" in origin:
             m_id = re.search(r"/map/(\d+)", origin)
             if m_id:
@@ -331,7 +352,7 @@ def main() -> None:
     elif args.file:
         with open(args.file, encoding="utf-8-sig", errors="replace") as fh:
             text = fh.read()
-        origin = args.url or os.path.abspath(args.file)
+        origin = args.url
     elif "gamefaqs.gamespot.com" in args.url:
         text = fetch_gamefaqs(args.url)
         origin = args.url

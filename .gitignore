@@ -100,6 +100,9 @@ dist
 ehthumbs.db
 Thumbs.db
 
+# Pipeline scratch files (rw:receive output, hand-saved guide text)
+scratch/
+
 # Python bytecode
 __pycache__/
 *.pyc

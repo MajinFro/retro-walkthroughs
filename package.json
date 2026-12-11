@@ -40,6 +40,7 @@
     "rw:analyze": "tsx scripts/pipeline/analyze.ts",
     "rw:find-guides": "python scripts/pipeline/search_guides.py",
     "rw:browse": "python scripts/pipeline/browse_page.py",
+    "rw:receive": "node scripts/pipeline/receive-text.mjs",
     "rw:sync-skills": "node scripts/sync-claude-skills.mjs",
     "rw:crlf": "node scripts/to-crlf.mjs"
   },

@@ -274,6 +274,8 @@ npm run rw:find-guides -- "<game title>"
 npm run rw:browse -- "<any url>" --links --grep "<game>"   # read non-GameFAQs sites/atlases
 npm run rw:maps -- <gameId> --dry-run   # list the game's VGMaps maps; drop --dry-run to register them
 npm run rw:collect -- <gameId> "<url>" --id gf1 --site GameFAQs --title "<guide title>" --author "<author>"
+npm run rw:receive -- <gameId> gf2   # Cloudflare-blocked guide: receive its text from the user's Chrome tab (generate-walkthrough "Blocked guides")
+npm run rw:collect -- <gameId> "<url>" --file scratch/<gameId>-gf2.txt --id gf2 --site GameFAQs --title "<guide title>"   # register saved text; the URL is required
 npm run rw:collect -- <gameId> --id gf2 --approve     # the user approved a held (multi-version / other-console) guide
 npm run rw:collect -- <gameId> --id gf2 --decline     # keep it saved but unused
 npm run rw:collect -- <gameId> --id gf2 --hold multi  # hold a guide whose intro shows it covers other versions
