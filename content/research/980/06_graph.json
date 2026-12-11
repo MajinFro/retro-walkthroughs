@@ -1,0 +1,1480 @@
+{
+  "nodes": [
+    {
+      "id": "Camelot",
+      "label": "Camelot Castle",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-7-4",
+        "gf1-8-6",
+        "wiki1-7-1"
+      ]
+    },
+    {
+      "id": "Forest_Camelot",
+      "label": "Forest near Camelot and Castle Tintagel",
+      "kind": "area",
+      "fact_ids": [
+        "checklist-characters-1-5",
+        "gf1-40-6"
+      ]
+    },
+    {
+      "id": "Lady_Lake",
+      "label": "Lady of the Lake",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-7-2",
+        "gf1-11-1"
+      ]
+    },
+    {
+      "id": "Wall_Flames",
+      "label": "Wall of Flames",
+      "kind": "area",
+      "fact_ids": [
+        "wiki1-2-1",
+        "wiki1-2-2"
+      ]
+    },
+    {
+      "id": "Shield_Heights",
+      "label": "Shield Heights",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-9-1",
+        "gf1-9-4"
+      ]
+    },
+    {
+      "id": "Castle_Tintagel",
+      "label": "Castle Tintagel",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-12-1",
+        "gf1-13-2",
+        "gf1-13-3"
+      ]
+    },
+    {
+      "id": "Welton",
+      "label": "Welton Village",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-15-1",
+        "wiki1-2-3",
+        "gf1-18-5"
+      ]
+    },
+    {
+      "id": "Blacksmith",
+      "label": "Blacksmith",
+      "kind": "area",
+      "fact_ids": [
+        "wiki1-2-8"
+      ]
+    },
+    {
+      "id": "Cliffs_Ocean",
+      "label": "Cliffs by the Ocean",
+      "kind": "area",
+      "fact_ids": [
+        "wiki1-2-15"
+      ]
+    },
+    {
+      "id": "Gruesome_Keep",
+      "label": "Gruesome Keep",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-16-1",
+        "gf1-16-4",
+        "wiki1-2-21"
+      ]
+    },
+    {
+      "id": "Blinders_Way",
+      "label": "Blinder's Way",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-18-7",
+        "wiki1-3-5"
+      ]
+    },
+    {
+      "id": "Castle_Sanguine",
+      "label": "Castle Sanguine",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-19-1",
+        "gf1-19-2",
+        "wiki1-3-7"
+      ]
+    },
+    {
+      "id": "Swamp",
+      "label": "Swamp of Zagar",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-21-2",
+        "wiki1-4-3"
+      ]
+    },
+    {
+      "id": "Mountains_W_Swamp",
+      "label": "Mountains west of the Swamp of Zagar",
+      "kind": "area",
+      "fact_ids": [
+        "checklist-characters-1-14",
+        "gf1-40-30"
+      ]
+    },
+    {
+      "id": "Castle_Stone",
+      "label": "Castle Stone",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-23-1"
+      ]
+    },
+    {
+      "id": "Northern_Forest",
+      "label": "Northern Forest",
+      "kind": "area",
+      "fact_ids": [
+        "wiki1-5-3",
+        "wiki1-5-18"
+      ]
+    },
+    {
+      "id": "Castle_Vilor",
+      "label": "Castle Vilor",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-27-2",
+        "wiki1-5-19"
+      ]
+    },
+    {
+      "id": "Crownhorn",
+      "label": "Crownhorn Village",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-28-3",
+        "wiki1-6-4"
+      ]
+    },
+    {
+      "id": "Pixie_Forest",
+      "label": "Pixie Forest",
+      "kind": "area",
+      "fact_ids": [
+        "wiki1-6-8",
+        "wiki1-6-13"
+      ]
+    },
+    {
+      "id": "Rocky_Mountains",
+      "label": "Rocky Mountains",
+      "kind": "area",
+      "fact_ids": [
+        "wiki1-6-10",
+        "wiki1-6-11"
+      ]
+    },
+    {
+      "id": "Underwater_Cave",
+      "label": "Underwater Cave",
+      "kind": "area",
+      "fact_ids": [
+        "wiki1-6-15",
+        "gf1-29-6"
+      ]
+    },
+    {
+      "id": "Cape_of_Death",
+      "label": "Cape of Death",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-30-5",
+        "wiki1-6-21",
+        "wiki1-6-22"
+      ]
+    },
+    {
+      "id": "Fall_Forest",
+      "label": "Fall Forest",
+      "kind": "area",
+      "fact_ids": [
+        "wiki1-7-2",
+        "gf1-32-3"
+      ]
+    },
+    {
+      "id": "Castle_Basement",
+      "label": "Castle Basement",
+      "kind": "area",
+      "fact_ids": [
+        "wiki1-7-15",
+        "wiki1-7-26",
+        "gf1-32-8"
+      ]
+    },
+    {
+      "id": "Blackroot_Keep",
+      "label": "Blackroot Keep",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-32-10",
+        "wiki1-7-14"
+      ]
+    },
+    {
+      "id": "Dark_Citadel",
+      "label": "Dark Citadel",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-32-10",
+        "wiki1-7-18"
+      ]
+    },
+    {
+      "id": "Hadrians_Wall",
+      "label": "Hadrian's Wall",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-34-5",
+        "gf1-34-3"
+      ]
+    },
+    {
+      "id": "Dark_Forest",
+      "label": "Dark Forest",
+      "kind": "area",
+      "fact_ids": [
+        "wiki1-8-4",
+        "gf1-36-1"
+      ]
+    },
+    {
+      "id": "Graveyard",
+      "label": "Graveyard",
+      "kind": "area",
+      "fact_ids": [
+        "wiki1-8-12",
+        "wiki1-8-13"
+      ]
+    },
+    {
+      "id": "Plain_Dead",
+      "label": "Plain of the Dead",
+      "kind": "area",
+      "fact_ids": [
+        "wiki1-8-17",
+        "gf1-36-4"
+      ]
+    },
+    {
+      "id": "Town_Dead",
+      "label": "Town of the Dead",
+      "kind": "area",
+      "fact_ids": [
+        "gf1-36-8",
+        "wiki1-8-16"
+      ]
+    },
+    {
+      "id": "Stone_Gardens",
+      "label": "Stone Gardens",
+      "kind": "area",
+      "fact_ids": [
+        "wiki1-8-28",
+        "gf1-37-1"
+      ]
+    },
+    {
+      "id": "Young_Dragon",
+      "label": "Young Dragon (Shield Heights)",
+      "kind": "boss",
+      "fact_ids": [
+        "checklist-enemies-2-1",
+        "gf1-10-2"
+      ]
+    },
+    {
+      "id": "Warlord_Spike",
+      "label": "Warlord Spike",
+      "kind": "boss",
+      "fact_ids": [
+        "gf1-14-2",
+        "checklist-enemies-2-4"
+      ]
+    },
+    {
+      "id": "Warlord_Bash",
+      "label": "Warlord Bash",
+      "kind": "boss",
+      "fact_ids": [
+        "gf1-17-1",
+        "gf1-17-3"
+      ]
+    },
+    {
+      "id": "Warlord_Blinder",
+      "label": "Warlord Blinder",
+      "kind": "boss",
+      "fact_ids": [
+        "gf1-20-2",
+        "checklist-enemies-2-9"
+      ]
+    },
+    {
+      "id": "Warlord_Hammer",
+      "label": "Warlord Hammer",
+      "kind": "boss",
+      "fact_ids": [
+        "checklist-enemies-2-11",
+        "gf1-24-2"
+      ]
+    },
+    {
+      "id": "Warlord_Lucan",
+      "label": "Warlord Lucan",
+      "kind": "boss",
+      "fact_ids": [
+        "gf1-27-3",
+        "checklist-enemies-2-13"
+      ]
+    },
+    {
+      "id": "Warlord_Slasher",
+      "label": "Warlord Slasher",
+      "kind": "boss",
+      "fact_ids": [
+        "gf1-31-1",
+        "gf1-31-4"
+      ]
+    },
+    {
+      "id": "Ogre",
+      "label": "Ogre (giant tree)",
+      "kind": "boss",
+      "fact_ids": [
+        "wiki1-7-10",
+        "wiki1-7-11"
+      ]
+    },
+    {
+      "id": "Warlord_Viper",
+      "label": "Warlord Viper",
+      "kind": "boss",
+      "fact_ids": [
+        "gf1-33-2",
+        "gf1-33-3",
+        "wiki1-7-20"
+      ]
+    },
+    {
+      "id": "Morgana",
+      "label": "Morgana",
+      "kind": "boss",
+      "fact_ids": [
+        "gf1-38-1",
+        "wiki1-8-32"
+      ]
+    },
+    {
+      "id": "Excalibur",
+      "label": "Excalibur",
+      "kind": "key_item",
+      "fact_ids": [
+        "gf1-11-1",
+        "gf1-6-3"
+      ]
+    },
+    {
+      "id": "Pendragon_Shield",
+      "label": "Pendragon Shield",
+      "kind": "key_item",
+      "fact_ids": [
+        "gf1-10-3",
+        "checklist-characters-1-2"
+      ]
+    },
+    {
+      "id": "Elemental_Keys",
+      "label": "Four Elemental Keys",
+      "kind": "key_item",
+      "fact_ids": [
+        "gf1-5-3",
+        "gf1-5-4",
+        "gf1-5-5",
+        "gf1-5-6"
+      ]
+    },
+    {
+      "id": "Mordraine_Crystal",
+      "label": "Mordraine's Crystal",
+      "kind": "key_item",
+      "fact_ids": [
+        "checklist-quest-items-1-14",
+        "gf1-29-10"
+      ]
+    },
+    {
+      "id": "Staff",
+      "label": "Staff of Rhiothamus (6 pieces)",
+      "kind": "key_item",
+      "fact_ids": [
+        "wiki1-7-25",
+        "gf1-32-2"
+      ]
+    },
+    {
+      "id": "Staff_Glitch",
+      "label": "Collect all 6 Staff pieces before Viper",
+      "kind": "missable",
+      "fact_ids": [
+        "wiki1-7-6",
+        "wiki1-7-5"
+      ]
+    },
+    {
+      "id": "Ach_628522",
+      "label": "Wise as the Sphinx",
+      "kind": "achievement",
+      "achievement_id": 628522
+    },
+    {
+      "id": "Ach_629035",
+      "label": "The Best Offense Is DEFENSE!",
+      "kind": "achievement",
+      "achievement_id": 629035
+    },
+    {
+      "id": "Ach_629036",
+      "label": "Robin Hood's Challenge",
+      "kind": "achievement",
+      "achievement_id": 629036
+    },
+    {
+      "id": "Ach_629254",
+      "label": "Excalibur! Be My Strength!",
+      "kind": "achievement",
+      "achievement_id": 629254
+    },
+    {
+      "id": "Ach_630365",
+      "label": "1 Down, 11 to Go!",
+      "kind": "achievement",
+      "achievement_id": 630365
+    },
+    {
+      "id": "Ach_630366",
+      "label": "Guillaume Tell's Challenge",
+      "kind": "achievement",
+      "achievement_id": 630366
+    },
+    {
+      "id": "Ach_630367",
+      "label": "Spike Failed the Sphinx's Riddle",
+      "kind": "achievement",
+      "achievement_id": 630367
+    },
+    {
+      "id": "Ach_630403",
+      "label": "Precise as a Kraken",
+      "kind": "achievement",
+      "achievement_id": 630403
+    },
+    {
+      "id": "Ach_630404",
+      "label": "Walking Simulator Act. 1 Complete",
+      "kind": "achievement",
+      "achievement_id": 630404
+    },
+    {
+      "id": "Ach_630405",
+      "label": "Simon Says... Don't Move!",
+      "kind": "achievement",
+      "achievement_id": 630405
+    },
+    {
+      "id": "Ach_630406",
+      "label": "Arjuna's Challenge",
+      "kind": "achievement",
+      "achievement_id": 630406
+    },
+    {
+      "id": "Ach_630407",
+      "label": "Sharp as an Eagle",
+      "kind": "achievement",
+      "achievement_id": 630407
+    },
+    {
+      "id": "Ach_630408",
+      "label": "You Can't See Me Now!",
+      "kind": "achievement",
+      "achievement_id": 630408
+    },
+    {
+      "id": "Ach_630409",
+      "label": "Houyi's Challenge",
+      "kind": "achievement",
+      "achievement_id": 630409
+    },
+    {
+      "id": "Ach_630506",
+      "label": "Fearless as a Lion",
+      "kind": "achievement",
+      "achievement_id": 630506
+    },
+    {
+      "id": "Ach_630507",
+      "label": "Fast as Cerberus",
+      "kind": "achievement",
+      "achievement_id": 630507
+    },
+    {
+      "id": "Ach_630508",
+      "label": "Knights of Justice Use the Ban Hammer",
+      "kind": "achievement",
+      "achievement_id": 630508
+    },
+    {
+      "id": "Ach_630509",
+      "label": "Ullr's Challenge",
+      "kind": "achievement",
+      "achievement_id": 630509
+    },
+    {
+      "id": "Ach_630510",
+      "label": "It SPAMtAstic!",
+      "kind": "achievement",
+      "achievement_id": 630510
+    },
+    {
+      "id": "Ach_630518",
+      "label": "Everything but A-MAZE-ing",
+      "kind": "achievement",
+      "achievement_id": 630518
+    },
+    {
+      "id": "Ach_630519",
+      "label": "Whoa, We're Halfway There! Whoa-oh, Living on a Prayer",
+      "kind": "achievement",
+      "achievement_id": 630519
+    },
+    {
+      "id": "Ach_630561",
+      "label": "Another Brick in the Wall",
+      "kind": "achievement",
+      "achievement_id": 630561
+    },
+    {
+      "id": "Ach_630562",
+      "label": "Reckless as a Ram",
+      "kind": "achievement",
+      "achievement_id": 630562
+    },
+    {
+      "id": "Ach_630563",
+      "label": "Lug's Greatest Challenge",
+      "kind": "achievement",
+      "achievement_id": 630563
+    },
+    {
+      "id": "Ach_630571",
+      "label": "Black Cloth, Single Handed Sword, No Shield? Are You Kirito?",
+      "kind": "achievement",
+      "achievement_id": 630571
+    },
+    {
+      "id": "Ach_630668",
+      "label": "Brave as a Falcon",
+      "kind": "achievement",
+      "achievement_id": 630668
+    },
+    {
+      "id": "Ach_630671",
+      "label": "Wild as a Black Panther",
+      "kind": "achievement",
+      "achievement_id": 630671
+    },
+    {
+      "id": "Ach_630672",
+      "label": "Evil Jumpman Vanquished",
+      "kind": "achievement",
+      "achievement_id": 630672
+    },
+    {
+      "id": "Ach_630673",
+      "label": "Okwaho's Challenge",
+      "kind": "achievement",
+      "achievement_id": 630673
+    },
+    {
+      "id": "Ach_630674",
+      "label": "No More Walking Simulator",
+      "kind": "achievement",
+      "achievement_id": 630674
+    },
+    {
+      "id": "Ach_630676",
+      "label": "Snake Way's Reward",
+      "kind": "achievement",
+      "achievement_id": 630676
+    },
+    {
+      "id": "Ach_630677",
+      "label": "Solid as a Wall",
+      "kind": "achievement",
+      "achievement_id": 630677
+    },
+    {
+      "id": "Ach_630686",
+      "label": "This Game Is as Broken as the Staff of Rhinoceros",
+      "kind": "achievement",
+      "achievement_id": 630686
+    },
+    {
+      "id": "Ach_630687",
+      "label": "From Now On, It's a Walk in the Park",
+      "kind": "achievement",
+      "achievement_id": 630687
+    },
+    {
+      "id": "Ach_630688",
+      "label": "How Can I Take a Shield When I Have a Two-Handed Axe?",
+      "kind": "achievement",
+      "achievement_id": 630688
+    },
+    {
+      "id": "Ach_630689",
+      "label": "Nothing in the Head, Everything in the Arms!",
+      "kind": "achievement",
+      "achievement_id": 630689
+    },
+    {
+      "id": "Ach_630690",
+      "label": "As Deft with His Hands as a Snake",
+      "kind": "achievement",
+      "achievement_id": 630690
+    },
+    {
+      "id": "Ach_630755",
+      "label": "Where Did I Find Tone's Shield?",
+      "kind": "achievement",
+      "achievement_id": 630755
+    },
+    {
+      "id": "Ach_630850",
+      "label": "Why Was It Unguarded?",
+      "kind": "achievement",
+      "achievement_id": 630850
+    },
+    {
+      "id": "Ach_631064",
+      "label": "TOUCHDOWN!",
+      "kind": "achievement",
+      "achievement_id": 631064
+    }
+  ],
+  "edges": [
+    {
+      "from": "Camelot",
+      "to": "Forest_Camelot",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-8-5",
+        "gf1-7-4"
+      ]
+    },
+    {
+      "from": "Forest_Camelot",
+      "to": "Lady_Lake",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-7-2",
+        "gf1-8-3"
+      ]
+    },
+    {
+      "from": "Lady_Lake",
+      "to": "Wall_Flames",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-8-6",
+        "wiki1-2-2"
+      ]
+    },
+    {
+      "from": "Wall_Flames",
+      "to": "Shield_Heights",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-9-1"
+      ]
+    },
+    {
+      "from": "Shield_Heights",
+      "to": "Young_Dragon",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-9-4",
+        "checklist-enemies-2-1"
+      ]
+    },
+    {
+      "from": "Young_Dragon",
+      "to": "Pendragon_Shield",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-10-3"
+      ]
+    },
+    {
+      "from": "Pendragon_Shield",
+      "to": "Excalibur",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-11-1"
+      ]
+    },
+    {
+      "from": "Excalibur",
+      "to": "Castle_Tintagel",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-12-1",
+        "gf1-12-2"
+      ]
+    },
+    {
+      "from": "Castle_Tintagel",
+      "to": "Warlord_Spike",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-13-3",
+        "checklist-enemies-2-4"
+      ]
+    },
+    {
+      "from": "Warlord_Spike",
+      "to": "Welton",
+      "kind": "leads_to",
+      "label": "Gates south of the Wall of Flames open",
+      "fact_ids": [
+        "gf1-15-1",
+        "wiki1-2-2"
+      ]
+    },
+    {
+      "from": "Welton",
+      "to": "Blacksmith",
+      "kind": "leads_to",
+      "fact_ids": [
+        "wiki1-2-8",
+        "gf1-15-2"
+      ]
+    },
+    {
+      "from": "Welton",
+      "to": "Cliffs_Ocean",
+      "kind": "leads_to",
+      "fact_ids": [
+        "wiki1-2-15"
+      ]
+    },
+    {
+      "from": "Welton",
+      "to": "Gruesome_Keep",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-15-10",
+        "wiki1-2-21"
+      ]
+    },
+    {
+      "from": "Gruesome_Keep",
+      "to": "Warlord_Bash",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-16-4",
+        "gf1-17-1"
+      ]
+    },
+    {
+      "from": "Warlord_Bash",
+      "to": "Blinders_Way",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-18-1",
+        "wiki1-3-1"
+      ]
+    },
+    {
+      "from": "Blinders_Way",
+      "to": "Castle_Sanguine",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-18-10",
+        "wiki1-3-5"
+      ]
+    },
+    {
+      "from": "Castle_Sanguine",
+      "to": "Warlord_Blinder",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-19-2",
+        "checklist-enemies-2-9"
+      ]
+    },
+    {
+      "from": "Warlord_Blinder",
+      "to": "Swamp",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-21-1",
+        "wiki1-4-2"
+      ]
+    },
+    {
+      "from": "Swamp",
+      "to": "Mountains_W_Swamp",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-25-2",
+        "wiki1-4-8"
+      ]
+    },
+    {
+      "from": "Swamp",
+      "to": "Castle_Stone",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-22-5",
+        "wiki1-4-11"
+      ]
+    },
+    {
+      "from": "Castle_Stone",
+      "to": "Warlord_Hammer",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-23-1",
+        "checklist-enemies-2-11"
+      ]
+    },
+    {
+      "from": "Warlord_Hammer",
+      "to": "Northern_Forest",
+      "kind": "leads_to",
+      "fact_ids": [
+        "wiki1-5-2",
+        "wiki1-5-3"
+      ]
+    },
+    {
+      "from": "Northern_Forest",
+      "to": "Elemental_Keys",
+      "kind": "contains",
+      "fact_ids": [
+        "wiki1-5-8",
+        "gf1-25-8"
+      ]
+    },
+    {
+      "from": "Swamp",
+      "to": "Elemental_Keys",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-25-7",
+        "wiki1-5-13"
+      ]
+    },
+    {
+      "from": "Elemental_Keys",
+      "to": "Castle_Vilor",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-27-2",
+        "gf1-25-3"
+      ]
+    },
+    {
+      "from": "Castle_Vilor",
+      "to": "Warlord_Lucan",
+      "kind": "contains",
+      "fact_ids": [
+        "wiki1-5-19",
+        "checklist-enemies-2-13"
+      ]
+    },
+    {
+      "from": "Warlord_Lucan",
+      "to": "Crownhorn",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-28-2",
+        "gf1-28-3"
+      ]
+    },
+    {
+      "from": "Crownhorn",
+      "to": "Pixie_Forest",
+      "kind": "leads_to",
+      "fact_ids": [
+        "wiki1-6-8"
+      ]
+    },
+    {
+      "from": "Pixie_Forest",
+      "to": "Rocky_Mountains",
+      "kind": "leads_to",
+      "fact_ids": [
+        "wiki1-6-10"
+      ]
+    },
+    {
+      "from": "Crownhorn",
+      "to": "Underwater_Cave",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-29-6",
+        "wiki1-6-15"
+      ]
+    },
+    {
+      "from": "Underwater_Cave",
+      "to": "Mordraine_Crystal",
+      "kind": "contains",
+      "fact_ids": [
+        "checklist-quest-items-1-20",
+        "gf1-29-7"
+      ]
+    },
+    {
+      "from": "Mordraine_Crystal",
+      "to": "Crownhorn",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-29-10",
+        "checklist-quest-items-1-14"
+      ]
+    },
+    {
+      "from": "Rocky_Mountains",
+      "to": "Cape_of_Death",
+      "kind": "leads_to",
+      "fact_ids": [
+        "wiki1-6-21",
+        "gf1-30-4"
+      ]
+    },
+    {
+      "from": "Cape_of_Death",
+      "to": "Warlord_Slasher",
+      "kind": "contains",
+      "fact_ids": [
+        "gf1-30-5",
+        "wiki1-6-22"
+      ]
+    },
+    {
+      "from": "Warlord_Slasher",
+      "to": "Staff",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-32-1",
+        "wiki1-7-25"
+      ]
+    },
+    {
+      "from": "Staff",
+      "to": "Fall_Forest",
+      "kind": "leads_to",
+      "fact_ids": [
+        "wiki1-7-1",
+        "wiki1-7-2"
+      ]
+    },
+    {
+      "from": "Fall_Forest",
+      "to": "Ogre",
+      "kind": "contains",
+      "fact_ids": [
+        "wiki1-7-9",
+        "wiki1-7-10"
+      ]
+    },
+    {
+      "from": "Fall_Forest",
+      "to": "Castle_Basement",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-32-8",
+        "wiki1-7-12"
+      ]
+    },
+    {
+      "from": "Castle_Basement",
+      "to": "Blackroot_Keep",
+      "kind": "leads_to",
+      "fact_ids": [
+        "wiki1-7-26"
+      ]
+    },
+    {
+      "from": "Castle_Basement",
+      "to": "Dark_Citadel",
+      "kind": "leads_to",
+      "fact_ids": [
+        "wiki1-7-15"
+      ]
+    },
+    {
+      "from": "Staff_Glitch",
+      "to": "Warlord_Viper",
+      "kind": "missable_before",
+      "fact_ids": [
+        "wiki1-7-6"
+      ]
+    },
+    {
+      "from": "Dark_Citadel",
+      "to": "Warlord_Viper",
+      "kind": "contains",
+      "fact_ids": [
+        "wiki1-7-18",
+        "wiki1-7-20"
+      ]
+    },
+    {
+      "from": "Warlord_Viper",
+      "to": "Hadrians_Wall",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-34-2",
+        "gf1-34-3"
+      ]
+    },
+    {
+      "from": "Hadrians_Wall",
+      "to": "Dark_Forest",
+      "kind": "leads_to",
+      "fact_ids": [
+        "gf1-34-5"
+      ]
+    },
+    {
+      "from": "Dark_Forest",
+      "to": "Graveyard",
+      "kind": "leads_to",
+      "fact_ids": [
+        "wiki1-8-11"
+      ]
+    },
+    {
+      "from": "Graveyard",
+      "to": "Plain_Dead",
+      "kind": "leads_to",
+      "fact_ids": [
+        "wiki1-8-13",
+        "gf1-36-3"
+      ]
+    },
+    {
+      "from": "Plain_Dead",
+      "to": "Town_Dead",
+      "kind": "leads_to",
+      "fact_ids": [
+        "wiki1-8-17"
+      ]
+    },
+    {
+      "from": "Town_Dead",
+      "to": "Stone_Gardens",
+      "kind": "leads_to",
+      "fact_ids": [
+        "wiki1-8-27",
+        "gf1-36-16"
+      ]
+    },
+    {
+      "from": "Stone_Gardens",
+      "to": "Morgana",
+      "kind": "contains",
+      "fact_ids": [
+        "wiki1-8-31",
+        "wiki1-8-32"
+      ]
+    },
+    {
+      "from": "Forest_Camelot",
+      "to": "Ach_628522",
+      "kind": "unlocks",
+      "fact_ids": [
+        "checklist-characters-1-5",
+        "gf1-8-5"
+      ]
+    },
+    {
+      "from": "Young_Dragon",
+      "to": "Ach_629035",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-10-3",
+        "gf1-40-3"
+      ]
+    },
+    {
+      "from": "Young_Dragon",
+      "to": "Ach_629036",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-10-2",
+        "checklist-enemies-2-2"
+      ]
+    },
+    {
+      "from": "Lady_Lake",
+      "to": "Ach_629254",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-11-1"
+      ]
+    },
+    {
+      "from": "Warlord_Spike",
+      "to": "Ach_630365",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-14-6",
+        "gf1-40-7"
+      ]
+    },
+    {
+      "from": "Warlord_Spike",
+      "to": "Ach_630366",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-14-5",
+        "checklist-enemies-2-5"
+      ]
+    },
+    {
+      "from": "Warlord_Spike",
+      "to": "Ach_630367",
+      "kind": "unlocks",
+      "fact_ids": [
+        "checklist-enemies-2-4",
+        "gf1-14-5"
+      ]
+    },
+    {
+      "from": "Gruesome_Keep",
+      "to": "Ach_630403",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-16-3",
+        "checklist-characters-1-20"
+      ]
+    },
+    {
+      "from": "Warlord_Bash",
+      "to": "Ach_630404",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-18-1",
+        "gf1-40-31"
+      ]
+    },
+    {
+      "from": "Warlord_Bash",
+      "to": "Ach_630405",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-17-3"
+      ]
+    },
+    {
+      "from": "Warlord_Bash",
+      "to": "Ach_630406",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-17-3",
+        "checklist-enemies-2-8"
+      ]
+    },
+    {
+      "from": "Blinders_Way",
+      "to": "Ach_630407",
+      "kind": "unlocks",
+      "fact_ids": [
+        "wiki1-3-4",
+        "checklist-characters-1-11"
+      ]
+    },
+    {
+      "from": "Warlord_Blinder",
+      "to": "Ach_630408",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-20-3",
+        "gf1-40-13"
+      ]
+    },
+    {
+      "from": "Warlord_Blinder",
+      "to": "Ach_630409",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-20-2",
+        "checklist-enemies-2-10"
+      ]
+    },
+    {
+      "from": "Swamp",
+      "to": "Ach_630506",
+      "kind": "unlocks",
+      "fact_ids": [
+        "wiki1-4-5",
+        "checklist-characters-1-17"
+      ]
+    },
+    {
+      "from": "Mountains_W_Swamp",
+      "to": "Ach_630507",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-40-30",
+        "gf1-25-2"
+      ]
+    },
+    {
+      "from": "Warlord_Hammer",
+      "to": "Ach_630508",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-25-1",
+        "gf1-40-28"
+      ]
+    },
+    {
+      "from": "Warlord_Hammer",
+      "to": "Ach_630509",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-24-2",
+        "checklist-enemies-2-12"
+      ]
+    },
+    {
+      "from": "Warlord_Hammer",
+      "to": "Ach_630510",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-24-2",
+        "checklist-enemies-2-12"
+      ]
+    },
+    {
+      "from": "Northern_Forest",
+      "to": "Ach_630518",
+      "kind": "unlocks",
+      "fact_ids": [
+        "wiki1-5-17",
+        "gf1-40-16"
+      ]
+    },
+    {
+      "from": "Warlord_Lucan",
+      "to": "Ach_630519",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-28-1",
+        "gf1-41-3"
+      ]
+    },
+    {
+      "from": "Warlord_Lucan",
+      "to": "Ach_630561",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-22-1",
+        "ra-comments-23-2"
+      ]
+    },
+    {
+      "from": "Crownhorn",
+      "to": "Ach_630562",
+      "kind": "unlocks",
+      "fact_ids": [
+        "wiki1-6-7",
+        "checklist-characters-1-29"
+      ]
+    },
+    {
+      "from": "Crownhorn",
+      "to": "Ach_630563",
+      "kind": "unlocks",
+      "fact_ids": [
+        "wiki1-6-6",
+        "checklist-characters-1-21"
+      ]
+    },
+    {
+      "from": "Rocky_Mountains",
+      "to": "Ach_630571",
+      "kind": "unlocks",
+      "fact_ids": [
+        "wiki1-6-10",
+        "checklist-characters-1-34"
+      ]
+    },
+    {
+      "from": "Underwater_Cave",
+      "to": "Ach_630668",
+      "kind": "unlocks",
+      "fact_ids": [
+        "wiki1-6-17",
+        "gf1-29-8"
+      ]
+    },
+    {
+      "from": "Cape_of_Death",
+      "to": "Ach_630671",
+      "kind": "unlocks",
+      "fact_ids": [
+        "wiki1-6-22",
+        "checklist-characters-1-23"
+      ]
+    },
+    {
+      "from": "Warlord_Slasher",
+      "to": "Ach_630672",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-32-1",
+        "gf1-40-22"
+      ]
+    },
+    {
+      "from": "Warlord_Slasher",
+      "to": "Ach_630673",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-31-4"
+      ]
+    },
+    {
+      "from": "Warlord_Slasher",
+      "to": "Ach_630674",
+      "kind": "unlocks",
+      "fact_ids": [
+        "wiki1-6-24",
+        "gf1-30-3"
+      ]
+    },
+    {
+      "from": "Staff",
+      "to": "Ach_630686",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-32-2",
+        "wiki1-7-25"
+      ]
+    },
+    {
+      "from": "Blackroot_Keep",
+      "to": "Ach_630676",
+      "kind": "unlocks",
+      "fact_ids": [
+        "wiki1-7-14",
+        "gf1-32-13"
+      ]
+    },
+    {
+      "from": "Dark_Citadel",
+      "to": "Ach_630677",
+      "kind": "unlocks",
+      "fact_ids": [
+        "wiki1-7-17",
+        "gf1-41-2"
+      ]
+    },
+    {
+      "from": "Warlord_Viper",
+      "to": "Ach_630687",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-34-1",
+        "wiki1-7-22"
+      ]
+    },
+    {
+      "from": "Warlord_Viper",
+      "to": "Ach_630688",
+      "kind": "unlocks",
+      "fact_ids": [
+        "ra-comments-35-1"
+      ]
+    },
+    {
+      "from": "Warlord_Viper",
+      "to": "Ach_630689",
+      "kind": "unlocks",
+      "fact_ids": [
+        "wiki1-7-19",
+        "gf1-33-4"
+      ]
+    },
+    {
+      "from": "Hadrians_Wall",
+      "to": "Ach_630690",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-34-3",
+        "ra-comments-35-3"
+      ]
+    },
+    {
+      "from": "Hadrians_Wall",
+      "to": "Ach_630755",
+      "kind": "unlocks",
+      "fact_ids": [
+        "wiki1-7-24",
+        "gf1-5-8"
+      ]
+    },
+    {
+      "from": "Dark_Forest",
+      "to": "Ach_630850",
+      "kind": "unlocks",
+      "fact_ids": [
+        "wiki1-8-6",
+        "gf1-35-4"
+      ]
+    },
+    {
+      "from": "Morgana",
+      "to": "Ach_631064",
+      "kind": "unlocks",
+      "fact_ids": [
+        "gf1-39-1",
+        "wiki1-8-32"
+      ]
+    },
+    {
+      "from": "Ach_630686",
+      "to": "Ach_630690",
+      "kind": "requires",
+      "fact_ids": [
+        "wiki1-7-6",
+        "gf1-34-3"
+      ]
+    }
+  ]
+}

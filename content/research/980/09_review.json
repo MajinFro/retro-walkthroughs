@@ -1,0 +1,95 @@
+{
+  "beginner_friendliness": 86,
+  "issues": [
+    {
+      "id": "ISS-1",
+      "severity": "major",
+      "category": "visual-map",
+      "status": "fixed",
+      "file": "08_chapters/00_overview.md",
+      "line": 11,
+      "description": "The registered GameFAQs Overworld Map (map-overworld) was never linked. Added [View Overworld Map] links in the overview's 'Map and getting around' section and in Chapter 1's first forest section."
+    },
+    {
+      "id": "ISS-2",
+      "severity": "critical",
+      "category": "achievement-route",
+      "status": "fixed",
+      "file": "08_chapters/02.md",
+      "line": 145,
+      "description": "'Simon Says... Don't Move!' (Defeat Bash without moving): step 1 told the player to hold position in the center of the room, which a player could read as walking to the center and break the condition. Now says to stay on the spot where control is gained and never walk, since Bash slides left and right past any spot."
+    },
+    {
+      "id": "ISS-3",
+      "severity": "major",
+      "category": "missable",
+      "status": "fixed",
+      "file": "08_chapters/06.md",
+      "line": 12,
+      "description": "The one-session Staff achievement (630686) starts at Slasher's defeat, but Chapter 6 warned about it only after the fight, in a garbled tip ('Before you leave this session, don't.') citing an unrelated fact. Added the session requirement to the pre-fight Missable warning and rewrote the post-fight tip with the correct citations (gf1-32-2, wiki1-7-25, ra-comments-35-3)."
+    },
+    {
+      "id": "ISS-4",
+      "severity": "major",
+      "category": "accuracy",
+      "status": "fixed",
+      "file": "08_chapters/07.md",
+      "line": 38,
+      "description": "The guide claimed the sources disagree on the warp distance (1 vs 2 blocks). They do not: gf1 measures 2 blocks right of the river, wiki1 measures 1 square left of the map's northeast corner. Replaced the invented contradiction with a note that the guides use different landmarks."
+    },
+    {
+      "id": "ISS-5",
+      "severity": "minor",
+      "category": "route-accuracy",
+      "status": "fixed",
+      "file": "08_chapters/06.md",
+      "line": 68,
+      "description": "Lug's Key step dropped the source's condition (Lug grabs the key only when he is in the party). Restored the condition."
+    },
+    {
+      "id": "ISS-6",
+      "severity": "minor",
+      "category": "qa-warning",
+      "status": "fixed",
+      "file": "08_chapters/07.md",
+      "line": 7,
+      "description": "rw:qa counted 3 Point of No Return callouts for 2 roadmap PONRs because the Missable WARNING sat within 6 lines of the first CAUTION. Reordered the two callouts (CAUTION first); no PONR was invented."
+    },
+    {
+      "id": "ISS-7",
+      "severity": "minor",
+      "category": "citation",
+      "status": "fixed",
+      "file": "08_chapters/01.md",
+      "line": 51,
+      "description": "Added citations to the uncited stat-table intro (ch1) and the 'Tone's is the twelfth' line (ch7); added wiki1-7-24 to the ch8 Tone/wall step; reworded the Hammer and Slasher counting caveats (ch4, ch6) so they tie to the cited facts."
+    },
+    {
+      "id": "ISS-8",
+      "severity": "minor",
+      "category": "coverage",
+      "status": "fixed",
+      "file": "08_chapters/01.md",
+      "line": 64,
+      "description": "Roadmap areas 'Forest near Camelot and Castle Tintagel' and 'Young Dragon (Shield Heights)' were never named; added a sourced orientation sentence to the thin first-forest section and named the boss heading after the roadmap label. Removed the awkward 'The full button layout: Unable to verify' line from the overview."
+    },
+    {
+      "id": "ISS-9",
+      "severity": "minor",
+      "category": "boss",
+      "status": "open",
+      "file": "08_chapters/05.md",
+      "line": 227,
+      "description": "'Another Brick in the Wall' (Lucan with Brick) has no documented method: both guides advise leaving Brick behind and the set author only posted a hint (metal clang, patience, about 180 hits). The chapter states this honestly; a full method would need a new source (the author offered the answer on request)."
+    },
+    {
+      "id": "ISS-10",
+      "severity": "minor",
+      "category": "route-accuracy",
+      "status": "fixed",
+      "file": "08_chapters/03.md",
+      "line": 66,
+      "description": "Spot-checked routes against the sources: Blinder's Way warp order (B-L-I-N-D-E-R-S-W-A-Y-K-E-Y) matches wiki1 steps 5-14 and gf1's teleporter list; the lake path (ch1), Castle Stone maze (ch4), Gnome glade pit maze (ch5) and Castle Basement route (ch7) match their sources in order and counts. The rw:qa directions warnings on these steps come from truncated evidence quotes, not wrong steps. No change needed."
+    }
+  ]
+}

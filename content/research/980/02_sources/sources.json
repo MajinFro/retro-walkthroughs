@@ -1,0 +1,125 @@
+[
+  {
+    "id": "ra-comments",
+    "site": "RetroAchievements",
+    "title": "King Arthur and the Knights of Justice — RetroAchievements community comments",
+    "url": "https://retroachievements.org/game/980",
+    "kind": "ra-comments",
+    "file": "ra-comments.txt",
+    "chars": 16331,
+    "collected_at": "2026-12-10T22:56:31.956Z"
+  },
+  {
+    "id": "wiki1",
+    "site": "Flying Omelette",
+    "title": "Merlin's Den walkthrough",
+    "author": null,
+    "url": [
+      "https://flyingomelette.com/koj/guide.html",
+      "https://flyingomelette.com/koj/guide_part2.html",
+      "https://flyingomelette.com/koj/guide_part3.html",
+      "https://flyingomelette.com/koj/guide_part4.html",
+      "https://flyingomelette.com/koj/guide_part5.html",
+      "https://flyingomelette.com/koj/guide_part6.html",
+      "https://flyingomelette.com/koj/guide_part7.html",
+      "https://flyingomelette.com/koj/guide_part8.html",
+      "https://flyingomelette.com/koj/guide_part9.html"
+    ],
+    "kind": "guide",
+    "file": "wiki1.txt",
+    "chars": 64721,
+    "collected_at": "2026-12-10T22:57:41.207258+00:00",
+    "platform": {
+      "target": "snes",
+      "match": "same",
+      "counts": {
+        "snes": 1
+      }
+    }
+  },
+  {
+    "id": "gf1",
+    "site": "GameFAQs",
+    "title": "Guide and Walkthrough",
+    "author": "_Azel_",
+    "url": "https://gamefaqs.gamespot.com/snes/588420-king-arthur-and-the-knights-of-justice/faqs/10054",
+    "kind": "guide",
+    "file": "gf1.txt",
+    "chars": 85598,
+    "collected_at": "2026-12-10T22:58:38.610578+00:00",
+    "platform": {
+      "target": "snes",
+      "match": "same",
+      "counts": {
+        "snes": 5,
+        "ps1": 2,
+        "nes": 1,
+        "genesis": 1
+      }
+    }
+  },
+  {
+    "id": "checklist-quest-items",
+    "site": "Almar's Guides",
+    "title": "Quest Items",
+    "author": null,
+    "url": "https://almarsguides.com/retro/walkthroughs/snes/games/kingarthurandtheknightsofjustice/misc/lists/quest-items/",
+    "kind": "guide",
+    "file": "checklist-quest-items.txt",
+    "chars": 6549,
+    "collected_at": "2026-12-10T22:59:33.479462+00:00",
+    "platform": {
+      "target": "snes",
+      "match": "same",
+      "counts": {
+        "snes": 3
+      }
+    }
+  },
+  {
+    "id": "checklist-characters",
+    "site": "Almar's Guides",
+    "title": "Characters",
+    "author": null,
+    "url": "https://almarsguides.com/retro/walkthroughs/snes/games/kingarthurandtheknightsofjustice/misc/lists/characters/",
+    "kind": "guide",
+    "file": "checklist-characters.txt",
+    "chars": 5779,
+    "collected_at": "2026-12-10T22:59:38.241361+00:00",
+    "platform": {
+      "target": "snes",
+      "match": "same",
+      "counts": {
+        "snes": 3
+      }
+    }
+  },
+  {
+    "id": "map-overworld",
+    "site": "GameFAQs",
+    "title": "Overworld Map",
+    "author": "Percival222",
+    "url": "https://gamefaqs.gamespot.com/snes/588420-king-arthur-and-the-knights-of-justice/map/23993-overworld-map",
+    "kind": "map",
+    "file": "map-overworld.txt",
+    "chars": 262,
+    "collected_at": "2026-12-10T22:59:39.118959+00:00",
+    "image_url": "https://gamefaqs.gamespot.com/snes/588420-king-arthur-and-the-knights-of-justice/map/23993?raw=1"
+  },
+  {
+    "id": "checklist-enemies",
+    "site": "Flying Omelette",
+    "title": "Merlin's Den enemies and boss strategy",
+    "author": null,
+    "url": "https://flyingomelette.com/koj/enemies.html",
+    "kind": "guide",
+    "file": "checklist-enemies.txt",
+    "chars": 17306,
+    "collected_at": "2026-12-10T23:03:54.556469+00:00",
+    "platform": {
+      "target": "snes",
+      "match": "unknown",
+      "counts": {}
+    }
+  }
+]

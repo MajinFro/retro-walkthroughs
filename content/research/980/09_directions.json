@@ -1,0 +1,128 @@
+{
+  "generated_at": "2026-12-10T23:15:32.581Z",
+  "chapters": {
+    "1": {
+      "hash": "c4a0f8996d04",
+      "findings": []
+    },
+    "2": {
+      "hash": "9b3f55e28037",
+      "findings": []
+    },
+    "3": {
+      "hash": "5d572a460786",
+      "findings": [
+        {
+          "line": 75,
+          "text": "6. **E:** Of the four warps, take the left one, which looks like a letter \"n\" squeezed in a vice .",
+          "issue": "None of the quotes reach the E warp or state taking the left of four warps shaped like an \"n\" squeezed in a vice."
+        },
+        {
+          "line": 76,
+          "text": "7. **R:** Go east to the trail and follow it southwest. At the fork, keep going south until you reach the gate with a bl",
+          "issue": "None of the quotes reach the R warp or state the route through the fork, blue-orb gate, clearing, hidden path, and happy face warp."
+        },
+        {
+          "line": 77,
+          "text": "8. **S:** Take the upper warp, which looks like the medical profession symbol .",
+          "issue": "None of the quotes reach the S warp or mention taking the upper warp shaped like the medical profession symbol."
+        },
+        {
+          "line": 78,
+          "text": "9. **Reach the next warps:** Walk straight west through the secret passage to the trail. Go south and take the first tra",
+          "issue": "None of the quotes state walking west through a secret passage to the trail, taking the first trail east around the bend, or walking up through a hidden passage in the upper line of trees."
+        },
+        {
+          "line": 79,
+          "text": "10. **W:** Go north to the upside-down letter \"R\" and take it. It is on the left of the circle of trees . You can also s",
+          "issue": "No quote states that the W warp is on the left of the circle of trees."
+        },
+        {
+          "line": 80,
+          "text": "11. **A:** In the ring of trees, take the left warp, a \"NO SMOKING\" crossout with two wavy arms .",
+          "issue": "None of the quotes reach the A warp or mention taking the left warp shaped like a \"NO SMOKING\" crossout with two wavy arms."
+        },
+        {
+          "line": 81,
+          "text": "12. **Y:** Take the only warp, which brings you to Castle Sanguine .",
+          "issue": "None of the quotes reach the Y warp or state that taking the only warp brings you to Castle Sanguine."
+        },
+        {
+          "line": 88,
+          "text": "14. **E:** Take the \"N\"-in-a-vice warp, **not** the italicized \"e\" . Another guide calls the correct one the right telep",
+          "issue": "No quote states that the correct E warp is the right teleporter."
+        }
+      ]
+    },
+    "4": {
+      "hash": "88a7aafdcdd5",
+      "findings": [
+        {
+          "line": 149,
+          "text": "8. Right after that there is one more fork. Head **left**, then to the door. Warlord Hammer is behind it, so check your ",
+          "issue": "The quotes are truncated before stating to head left to the door or that Warlord Hammer is behind it, so those route actions and location are unsupported."
+        }
+      ]
+    },
+    "5": {
+      "hash": "a3176025edd9",
+      "findings": [
+        {
+          "line": 142,
+          "text": "9. Go straight right, up against the large bush, then go south to the pedestal .",
+          "issue": "The quotes do not mention going straight right up against a large bush or going south to the pedestal."
+        },
+        {
+          "line": 139,
+          "text": "6. Walk straight up to the wall of bushes .",
+          "issue": "Neither quote states walking straight up to the wall of bushes because both quotes cut off earlier in the maze."
+        },
+        {
+          "line": 140,
+          "text": "7. Walk right and stop just before the tree's shadow. **Do not touch the shadow** .",
+          "issue": "Neither quote states walking right and stopping before the tree's shadow because both quotes cut off earlier in the maze."
+        },
+        {
+          "line": 141,
+          "text": "8. Walk down until you are just left of the solitary clump of grass .",
+          "issue": "Neither quote states walking down until just left of the solitary clump of grass because both quotes cut off earlier in the maze."
+        }
+      ]
+    },
+    "6": {
+      "hash": "6aaa2f1b01e4",
+      "findings": [
+        {
+          "line": 68,
+          "text": "3. Go inside and let Lug grab his Key of Truth. You warp back to Camelot .",
+          "issue": "The quotes state that Lug grabs the Key of Truth and you warp back to Camelot only if Lug is in your party, whereas the step turns this condition into an unconditional statement."
+        }
+      ]
+    },
+    "7": {
+      "hash": "1e723245a423",
+      "findings": [
+        {
+          "line": 38,
+          "text": "Another guide suggests warping to the square of forest 2 blocks to the right of the river, then heading straight up into",
+          "issue": "The step claims another source gives 1 block instead of 2 blocks right of the river, whereas the other quote actually says 1 square left of the farthest northeast corner."
+        },
+        {
+          "line": 109,
+          "text": "8. Go left. Ignore the first two passages going up and take the **third** one .",
+          "issue": "No quote mentions going left, ignoring the first two passages going up, or taking the third passage."
+        }
+      ]
+    },
+    "8": {
+      "hash": "17f33bd43571",
+      "findings": [
+        {
+          "line": 18,
+          "text": "1. If the wall is still intact, leave Camelot with Tone in your party. He fixes the Staff and blasts a big hole in Hadri",
+          "issue": "The step adds the condition that Tone must be in your party, which none of the quotes state."
+        }
+      ]
+    }
+  }
+}

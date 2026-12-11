@@ -1,0 +1,276 @@
+{
+  "format": "prose",
+  "true_100_criteria": {
+    "genre": "Action RPG (overhead adventure with party knights)",
+    "categories": [
+      {
+        "name": "Magical Shields",
+        "description": "All 12 Magical Shields: one for each Knight of Justice, including Arthur's Pendragon Shield and Tone's shield (the repaired Staff of Rhiothamus).",
+        "tracked_per_chapter": true
+      },
+      {
+        "name": "Keys of Truth",
+        "description": "All 12 Keys of Truth, each collected by the knight it belongs to, ending with Arthur's key after Morgana.",
+        "tracked_per_chapter": true
+      },
+      {
+        "name": "Staff Pieces",
+        "description": "All 6 pieces of the Staff of Rhiothamus, collected in the same session as Warlord Slasher's defeat and before Warlord Viper.",
+        "tracked_per_chapter": true
+      },
+      {
+        "name": "Boss Challenges",
+        "description": "Every warlord challenge: Shield Attack limits, the no-movement Bash fight, the 10-second Hammer fight, and fighting Spike, Lucan, Slasher and Viper with the knight named in the achievement.",
+        "tracked_per_chapter": true
+      }
+    ],
+    "chapter_checkpoints": ["shields", "keys", "staff pieces", "boss challenges"]
+  },
+  "playthroughs": 1,
+  "playthrough_notes": "One playthrough earns all 40 achievements, in the order the set lists them (the set's author says they follow the game's order). There is no mutual exclusion between achievements, but 16 are missable: the boss challenges must be met during the first win against each warlord, and two Staff achievements need unbroken sessions. The game saves progress only through passwords, and the guide authors warn that visiting places out of order can freeze or corrupt the game, so follow the quest order Merlin gives. Write down every password the game shows, especially the one before each warlord. From Warlord Slasher's defeat until Hadrian's Wall is broken, do not reset, power off or load a password: one achievement needs Slasher and all six Staff pieces in one session, and the next needs Viper and the wall in one session. The password given after Viper already places you after the wall event, so loading it loses the wall achievement. Save states are not allowed in Hardcore, although one guide suggests them for the Viper fight.",
+  "settings_notes": "Hardcore Mode: no save states and no cheat codes (one guide lists an unlimited Shield Attacks code; never use it). Before every Shield Attack challenge, refill Shield Attack orbs on the first screen of Shield Heights (leave the screen and come back to respawn them), but count every orb fired during the challenge fight.",
+  "fact_ids": ["gf1-4-1", "wiki1-1-1", "ra-comments-1-5", "ra-comments-35-3", "ra-comments-35-4", "wiki1-7-6", "gf1-9-3", "wiki1-2-1"],
+  "counter_totals": { "Magical Shields": 12, "Keys of Truth": 12, "Staff Pieces": 6 },
+  "missables": [
+    {
+      "achievement_id": 629036,
+      "label": "Robin Hood's Challenge: kill the Young Dragon with 20 Shield Attacks or fewer",
+      "deadline": "The first and only fight with the Young Dragon at the top of Shield Heights (chapter 1)",
+      "chapter": 1,
+      "fact_ids": ["gf1-10-2", "checklist-enemies-2-2", "checklist-enemies-2-3", "gf1-9-2"]
+    },
+    {
+      "achievement_id": 629254,
+      "label": "Excalibur without falling in the water",
+      "deadline": "The first crossing of the Lady of the Lake's lake to claim Excalibur (chapter 1)",
+      "chapter": 1,
+      "fact_ids": ["gf1-11-1"]
+    },
+    {
+      "achievement_id": 630366,
+      "label": "Guillaume Tell's Challenge: defeat Warlord Spike with 18 Shield Attacks or fewer",
+      "deadline": "The first win against Warlord Spike in Castle Tintagel (chapter 1)",
+      "chapter": 1,
+      "fact_ids": ["gf1-14-5", "checklist-enemies-2-5", "checklist-enemies-2-6"]
+    },
+    {
+      "achievement_id": 630367,
+      "label": "Defeat Warlord Spike with Breeze",
+      "deadline": "The first win against Warlord Spike; bring Breeze so he fights it (chapter 1)",
+      "chapter": 1,
+      "fact_ids": ["checklist-enemies-2-4", "gf1-14-5", "checklist-enemies-2-6"]
+    },
+    {
+      "achievement_id": 630405,
+      "label": "Defeat Warlord Bash without moving",
+      "deadline": "The first win against Warlord Bash in Gruesome Keep (chapter 2)",
+      "chapter": 2,
+      "fact_ids": ["gf1-17-3"]
+    },
+    {
+      "achievement_id": 630406,
+      "label": "Arjuna's Challenge: defeat Warlord Bash with 16 Shield Attacks or fewer",
+      "deadline": "The first win against Warlord Bash in Gruesome Keep (chapter 2)",
+      "chapter": 2,
+      "fact_ids": ["gf1-17-2", "gf1-17-3", "checklist-enemies-2-8"]
+    },
+    {
+      "achievement_id": 630409,
+      "label": "Houyi's Challenge: defeat Warlord Blinder with 20 Shield Attacks or fewer",
+      "deadline": "The first win against Warlord Blinder in Castle Sanguine (chapter 3)",
+      "chapter": 3,
+      "fact_ids": ["gf1-20-2", "checklist-enemies-2-10"]
+    },
+    {
+      "achievement_id": 630509,
+      "label": "Ullr's Challenge: defeat Warlord Hammer with 18 Shield Attacks or fewer",
+      "deadline": "The first win against Warlord Hammer in Castle Stone (chapter 4)",
+      "chapter": 4,
+      "fact_ids": ["gf1-24-2", "checklist-enemies-2-12"]
+    },
+    {
+      "achievement_id": 630510,
+      "label": "It SPAMtAstic!: defeat Warlord Hammer in 10 seconds or less",
+      "deadline": "The first win against Warlord Hammer in Castle Stone (chapter 4)",
+      "chapter": 4,
+      "fact_ids": ["gf1-24-2", "checklist-enemies-2-12"]
+    },
+    {
+      "achievement_id": 630561,
+      "label": "Defeat Warlord Lucan with Brick",
+      "deadline": "The first win against Warlord Lucan in Castle Vilor; bring Brick, against the guides' advice (chapter 5)",
+      "chapter": 5,
+      "fact_ids": ["ra-comments-22-1", "ra-comments-23-2", "ra-comments-23-3", "gf1-27-1"]
+    },
+    {
+      "achievement_id": 630673,
+      "label": "Okwaho's Challenge: defeat Warlord Slasher with 28 Shield Attacks or fewer",
+      "deadline": "The first win against Warlord Slasher in the Cape of Death (chapter 6)",
+      "chapter": 6,
+      "fact_ids": ["gf1-31-4", "gf1-31-3"]
+    },
+    {
+      "achievement_id": 630674,
+      "label": "Defeat Warlord Slasher with Darren",
+      "deadline": "The first win against Warlord Slasher; bring Darren with his shield (chapter 6)",
+      "chapter": 6,
+      "fact_ids": ["gf1-30-3", "wiki1-6-24"]
+    },
+    {
+      "achievement_id": 630686,
+      "label": "Slasher and all six Staff pieces in one session",
+      "deadline": "From Warlord Slasher's defeat (end of chapter 6) until the sixth Staff piece in chapter 7, with no reset, power-off or password load",
+      "chapter": 7,
+      "fact_ids": ["gf1-32-2", "wiki1-7-25", "wiki1-7-6"]
+    },
+    {
+      "achievement_id": 630688,
+      "label": "Viper's first phase without the Magical Shield",
+      "deadline": "The first win against Warlord Viper in the Dark Citadel (chapter 7)",
+      "chapter": 7,
+      "fact_ids": ["ra-comments-35-1", "checklist-enemies-2-18"]
+    },
+    {
+      "achievement_id": 630689,
+      "label": "Defeat Warlord Viper with Trunk",
+      "deadline": "The first win against Warlord Viper in the Dark Citadel (chapter 7)",
+      "chapter": 7,
+      "fact_ids": ["wiki1-7-19", "gf1-33-4", "ra-comments-1-4"]
+    },
+    {
+      "achievement_id": 630690,
+      "label": "Repair the Staff and break Hadrian's Wall in the same session as Viper",
+      "deadline": "Right after Warlord Viper, before any reset or password load (chapter 7)",
+      "chapter": 7,
+      "fact_ids": ["gf1-34-2", "gf1-34-3", "ra-comments-35-3", "ra-comments-35-4"]
+    }
+  ],
+  "ponr": [
+    {
+      "label": "Warlord Viper before all six Staff pieces",
+      "chapter": 7,
+      "warning": "Collect all six Staff pieces before defeating Warlord Viper. Beating him first forces you to collect them again in the next quest, can produce a bad password that stops the second Staff piece from appearing, and loses the one-session Staff achievement.",
+      "fact_ids": ["wiki1-7-6", "wiki1-7-5"]
+    },
+    {
+      "label": "The post-Viper password",
+      "chapter": 7,
+      "warning": "The password shown after Warlord Viper places you after the event that repairs the Staff and breaks Hadrian's Wall. Do not reset or load it before Tone breaks the wall, or the wall achievement is lost.",
+      "fact_ids": ["ra-comments-35-3", "ra-comments-35-4", "gf1-34-3"]
+    },
+    {
+      "label": "Statue of Morgana",
+      "chapter": 8,
+      "warning": "The statue of Morgana in the crypt kills the two knights travelling with Arthur. Every shield and key must already be collected by then; the rest of the game is played alone.",
+      "fact_ids": ["gf1-36-2", "wiki1-8-9"]
+    },
+    {
+      "label": "Morgana",
+      "chapter": 8,
+      "warning": "Defeating Morgana ends the game, so finish everything else first.",
+      "fact_ids": ["gf1-39-2", "gf1-39-1"]
+    }
+  ],
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Excalibur and Breeze's Key (Shield Heights and Castle Tintagel)",
+      "areas": ["Camelot", "Forest_Camelot", "Lady_Lake", "Wall_Flames", "Shield_Heights", "Young_Dragon", "Castle_Tintagel", "Warlord_Spike"],
+      "achievement_ids": [628522, 629035, 629036, 629254, 630365, 630366, 630367],
+      "fact_ids": ["gf1-6-3", "gf1-6-1", "gf1-4-1", "gf1-4-7", "wiki1-1-1", "ra-comments-1-1", "ra-comments-1-2", "ra-comments-1-5", "gf1-8-1", "gf1-8-2", "gf1-8-4", "gf1-8-5", "gf1-12-3", "gf1-12-4", "gf1-12-5", "checklist-quest-items-1-7", "checklist-quest-items-1-10", "checklist-quest-items-1-16", "checklist-quest-items-1-11", "gf1-5-7", "gf1-40-1", "gf1-40-2", "gf1-40-5", "checklist-enemies-1-2", "gf1-9-3"],
+      "counters": { "Magical Shields": 2, "Keys of Truth": 1, "Staff Pieces": 0 },
+      "notes": "Breeze's Magical Shield is in the forest north of Camelot, the screen with the Monkshood: a hidden path in the lower-right corner of the clump of trees leads to it. Bring Breeze to Shield Heights; he fights the Young Dragon alone. Farm Shield Attack orbs on the first screen of Shield Heights first, then count every orb fired in the dragon fight (limit 20). Cross the lake to Excalibur by the exact step list and never step into the water. Take Breeze into Castle Tintagel so he fights Warlord Spike himself (the Breeze achievement) while staying at 18 Shield Attacks or fewer; Spike is only hurt when you hit the warlord, not the tank."
+    },
+    {
+      "n": 2,
+      "title": "Gallop's Key (Welton Village and Gruesome Keep)",
+      "areas": ["Welton", "Blacksmith", "Cliffs_Ocean", "Gruesome_Keep", "Warlord_Bash"],
+      "achievement_ids": [630403, 630404, 630405, 630406],
+      "fact_ids": ["checklist-quest-items-1-1", "checklist-quest-items-1-8", "checklist-quest-items-1-12", "checklist-quest-items-1-23", "checklist-quest-items-1-22", "gf1-40-8", "gf1-40-29", "gf1-15-11"],
+      "counters": { "Magical Shields": 1, "Keys of Truth": 1, "Staff Pieces": 0 },
+      "notes": "Lug's shield lies in the passage into Gruesome Keep: go up at the first intersection, then left. Fight Warlord Bash as Arthur without Gallop (the guide's correction says do not bring him). Stand in the center and do not move at all; fire Shield Attacks as fast as you can, and count them (limit 16). This one fight earns both Bash challenges. Then return with Gallop to pick up his key."
+    },
+    {
+      "n": 3,
+      "title": "Wally's Key (Blinder's Way and Castle Sanguine)",
+      "areas": ["Welton", "Blinders_Way", "Castle_Sanguine", "Warlord_Blinder"],
+      "achievement_ids": [630407, 630408, 630409],
+      "fact_ids": ["gf1-40-11", "gf1-4-8", "gf1-4-12", "gf1-18-2", "gf1-18-3", "gf1-18-4", "gf1-18-5", "gf1-18-9"],
+      "counters": { "Magical Shields": 1, "Keys of Truth": 1, "Staff Pieces": 0 },
+      "notes": "Lift Welton's curse (Emerald, Goblet and Ruby on the church altar) to get the Blinder's Way map. Darren's shield is down the first path to the right after the Blinder's Way gates. Fight Warlord Blinder as Arthur, standing directly below him (the very bottom of the screen is out of his axe's reach), and fire 20 Shield Attacks or fewer. Then go back for Wally and repeat Blinder's Way to take his key."
+    },
+    {
+      "n": 4,
+      "title": "Phil's Key (Swamp of Zagar and Castle Stone)",
+      "areas": ["Swamp", "Mountains_W_Swamp", "Castle_Stone", "Warlord_Hammer"],
+      "achievement_ids": [630506, 630507, 630508, 630509, 630510],
+      "fact_ids": ["gf1-21-5", "wiki1-4-1", "wiki1-4-9", "wiki1-4-10", "gf1-40-26", "gf1-22-6", "gf1-24-5"],
+      "counters": { "Magical Shields": 2, "Keys of Truth": 1, "Staff Pieces": 0 },
+      "notes": "Lancelot's shield is in the swamp, west along the bridge from where the Zug attacked, near two poison frogs. Gallop's shield is in the mountains west of the swamp; the guides do not say it is needed, but it counts for the all-shields achievement. Fight Warlord Hammer as Arthur without Phil: stand in front of him, fire a Shield Attack, sidestep his energy ball, and repeat so he stays in place. Fire at once when the fight starts: the same win must take 10 seconds or less and 18 Shield Attacks or fewer. Then return with Phil for the key."
+    },
+    {
+      "n": 5,
+      "title": "Tone's and Brick's Keys (Gnome Woods and Castle Vilor)",
+      "areas": ["Northern_Forest", "Swamp", "Castle_Vilor", "Warlord_Lucan"],
+      "achievement_ids": [630518, 630519, 630561],
+      "fact_ids": ["wiki1-5-14", "gf1-26-1", "gf1-25-9", "checklist-quest-items-1-6", "checklist-quest-items-1-24", "checklist-quest-items-1-18", "checklist-quest-items-1-21", "gf1-27-1", "gf1-27-4", "ra-comments-22-1", "ra-comments-22-2", "ra-comments-22-3", "ra-comments-22-4", "ra-comments-23-2", "ra-comments-23-3", "gf1-40-14", "gf1-41-1", "gf1-4-5"],
+      "counters": { "Magical Shields": 0, "Keys of Truth": 2, "Staff Pieces": 0 },
+      "notes": "Get the Scroll from the old woman in Welton's north-west house (Welton must already be saved) and bring Tone for his key in the Gnome Woods. Collect the four Elemental Keys before Castle Vilor. Both guides say to leave Brick behind for Warlord Lucan, but the achievement needs Brick, so bring him and fight with him (he has no shield yet). The set's author hints that not every knight fights fairly, that a metal clang means the hit did damage, and that the fight needs patience; one player took about 180 hits."
+    },
+    {
+      "n": 6,
+      "title": "Lug's and Darren's Keys (Crownhorn Village and the Cape of Death)",
+      "areas": ["Crownhorn", "Pixie_Forest", "Rocky_Mountains", "Underwater_Cave", "Cape_of_Death", "Warlord_Slasher"],
+      "achievement_ids": [630562, 630563, 630571, 630668, 630671, 630672, 630673, 630674],
+      "fact_ids": ["gf1-28-2", "wiki1-6-1", "checklist-quest-items-1-13", "checklist-quest-items-1-14", "checklist-quest-items-1-19", "checklist-quest-items-1-20", "gf1-30-1", "gf1-40-20", "gf1-40-23", "gf1-40-32", "gf1-29-4", "gf1-29-8"],
+      "counters": { "Magical Shields": 4, "Keys of Truth": 2, "Staff Pieces": 0 },
+      "notes": "Take Lug and Darren. Trunk's shield and Lug's key are inside Crownhorn Village; Zeke's shield is in the rocky mountains south-west of the village; Wally's shield is in the cave reached by floating down the river into the whirlpool. In the Cape of Death take the rightmost teleporter once for Phil's shield before the correct one (second from the left). Refill to 99 Shield Attacks at Shield Heights first. Darren must fight Warlord Slasher (he has his shield) and use 28 Shield Attacks or fewer; hit Slasher only when he lands. From the moment Slasher falls, do not reset, power off or load a password until Hadrian's Wall is broken in chapter 7."
+    },
+    {
+      "n": 7,
+      "title": "Zeke's and Trunk's Keys, the Staff of Rhiothamus and Hadrian's Wall",
+      "areas": ["Camelot", "Fall_Forest", "Ogre", "Castle_Basement", "Blackroot_Keep", "Dark_Citadel", "Warlord_Viper", "Hadrians_Wall"],
+      "achievement_ids": [630686, 630676, 630677, 630687, 630688, 630689, 630690, 630755],
+      "fact_ids": ["wiki1-7-1", "wiki1-7-24", "wiki1-7-25", "gf1-34-2", "gf1-34-4", "gf1-32-2", "gf1-32-4", "gf1-32-5", "gf1-32-6", "gf1-32-7", "gf1-32-8", "checklist-quest-items-1-3", "checklist-quest-items-1-17", "checklist-characters-1-8", "checklist-characters-1-26", "checklist-characters-1-30", "checklist-characters-1-35", "gf1-40-15", "gf1-41-2", "gf1-5-8", "checklist-enemies-2-18", "checklist-enemies-3-1", "checklist-enemies-3-2", "checklist-enemies-3-3", "checklist-enemies-3-4", "checklist-enemies-3-5", "checklist-enemies-3-6", "ra-comments-1-4", "ra-comments-35-1", "ra-comments-35-2", "ra-comments-35-3", "ra-comments-35-4", "ra-comments-35-5", "ra-comments-35-6", "ra-comments-35-7", "ra-comments-35-8", "ra-comments-35-9", "ra-comments-35-10", "ra-comments-35-11", "ra-comments-35-12", "ra-comments-35-13", "checklist-enemies-1-27"],
+      "counters": { "Magical Shields": 2, "Keys of Truth": 2, "Staff Pieces": 6 },
+      "notes": "This chapter continues the session that began with Warlord Slasher. Merlin gives the first Staff piece; find the other five in the fall forest, the Ogre's giant tree, from the hungry traveller, in Blackroot Keep and in the Dark Citadel, all before Warlord Viper. Take Zeke and Trunk. Zeke's key is at the end of Blackroot Keep; Brick's shield is in the Dark Citadel hallway. Fight Warlord Viper as Trunk. In his first form use only the sword, no Shield Attacks; his second form cannot be hurt by Shield Attacks anyway and needs fully charged sword hits. After Viper, put Lancelot and Tone in the party at Camelot and walk outside: Tone repairs the Staff (his shield, the last of the 12) and blasts Hadrian's Wall. Only then is it safe to stop or use the new password."
+    },
+    {
+      "n": 8,
+      "title": "Lancelot's and Arthur's Keys (Dark Forest, Plain of the Dead and Stone Gardens)",
+      "areas": ["Hadrians_Wall", "Dark_Forest", "Graveyard", "Plain_Dead", "Town_Dead", "Stone_Gardens", "Morgana"],
+      "achievement_ids": [630850, 631064],
+      "fact_ids": ["checklist-quest-items-1-4", "checklist-quest-items-1-5", "checklist-quest-items-1-15", "checklist-quest-items-1-9", "checklist-characters-1-3", "gf1-40-4", "gf1-40-17", "checklist-enemies-3-7", "checklist-enemies-3-8", "checklist-enemies-3-9", "checklist-enemies-3-10", "checklist-enemies-3-11", "checklist-enemies-3-12", "checklist-enemies-3-13", "gf1-39-2"],
+      "counters": { "Magical Shields": 0, "Keys of Truth": 2, "Staff Pieces": 0 },
+      "notes": "Lancelot's key is in the leftmost room of the Dark Forest cave; bring Lancelot. Stock up to 99 Shield Attacks and Healing Herbs at Shield Heights before going on, because Morgana can only be hurt by Shield Attacks fired at her glowing underbelly. The statue of Morgana in the crypt kills Arthur's companions, so Arthur finishes the game alone. Arthur's Key of Truth appears after Morgana."
+    }
+  ],
+  "unverifiable_achievement_ids": [],
+  "open_questions": [
+    {
+      "question": "What does \"N shields attack or less\" count: Shield Attack orbs fired during that boss fight, or something else (hits landed, orbs held)?",
+      "guidance": "No source explains the counter. The guides treat Shield Attacks as orbs used up by each shot, so the route counts every orb fired from the moment the fight starts and stays under the limit: fire only when the target is exposed and never spam. Do not use cheat codes for unlimited orbs.",
+      "chapters": [1, 2, 3, 4, 6]
+    },
+    {
+      "question": "Can a failed boss challenge be retried by loading a password from before the boss?",
+      "guidance": "No source says. Treat each challenge fight as a single attempt: write down the password shown before each warlord, prepare fully (full health, 99 orbs), and play the fight carefully. If a challenge fails, a pre-boss password is the only possible retry, and it is unconfirmed.",
+      "chapters": [1, 2, 3, 4, 5, 6, 7]
+    },
+    {
+      "question": "What ends a \"session\" for the two Staff achievements (Slasher then all Staff pieces; Viper then the wall)?",
+      "guidance": "Assume any reset, power-off or password load ends it. Play from Warlord Slasher's defeat through Hadrian's Wall without stopping, and never load the password shown after Viper until the wall is broken.",
+      "chapters": [6, 7]
+    },
+    {
+      "question": "When does the 10-second timer for Warlord Hammer start, and does \"without moving\" against Bash allow turning or firing?",
+      "guidance": "Unconfirmed. For Hammer, start firing the moment control returns. For Bash, hold position in the center from the start, press only the fire button and never touch the direction pad.",
+      "chapters": [2, 4]
+    },
+    {
+      "question": "What is the reliable way to defeat Warlord Lucan with Brick?",
+      "guidance": "Neither guide covers it; both advise leaving Brick behind. The set's author only hints that not every knight fights fairly, that a metal clang means the hit landed, and that patience is needed. Enter at full health with healing herbs, listen for the clang, and keep attacking.",
+      "chapters": [5]
+    }
+  ]
+}
