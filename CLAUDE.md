@@ -22,6 +22,7 @@ This repo is worked on by both Antigravity and Claude Code. The single source of
 - Never hand-edit script-generated files (`05_verified.json`, `09_qa.json`, `10_score.json`); fix the upstream artifact and re-run the stage.
 - `.env` needs `RA_USERNAME` and `RA_API_KEY`.
 - Commit each game's walkthrough and research (`content/`) separately from pipeline changes (scripts, skills, agents, README), so either can be reverted alone.
+- After a pipeline change to a check or a stage it reads, run `rw:verify`, `rw:plan`, `rw:qa` and `rw:score` on three accepted games in a scratch worktree (`git worktree add`), never in the main checkout. Compare with their committed results: a lower score or a new warning means the change broke something. Say which games were checked in the commit body.
 
 ## Line endings in Claude Code
 
