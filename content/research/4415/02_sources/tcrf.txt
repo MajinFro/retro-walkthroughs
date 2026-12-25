@@ -1,0 +1,69 @@
+
+Risk
+
+
+Developer: Sculptured Software
+Publisher: Parker Brothers
+Platform: Genesis
+Released in US: 1994
+
+
+ This game has hidden development-related text.
+ This game has debugging material.
+
+
+	This page contains no introduction.
+What makes this game notable or what is it about? Are you a bad enough dude to save this article?
+Crash Handler
+
+If the game ever crashes, it'll display this crash handler. The text can be found in the ROM starting at 7CB1C.
+
+User Data
+User Program
+Supervisor Data
+Supervisor Program
+CPU Space
+
+(Unassigned, Reserved)
+Reset
+Reset
+Bus Error
+Address Error
+Illegal Instruction
+Zero Divide
+CHK Instruction
+TRAPV Instruction
+Privilege Violation
+Trace
+LineA Emulator
+LineF Emulator
+Format Error
+Uninitialized Interrupt Vector
+Spurious Interrupt
+Level-1 Interrupt
+Level-2 Interrupt
+Level-3 Interrupt
+Level-4 Interrupt
+Level-5 Interrupt
+Level-6 Interrupt
+Level-7 Interrupt
+Trap-0 Instruction
+Trap-1 Instruction
+Trap-2 Instruction
+Trap-3 Instruction
+Trap-4 Instruction
+Trap-5 Instruction
+Trap-6 Instruction
+Trap-7 Instruction
+Trap-8 Instruction
+Trap-9 Instruction
+Trap-10 Instruction
+Trap-11 Instruction
+(Source: Ferrox)
+Collapse
+v · t · e · r
+The Risk series
+
+Commodore 64	Risk (Virgin Games)
+Genesis	Risk
+Game Boy Advance	Risk, Battleship, Clue

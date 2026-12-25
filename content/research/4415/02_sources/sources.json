@@ -1,0 +1,203 @@
+[
+  {
+    "id": "ra-comments",
+    "site": "RetroAchievements",
+    "title": "Risk — RetroAchievements community comments",
+    "url": "https://retroachievements.org/game/4415",
+    "kind": "ra-comments",
+    "file": "ra-comments.txt",
+    "chars": 6610,
+    "collected_at": "2026-12-25T17:51:10.093Z"
+  },
+  {
+    "id": "wiki-segaretro",
+    "site": "Sega Retro",
+    "title": "Risk (Sega Retro)",
+    "author": null,
+    "url": "https://segaretro.org/Risk",
+    "kind": "guide",
+    "file": "wiki-segaretro.txt",
+    "chars": 12693,
+    "collected_at": "2026-12-25T17:52:51.331510+00:00",
+    "platform": {
+      "target": "genesis",
+      "match": "same",
+      "counts": {
+        "genesis": 10
+      }
+    }
+  },
+  {
+    "id": "review-sega16",
+    "site": "Sega-16",
+    "title": "Risk review",
+    "author": null,
+    "url": "https://www.sega-16.com/?p=20616",
+    "kind": "guide",
+    "file": "review-sega16.txt",
+    "chars": 13170,
+    "collected_at": "2026-12-25T17:53:20.262834+00:00",
+    "platform": {
+      "target": "genesis",
+      "match": "multi",
+      "counts": {
+        "genesis": 8,
+        "arcade": 3,
+        "xbox": 1,
+        "mobile": 1
+      }
+    },
+    "use": true,
+    "decision": "user-approved"
+  },
+  {
+    "id": "review-gl",
+    "site": "The Gamer's Library",
+    "title": "Risk (Genesis) Review",
+    "author": null,
+    "url": "https://www.thegamerslibrary.com/risk-review.html",
+    "kind": "guide",
+    "file": "review-gl.txt",
+    "chars": 5771,
+    "collected_at": "2026-12-25T17:53:27.397044+00:00",
+    "platform": {
+      "target": "genesis",
+      "match": "multi",
+      "counts": {
+        "arcade": 3,
+        "genesis": 2
+      }
+    },
+    "use": true,
+    "decision": "user-approved"
+  },
+  {
+    "id": "checklist-controls",
+    "site": "Almar's Guides",
+    "title": "Risk Controller Layout",
+    "author": null,
+    "url": "https://almarsguides.com/retro/walkthroughs/genesis/games/risk/misc/controls/",
+    "kind": "guide",
+    "file": "checklist-controls.txt",
+    "chars": 3740,
+    "collected_at": "2026-12-25T17:53:33.990674+00:00",
+    "platform": {
+      "target": "genesis",
+      "match": "same",
+      "counts": {
+        "genesis": 3
+      }
+    }
+  },
+  {
+    "id": "review-vizzed",
+    "site": "Vizzed",
+    "title": "Risk review",
+    "author": null,
+    "url": "https://www.vizzed.com/videogames/game.php?id=4716",
+    "kind": "guide",
+    "file": "review-vizzed.txt",
+    "chars": 19130,
+    "collected_at": "2026-12-25T17:54:38.408158+00:00",
+    "platform": {
+      "target": "genesis",
+      "match": "multi",
+      "counts": {
+        "genesis": 15,
+        "arcade": 3,
+        "xbox": 1
+      }
+    },
+    "use": true,
+    "decision": "user-approved"
+  },
+  {
+    "id": "wiki-wp",
+    "site": "Wikipedia",
+    "title": "Risk (video game)",
+    "author": null,
+    "url": "https://www.wikipedia.org/wiki/Risk_(video_game)",
+    "kind": "guide",
+    "file": "wiki-wp.txt",
+    "chars": 91830,
+    "collected_at": "2026-12-25T17:54:45.581037+00:00",
+    "platform": {
+      "target": "genesis",
+      "match": "other",
+      "counts": {
+        "mobile": 9,
+        "xbox": 6,
+        "switch": 5,
+        "ps1": 5,
+        "arcade": 4,
+        "genesis": 3,
+        "gba": 2,
+        "ps2": 2,
+        "pc": 1
+      }
+    },
+    "use": false,
+    "decision": "user-declined"
+  },
+  {
+    "id": "review-gs",
+    "site": "GameSpot",
+    "title": "Risk review",
+    "author": null,
+    "url": "https://www.gamespot.com/reviews/risk-review/1900-2546049/",
+    "kind": "guide",
+    "file": "review-gs.txt",
+    "chars": 7051,
+    "collected_at": "2026-12-25T17:54:53.210499+00:00",
+    "platform": {
+      "target": "genesis",
+      "match": "other",
+      "counts": {
+        "ps1": 6,
+        "n64": 1
+      }
+    },
+    "use": false,
+    "decision": "user-declined"
+  },
+  {
+    "id": "tcrf",
+    "site": "TCRF",
+    "title": "Risk (Genesis)",
+    "author": "TCRF contributors",
+    "url": "https://tcrf.net/Risk_(Genesis)",
+    "kind": "guide",
+    "file": "tcrf.txt",
+    "chars": 1266,
+    "collected_at": "2026-12-25T19:22:03.707314+00:00",
+    "platform": {
+      "target": "genesis",
+      "match": "same",
+      "counts": {
+        "genesis": 2,
+        "gba": 1
+      }
+    }
+  },
+  {
+    "id": "manual",
+    "site": "Sega Retro",
+    "title": "Risk (Genesis) US instruction manual",
+    "author": "Parker Brothers",
+    "url": "https://segaretro.org/images/9/9f/Risk_MD_US_Manual.pdf",
+    "kind": "guide",
+    "file": "manual.txt",
+    "chars": 21762,
+    "collected_at": "2026-12-25T19:27:43.379092+00:00",
+    "platform": {
+      "target": "genesis",
+      "match": "multi",
+      "counts": {
+        "arcade": 7,
+        "genesis": 3
+      }
+    },
+    "use": true,
+    "decision": "user-approved"
+  }
+]

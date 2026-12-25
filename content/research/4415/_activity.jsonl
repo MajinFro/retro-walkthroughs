@@ -1,0 +1,12 @@
+{"at":"2026-12-25T17:51:11.061Z","kind":"step","label":"npm run rw:fetch -- 4415","active_ms":11918,"exit":0}
+{"at":"2026-12-25T17:55:21.271Z","kind":"agent","label":"2 sources","active_ms":229894,"tokens":47189,"tool_uses":23,"model":"sonnet"}
+{"at":"2026-12-25T19:23:20.128Z","kind":"step","label":"npm run rw:extract -- 4415","active_ms":68003,"exit":0}
+{"at":"2026-12-25T19:23:21.932Z","kind":"step","label":"npm run rw:verify -- 4415","active_ms":642,"exit":0}
+{"at":"2026-12-25T19:29:40.560Z","kind":"agent","label":"6-7 route","active_ms":304049,"tokens":103135,"tool_uses":48,"model":"opus"}
+{"at":"2026-12-25T19:29:46.248Z","kind":"step","label":"npm run rw:chunk -- 4415","active_ms":455,"exit":0}
+{"at":"2026-12-25T19:31:02.662Z","kind":"step","label":"npm run rw:extract -- 4415","active_ms":75426,"exit":0}
+{"at":"2026-12-25T19:31:04.157Z","kind":"step","label":"npm run rw:verify -- 4415","active_ms":499,"exit":0}
+{"at":"2026-12-25T19:36:01.350Z","kind":"step","label":"npm run rw:verify -- 4415","active_ms":650,"exit":0}
+{"at":"2026-12-25T19:36:02.095Z","kind":"agent","label":"6-7 route","active_ms":282634,"tokens":90904,"tool_uses":21,"model":"opus"}
+{"at":"2026-12-25T19:37:22.458Z","kind":"step","label":"npm run rw:write -- 4415","active_ms":79839,"exit":0}
+{"at":"2026-12-25T19:40:53.615Z","kind":"agent","label":"9 review","active_ms":194744,"tokens":83545,"tool_uses":46,"model":"opus"}

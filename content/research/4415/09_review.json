@@ -1,0 +1,95 @@
+{
+  "beginner_friendliness": 86,
+  "issues": [
+    {
+      "id": "ISS-1",
+      "severity": "critical",
+      "category": "missable",
+      "status": "fixed",
+      "file": "08_chapters/03.md",
+      "line": 70,
+      "description": "Game one has only five opponents. Nothing stopped the player from eliminating four computers one at a time in Chapter 3, which would make Two Down (663736) impossible in game one. Added a warning: eliminate no more than two computers singly, so a pair is left to eliminate together plus one for the final capture. Chapter 4 now says to do the double elimination while another computer is still in play."
+    },
+    {
+      "id": "ISS-2",
+      "severity": "major",
+      "category": "missable",
+      "status": "fixed",
+      "file": "08_chapters/02.md",
+      "line": 72,
+      "description": "Hold the Line needs an attack by an Expert, but nothing warned against eliminating the only Expert first. Added a warning to keep the Expert alive until Hold the Line pops, repeated it in the Chapter 3 elimination warning, and added a hedge in Chapter 4 on whether an eliminated Expert still counts for Expert Opinion."
+    },
+    {
+      "id": "ISS-3",
+      "severity": "major",
+      "category": "accuracy",
+      "status": "fixed",
+      "file": "08_chapters/04.md",
+      "line": 50,
+      "description": "War Bonds said to 'hold your set until the eighth set'. That cannot be done, because the player must trade on any turn begun with 5 cards. Explained the forced-trade limit, how to keep the hand at 4 or fewer by skipping attacks on some turns, and that the player's own trades also advance the count. Added a worked Grand Army/War Bonds example from the manual's own rules (8 from territories + 7 Asia + 5 North America + 25 set = 45)."
+    },
+    {
+      "id": "ISS-4",
+      "severity": "major",
+      "category": "navigation",
+      "status": "fixed",
+      "file": "08_chapters/03.md",
+      "line": 81,
+      "description": "Spoils of War told the player to check card counts in Statistics, then admitted no source confirms Statistics shows them. Replaced this with a method the sources support: one card per turn on which a player wins a battle, and View Cards shows only your own hand. Pick an opponent that has been winning battles, and note that any later elimination can also earn it."
+    },
+    {
+      "id": "ISS-5",
+      "severity": "major",
+      "category": "navigation",
+      "status": "fixed",
+      "file": "08_chapters/03.md",
+      "line": 47,
+      "description": "The Europe section was 33 words long and had no steps (QA warning). Added four cited steps: stack and fortify on a border territory, attack only with superior numbers, chain captures from the new territory, and note that the bonus needs the continent held at the start of a turn."
+    },
+    {
+      "id": "ISS-6",
+      "severity": "minor",
+      "category": "accuracy",
+      "status": "fixed",
+      "file": "08_chapters/01.md",
+      "line": 42,
+      "description": "Chapter 1 presented Battle View Off as a way to speed up play, but turning it off forces Classic battles and blocks Hold the Line. Added a line telling the player to leave Battle View On until Hold the Line has popped."
+    },
+    {
+      "id": "ISS-7",
+      "severity": "minor",
+      "category": "citation",
+      "status": "fixed",
+      "file": "08_chapters/00_overview.md",
+      "line": 7,
+      "description": "Three citations pointed at the wrong facts. In the overview, continent territory counts cited manual-2-3 (computer strategy) and now cite manual-2-4. In Chapters 2 and 3, the Switch Player warnings cited manual-5-11 and manual-5-10 and now cite manual-5-14."
+    },
+    {
+      "id": "ISS-8",
+      "severity": "minor",
+      "category": "formatting",
+      "status": "fixed",
+      "file": "08_chapters/04.md",
+      "line": 8,
+      "description": "Removed duplicated names such as 'World Conqueror **World Conqueror**' and 'Grand Army (**Grand Army**)' in Chapters 1 and 4. Added the missing Chapter 1 checklist heading (QA warning). Rephrased the Chapter 4 cross-reference to the Chapter 1 setup (QA warning) and the garbled sentence about battle animations with five computers."
+    },
+    {
+      "id": "ISS-9",
+      "severity": "minor",
+      "category": "clarity",
+      "status": "fixed",
+      "file": "08_chapters/05.md",
+      "line": 18,
+      "description": "Replaced the drafting phrase 'The route sets it to Beginner' with a direct instruction. The closing tip claimed View Cards confirms that no set was ever traded, which it cannot do. It now says to count the hand before the final attacking turn."
+    },
+    {
+      "id": "ISS-10",
+      "severity": "minor",
+      "category": "open-question",
+      "status": "fixed",
+      "file": "08_chapters/00_overview.md",
+      "line": 98,
+      "description": "Checked how the chapters handle the roadmap's four open questions. Each one is shown as unconfirmed, with the planner's safe fallback, in the overview and in the chapter it affects: the Arcade defender controller (Ch 2), forced-trade armies for Fresh Recruits and Grand Army (Ch 3, 4), the forced trade on the final capture of the card-free game (Ch 5), and cards from an attack that captures nothing (Ch 5). No source settles any of them, so no change was needed beyond confirming the wording."
+    }
+  ]
+}

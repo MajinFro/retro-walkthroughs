@@ -1,0 +1,4479 @@
+{
+  "generated_at": "2026-12-25T19:36:01.307Z",
+  "inputs": "0098e87811d8be1c",
+  "stats": {
+    "total": 167,
+    "verified": 23,
+    "single_source": 144,
+    "conflict": 0,
+    "resolved": 0,
+    "rejected": 0,
+    "duplicate": 0,
+    "corroborations_accepted": 19,
+    "achievements_total": 23,
+    "achievements_verified": 10,
+    "achievements_single": 13,
+    "achievements_unsupported": 0,
+    "sources": [
+      "checklist-controls",
+      "manual",
+      "review-sega16",
+      "wiki-segaretro",
+      "review-gl",
+      "review-vizzed"
+    ]
+  },
+  "coverage": {
+    "663724": {
+      "title": "Down Under Control",
+      "facts": [
+        "review-sega16-1-4",
+        "wiki-segaretro-3-9"
+      ],
+      "best": "verified"
+    },
+    "663725": {
+      "title": "Southern Hospitality",
+      "facts": [
+        "review-sega16-1-4",
+        "wiki-segaretro-3-12"
+      ],
+      "best": "verified"
+    },
+    "663726": {
+      "title": "Cape to Cairo",
+      "facts": [
+        "wiki-segaretro-3-7"
+      ],
+      "best": "single_source"
+    },
+    "663727": {
+      "title": "Manifest Destiny",
+      "facts": [
+        "wiki-segaretro-3-11"
+      ],
+      "best": "single_source"
+    },
+    "663728": {
+      "title": "Continental System",
+      "facts": [
+        "wiki-segaretro-3-10"
+      ],
+      "best": "single_source"
+    },
+    "663729": {
+      "title": "Land War in Asia",
+      "facts": [
+        "review-sega16-1-4",
+        "wiki-segaretro-3-8"
+      ],
+      "best": "verified"
+    },
+    "663730": {
+      "title": "World Conqueror",
+      "facts": [
+        "manual-1-7",
+        "manual-6-1",
+        "wiki-segaretro-2-3"
+      ],
+      "best": "verified"
+    },
+    "663731": {
+      "title": "Expert Opinion",
+      "facts": [
+        "review-sega16-2-2",
+        "review-vizzed-4-6",
+        "wiki-segaretro-2-5"
+      ],
+      "best": "single_source"
+    },
+    "663732": {
+      "title": "Five-Front War",
+      "facts": [
+        "review-gl-1-13",
+        "review-sega16-2-2",
+        "review-sega16-2-4"
+      ],
+      "best": "single_source"
+    },
+    "663733": {
+      "title": "Rapid Advance",
+      "facts": [
+        "wiki-segaretro-4-1"
+      ],
+      "best": "single_source"
+    },
+    "663734": {
+      "title": "Forced March",
+      "facts": [
+        "wiki-segaretro-4-1"
+      ],
+      "best": "single_source"
+    },
+    "663735": {
+      "title": "One Less General",
+      "facts": [
+        "manual-4-11",
+        "review-sega16-2-1",
+        "wiki-segaretro-2-3"
+      ],
+      "best": "verified"
+    },
+    "663736": {
+      "title": "Two Down",
+      "facts": [
+        "review-sega16-2-1",
+        "wiki-segaretro-3-16"
+      ],
+      "best": "verified"
+    },
+    "663737": {
+      "title": "Spoils of War",
+      "facts": [
+        "manual-4-11",
+        "review-sega16-2-1"
+      ],
+      "best": "verified"
+    },
+    "663738": {
+      "title": "Breaking Through",
+      "facts": [
+        "review-sega16-1-4",
+        "wiki-segaretro-4-1"
+      ],
+      "best": "single_source"
+    },
+    "663739": {
+      "title": "Fresh Recruits",
+      "facts": [
+        "review-sega16-1-4",
+        "wiki-segaretro-3-6",
+        "wiki-segaretro-3-14",
+        "wiki-segaretro-3-17"
+      ],
+      "best": "single_source"
+    },
+    "663740": {
+      "title": "Grand Army",
+      "facts": [
+        "wiki-segaretro-3-6",
+        "wiki-segaretro-3-8",
+        "wiki-segaretro-3-14"
+      ],
+      "best": "verified"
+    },
+    "663741": {
+      "title": "Local Conscription",
+      "facts": [
+        "manual-6-11",
+        "review-sega16-1-7",
+        "wiki-segaretro-3-18"
+      ],
+      "best": "verified"
+    },
+    "663742": {
+      "title": "War Bonds",
+      "facts": [
+        "manual-6-10",
+        "wiki-segaretro-3-14",
+        "wiki-segaretro-3-17"
+      ],
+      "best": "single_source"
+    },
+    "663743": {
+      "title": "Not in the Cards",
+      "facts": [
+        "review-sega16-1-6",
+        "wiki-segaretro-3-16",
+        "wiki-segaretro-3-17"
+      ],
+      "best": "verified"
+    },
+    "663744": {
+      "title": "Hands-On General",
+      "facts": [
+        "review-sega16-3-4",
+        "wiki-segaretro-4-9"
+      ],
+      "best": "single_source"
+    },
+    "663745": {
+      "title": "Against the Odds",
+      "facts": [
+        "review-sega16-3-4"
+      ],
+      "best": "single_source"
+    },
+    "663746": {
+      "title": "Hold the Line",
+      "facts": [
+        "review-sega16-3-5"
+      ],
+      "best": "single_source"
+    }
+  },
+  "possible_conflicts": [],
+  "facts": [
+    {
+      "id": "checklist-controls-1-1",
+      "type": "mechanic",
+      "subject": "D-Pad",
+      "predicate": "controls",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The D-Pad is used to move the cursor, change numbers, and aim cannons.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-controls#1",
+          "quote": "**D-Pad** \\- move the cursor, change numbers, aim cannons",
+          "source_id": "checklist-controls",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-controls"
+      ]
+    },
+    {
+      "id": "checklist-controls-1-2",
+      "type": "mechanic",
+      "subject": "A Button",
+      "predicate": "controls",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The A Button is used to select and enter choices.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-controls#1",
+          "quote": "**A Button** \\- select and enter choices",
+          "source_id": "checklist-controls",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-controls"
+      ]
+    },
+    {
+      "id": "checklist-controls-1-3",
+      "type": "mechanic",
+      "subject": "B Button",
+      "predicate": "controls",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The B Button is used to exit most screens.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-controls#1",
+          "quote": "**B Button** \\- exit most screens",
+          "source_id": "checklist-controls",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-controls"
+      ]
+    },
+    {
+      "id": "checklist-controls-1-4",
+      "type": "mechanic",
+      "subject": "C Button",
+      "predicate": "controls",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The C Button is used when indicated by an on-screen prompt.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-controls#1",
+          "quote": "**C Button** \\- use when indicated by an on-screen prompt",
+          "source_id": "checklist-controls",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-controls"
+      ]
+    },
+    {
+      "id": "checklist-controls-1-5",
+      "type": "mechanic",
+      "subject": "Start Button",
+      "predicate": "controls",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The Start Button calls up the Main Menu to change battle mode.",
+      "evidence": [
+        {
+          "chunk_id": "checklist-controls#1",
+          "quote": "**Start Button** \\- call up the Main Menu (change battle mode)",
+          "source_id": "checklist-controls",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "checklist-controls"
+      ]
+    },
+    {
+      "id": "manual-1-1",
+      "type": "mechanic",
+      "subject": "Controls",
+      "predicate": "triggers",
+      "object": "Main Menu",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Press START to call up the Main Menu.",
+      "evidence": [
+        {
+          "chunk_id": "manual#1",
+          "quote": "START... To call up the Main Menu",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-1-2",
+      "type": "mechanic",
+      "subject": "Controls",
+      "predicate": "triggers",
+      "object": "A Button",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Use the A Button to select and enter all choices.",
+      "evidence": [
+        {
+          "chunk_id": "manual#1",
+          "quote": "A Button... To select and enter all choices",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-1-3",
+      "type": "mechanic",
+      "subject": "Controls",
+      "predicate": "triggers",
+      "object": "B Button",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Use the B Button to exit from most screens and to quit brief on-screen instructions and reminders.",
+      "evidence": [
+        {
+          "chunk_id": "manual#1",
+          "quote": "B Button... To exit from most screens...NOTE: There will be brief instructions and reminders on screen while you're playing. To quit them, hit B.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-1-4",
+      "type": "mechanic",
+      "subject": "Controls",
+      "predicate": "triggers",
+      "object": "C Button",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Use the C Button when indicated by a screen prompt.",
+      "evidence": [
+        {
+          "chunk_id": "manual#1",
+          "quote": "C Button... Use when indicated by screen prompt",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-1-5",
+      "type": "mechanic",
+      "subject": "Controls",
+      "predicate": "triggers",
+      "object": "Directional Pad (D Pad)",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Use the Directional Pad (D Pad) to change numbers and letters, move the cursor, and aim cannons.",
+      "evidence": [
+        {
+          "chunk_id": "manual#1",
+          "quote": "Directional Pad (D Pad)... To change numbers, letters, move the cursor, aim cannons",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-1-6",
+      "type": "mechanic",
+      "subject": "Illegal Moves",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "If you try to make a move that does not follow the classic RISK game rules, the system will not let you and play resumes where you attempted the illegal move.",
+      "evidence": [
+        {
+          "chunk_id": "manual#1",
+          "quote": "If you try to make a move that does not follow the classic RISK game rules, the system will not let you. Play will resume at the point where you attempted the illegal move.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-1-7",
+      "type": "mechanic",
+      "subject": "World Conquest",
+      "predicate": "how_to_unlock",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663730
+      ],
+      "missable": false,
+      "text": "The object of RISK is to conquer the world by occupying every territory on the map, eliminating all your opponents.",
+      "evidence": [
+        {
+          "chunk_id": "manual#1",
+          "quote": "To conquer the world by occupying every territory on the map, thus eliminating all your opponents.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-1-8",
+      "type": "mechanic",
+      "subject": "Battle Mode",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "At any time during a turn, you may change the battle mode between Classic and Arcade by pressing START to bring up the MAIN MENU and selecting the other mode.",
+      "evidence": [
+        {
+          "chunk_id": "manual#1",
+          "quote": "1. GAME SELECT: CLASSIC or ARCADE... Decide how you will battle to take over new territories: Use LEFT or RIGHT on the D Pad to select, then press the A button to enter. At any time during a turn, you may change the battle mode by pressing START to bring up the MAIN MENU, then selecting the other mode.",
+          "source_id": "manual",
+          "stance": "supports"
+        },
+        {
+          "source_id": "review-sega16",
+          "chunk_id": "review-sega16#3",
+          "quote": "You can switch between classic and arcade mode at any time.",
+          "stance": "supports",
+          "note": "Battle mode switch mid-game"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "manual",
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "manual-1-9",
+      "type": "mechanic",
+      "subject": "Classic Mode",
+      "predicate": "triggers",
+      "object": null,
+      "location": "Classic Mode",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Classic mode replicates the RISK board game using cannons to determine who wins each battle, with the same odds as a dice roll.",
+      "evidence": [
+        {
+          "chunk_id": "manual#1",
+          "quote": "- CLASSIC replicates the RISK board game (in which players simultaneously roll dice). In this version, you will use cannons to determine who wins each battle. The odds of the outcome of the cannon battle are the same as the odds of a dice roll.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-1-10",
+      "type": "mechanic",
+      "subject": "Arcade Mode",
+      "predicate": "requires",
+      "object": null,
+      "location": "Arcade Mode",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Arcade mode, players battle with their Controllers and skill determines the winner; each human player needs a Controller, while one human may play with one Controller against a computer opponent.",
+      "evidence": [
+        {
+          "chunk_id": "manual#1",
+          "quote": "- ARCADE lets you and your opponents battle each other with your Controllers. Your skill - and the skill of your opponent - determines the winner. Each human player will need his or her own Controller; one human may play with only one Controller against a computer opponent.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-1-11",
+      "type": "mechanic",
+      "subject": "Player Count",
+      "predicate": "requires",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "You can play with 2 to 6 players, with at least one human player.",
+      "evidence": [
+        {
+          "chunk_id": "manual#1",
+          "quote": "2. HOW MANY PLAYERS... You can play with 2 to 6 players (at least one human). Use LEFT and RIGHT on the D Pad to select the number, then press the A button to enter.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-1-12",
+      "type": "mechanic",
+      "subject": "Player Setup",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Use the D Pad and A to identify each player as Human or Computer, or press B to back up and re-identify a player.",
+      "evidence": [
+        {
+          "chunk_id": "manual#1",
+          "quote": "Use the D Pad to identify him/her as either Human or Computer, then press A to enter your selection. (If you change your mind, press B to back up and re-identify a player.)",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-2-1",
+      "type": "mechanic",
+      "subject": "Player Name",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Human players can enter a name using UP or DOWN and LEFT or RIGHT on the D Pad and A to enter, or press C to remove the color designation first; your territory keeps your starting color.",
+      "evidence": [
+        {
+          "chunk_id": "manual#2",
+          "quote": "To locate the first letter of the name, use the D Pad to go UP or DOWN the alphabet. To convert the rest of the color's letters, use the D Pad to move LEFT and RIGHT to the previous or next letter. When the name is spelled completely, hit A to enter it....To save time, you may press C to remove the color designation; then enter your name. Your territory will be whatever color you were to start.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-2-2",
+      "type": "mechanic",
+      "subject": "Computer Opponents",
+      "predicate": "located_in",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Computer opponents are always known by a color designation, such as Yellow for Player 2 and Green for Player 3.",
+      "evidence": [
+        {
+          "chunk_id": "manual#2",
+          "quote": "Computer opponents will always be known by a color designation, so if Player 2 is a computer opponent, it will be called Yellow, Player 3 will be Green, etc.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-2-3",
+      "type": "mechanic",
+      "subject": "Computer Difficulty",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Computer players each have a different conquering strategy and can be set to Beginner, Intermediate, or Expert difficulty.",
+      "evidence": [
+        {
+          "chunk_id": "manual#2",
+          "quote": "The computer players each have a different conquering strategy and will play at different skill levels. Use the D Pad to pick how skillful your opponent will be: Beginner, Intermediate or Expert. Hit A to enter.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-2-4",
+      "type": "location",
+      "subject": "RISK World Map",
+      "predicate": "contains_item",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The RISK world consists of 6 continents divided into 42 territories, with each continent containing from 4 to 12 territories.",
+      "evidence": [
+        {
+          "chunk_id": "manual#2",
+          "quote": "The RISK world consists of 6 continents divided into 42 territories. Each continent contains from 4 to 12 territories.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-2-5",
+      "type": "mechanic",
+      "subject": "Continent Bonus",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Controlling an entire continent awards from 2 to 7 additional armies as indicated by the numbers on the screen.",
+      "evidence": [
+        {
+          "chunk_id": "manual#2",
+          "quote": "The numbers on the screen indicate how many additional armies - from 2 to 7 - you will receive if you control the entire continent.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-2-6",
+      "type": "mechanic",
+      "subject": "Initial Army Placement",
+      "predicate": "requires",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The number of armies available to each player at the start depends on the number of players, and you press the B Button to start selecting territories and placing armies via Manual Setup or Fast Computer Setup.",
+      "evidence": [
+        {
+          "chunk_id": "manual#2",
+          "quote": "The number of armies available to each player to start depends on the number of players (see page 22)....6. SETUP... Press the B Button to start selecting territories and placing armies. You may pick MANUAL SETUP or FAST COMPUTER SETUP.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-2-7",
+      "type": "mechanic",
+      "subject": "Manual Setup",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Manual Setup, players take turns selecting territories one at a time with one army placed on each until all 42 are selected, then take turns reinforcing territories with remaining armies with no limit per territory.",
+      "evidence": [
+        {
+          "chunk_id": "manual#2",
+          "quote": "Players take turns selecting territories one at a time and automatically placing one army on each. Continue until all 42 are selected....Use the D Pad to move the cursor to a territory you want to reinforce, and press A to add one more army on it. There is no limit to the number of armies you may place onto a single territory. Taking turns, continue until all players have used all the armies they were initially allotted.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-2-8",
+      "type": "mechanic",
+      "subject": "Fast Computer Setup",
+      "predicate": "triggers",
+      "object": "AUTO-CHOOSE Menu",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Fast Computer Setup, press START to bring up the AUTO-CHOOSE Menu, then use the D Pad to highlight a selection and A to enter it.",
+      "evidence": [
+        {
+          "chunk_id": "manual#2",
+          "quote": "- Press START to bring up the AUTO-CHOOSE Menu: Use the D Pad to highlight your selection and A to enter it.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-2-9",
+      "type": "mechanic",
+      "subject": "Country Choices",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "COUNTRY CHOICES automatically assigns all territories evenly among players with one army on each, then lets each player deploy their remaining armies manually.",
+      "evidence": [
+        {
+          "chunk_id": "manual#2",
+          "quote": "> COUNTRY CHOICES... The system automatically \"chooses\" and assigns all the territories (countries) evenly among players and puts one army onto each. Each player then deploys the remaining armies manually, as described under MANUAL SETUP (page 9).",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-2-10",
+      "type": "mechanic",
+      "subject": "Army Placement",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "ARMY PLACEMENT randomly assigns unselected territories with one army on each and randomly deploys the remaining armies, or only deploys the remaining armies randomly if territories were already selected.",
+      "evidence": [
+        {
+          "chunk_id": "manual#2",
+          "quote": "> ARMY PLACEMENT... If you haven't already done so, the system will randomly assign territories, putting one army on each, and also deploy the remaining armies randomly. If you have already selected the territories, this command will just deploy the remaining armies randomly.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-2-11",
+      "type": "mechanic",
+      "subject": "New Game",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Selecting NEW GAME in the Auto-Choose Menu quits the current game completely and begins a new game.",
+      "evidence": [
+        {
+          "chunk_id": "manual#2",
+          "quote": "> NEW GAME... To quit the current game completely and begin a new game.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-3-1",
+      "type": "tip",
+      "subject": "RISK Strategy",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Conquer whole continents to earn more armies.",
+      "evidence": [
+        {
+          "chunk_id": "manual#3",
+          "quote": "1. Conquer whole continents: You will earn more armies that way.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-3-2",
+      "type": "tip",
+      "subject": "RISK Strategy",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Watch your enemies because if they are building up forces on adjacent territories or continents, they may be planning an attack.",
+      "evidence": [
+        {
+          "chunk_id": "manual#3",
+          "quote": "2. Watch your enemies: If they are building up forces on adjacent territories or continents, they may be planning an attack. Beware!",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-3-3",
+      "type": "tip",
+      "subject": "RISK Strategy",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Fortify borders adjacent to enemy territories for better defense if a neighbor decides to attack you.",
+      "evidence": [
+        {
+          "chunk_id": "manual#3",
+          "quote": "3. Fortify borders adjacent to enemy territories for better defense if a neighbor decides to attack you.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-3-4",
+      "type": "mechanic",
+      "subject": "Turn Structure",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "After all armies have been placed, press B to open the NEW ARMIES screen; each turn consists of three steps in order: 1. Place new armies, 2. Attack (if you choose to), and 3. Fortify your position (if you chose to).",
+      "evidence": [
+        {
+          "chunk_id": "manual#3",
+          "quote": "After all the armies have been placed, press B and the NEW ARMIES screen will come up for the first player....Each of your turns consists of three steps, in this order:...1. Place new armies;...2. Attack, if you choose to;...3. Fortify your position, if you chose to.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-3-5",
+      "type": "mechanic",
+      "subject": "New Armies Menu",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "At the beginning of every turn on the NEW ARMIES MENU, press A to place armies, B to view the map, or C to trade cards for more armies.",
+      "evidence": [
+        {
+          "chunk_id": "manual#3",
+          "quote": "At the beginning of every turn, the NEW ARMIES MENU appears and shows you how many new armies you can add to your territories....> Press A: Place armies... Use the D Pad to select the territory you wish to place them in, and press A to add them....> Press B: View map... To check out your position and plan your next move....> Press C: Trade cards*... To trade in cards for more armies.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-3-6",
+      "type": "mechanic",
+      "subject": "Redo Placement",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "As long as you still have one army left un-placed, you can undo your placement by hitting START to bring up the PLACEMENT MENU and selecting Redo Placement.",
+      "evidence": [
+        {
+          "chunk_id": "manual#3",
+          "quote": "If you change your mind about placement, as long as you still have one army left un-placed, you may un-do what you've done so far: Hit START to bring up the PLACEMENT MENU, and select Redo Placement.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-3-7",
+      "type": "mechanic",
+      "subject": "RISK Cards",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "At the end of any turn when you have won at least one battle, you earn one and only one RISK card.",
+      "evidence": [
+        {
+          "chunk_id": "manual#3",
+          "quote": "* RISK Cards. At the end of any turn when you have won at least one battle, you earn one (and only one) RISK card.",
+          "source_id": "manual",
+          "stance": "supports"
+        },
+        {
+          "source_id": "wiki-segaretro",
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "A card is gained at the end of any turn in which a player won at least one battle.",
+          "stance": "supports",
+          "note": "One card per turn with a won battle"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "manual",
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "manual-3-8",
+      "type": "mechanic",
+      "subject": "Trading RISK Cards",
+      "predicate": "requires",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "You may turn in a set of 3 cards at the beginning of your turn or wait, but once you have 5 or 6 cards you must trade in at least one set and may turn in a second set if you have one.",
+      "evidence": [
+        {
+          "chunk_id": "manual#3",
+          "quote": "When you have earned a set of 3, you may turn them in at the beginning of your turn, or you may wait. But once you have 5 or 6 cards, you must trade in at least one set and may, if you wish, turn in a second set if you have one.",
+          "source_id": "manual",
+          "stance": "supports"
+        },
+        {
+          "source_id": "review-sega16",
+          "chunk_id": "review-sega16#1",
+          "quote": "Each player may hold a maximum of five cards on his hand",
+          "stance": "supports",
+          "note": "Hand limit forces a trade at 5 cards"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "manual",
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "manual-3-9",
+      "type": "mechanic",
+      "subject": "Fortify",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "If you choose not to attack, you may still fortify your position.",
+      "evidence": [
+        {
+          "chunk_id": "manual#3",
+          "quote": "If you choose not to attack, you may still fortify your position, if you wish (see page 19).",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-3-10",
+      "type": "mechanic",
+      "subject": "Attack Adjacency",
+      "predicate": "requires",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "You may only attack a territory adjacent to one of your own or connected to it by a dashed or solid line; Alaska is considered adjacent to and may attack Kamchatka.",
+      "evidence": [
+        {
+          "chunk_id": "manual#3",
+          "quote": "- You may only attack a territory that's adjacent (touching) to one of your own, or connected to it by a dashed or solid line. At the western and eastern edges of the board, Alaska is considered adjacent to, and may attack, Kamchatka.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-3-11",
+      "type": "mechanic",
+      "subject": "Attack Requirements",
+      "predicate": "requires",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "You must always have at least 2 armies in the territory you are attacking from.",
+      "evidence": [
+        {
+          "chunk_id": "manual#3",
+          "quote": "- You must always have at least 2 armies in the territory you're attacking from.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-3-12",
+      "type": "mechanic",
+      "subject": "Multiple Attacks",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "As long as you still have 2 or more armies on your attacking territory, you may keep attacking an enemy territory until all armies on it are eliminated or shift your attack to another adjacent territory, attacking as many territories as many times as you like in one turn.",
+      "evidence": [
+        {
+          "chunk_id": "manual#3",
+          "quote": "- As long as you still have 2 or more armies on a territory you're attacking from, you may continue to attack an enemy territory until you have eliminated all armies on it. Or you may shift your attack to another adjacent territory. You may attack as many territories as you like, as many times as you like, during one turn.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-3-13",
+      "type": "mechanic",
+      "subject": "Selecting an Attack",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Use the D Pad and press A to select the territory you want to attack from, then move to an adjacent enemy territory and press A to select your battle opponent.",
+      "evidence": [
+        {
+          "chunk_id": "manual#3",
+          "quote": "Use the D Pad to move around the map, then press A to select your territory you want to attack from. Now use the D Pad to move around and check out the troop strength of your adjacent enemies; when you have decided which enemy territory you want to attack, move to that territory with the D Pad, then press A to select your immediate battle opponent.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-3-14",
+      "type": "mechanic",
+      "subject": "Classic Attack Options",
+      "predicate": "triggers",
+      "object": null,
+      "location": "Classic Mode",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Classic Attack, the system defaults to the highest number of attackers possible, and both Attacker and Defender (if human) use the D Pad and A to select the number of cannons they will fire.",
+      "evidence": [
+        {
+          "chunk_id": "manual#3",
+          "quote": "The system defaults to the highest number of attackers possible, but you may limit your exposure. Both the Attacker and the Defender each use the D Pad (if both are humans) to select the number of cannons they'll fire, then press A to enter.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-4-1",
+      "type": "mechanic",
+      "subject": "Attacker Cannons",
+      "predicate": "requires",
+      "object": null,
+      "location": "Classic Mode",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "As the Attacker, you may pick 3 cannons with 4 or more armies, 2 cannons with 3 armies, and 1 cannon with 2 armies; the Attacker never loses more than 2 armies in a single attack.",
+      "evidence": [
+        {
+          "chunk_id": "manual#4",
+          "quote": "As the Attacker, if you have 4 or more armies in this territory, you may pick 3 cannons. With 3 armies, you may pick 2; with 2 armies, you may pick 1....The Attacker never loses more than 2 armies in a single attack.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-4-2",
+      "type": "mechanic",
+      "subject": "Defender Cannons",
+      "predicate": "requires",
+      "object": null,
+      "location": "Classic Mode",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "With 2 or more armies in the attacked territory, the Defender may use 2 cannons; with only 1 army, the Defender may use only 1 cannon.",
+      "evidence": [
+        {
+          "chunk_id": "manual#4",
+          "quote": "With 2 or more armies in the territory being attacked, the Defender may use 2. With only 1 army, only 1 cannon.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-4-3",
+      "type": "mechanic",
+      "subject": "Single Attack",
+      "predicate": "triggers",
+      "object": null,
+      "location": "Classic Mode",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In ATTACK, the Attacker presses A to fire one round at a time, presses B to stop and change attack options, or presses B again to stop the attack altogether.",
+      "evidence": [
+        {
+          "chunk_id": "manual#4",
+          "quote": "> ATTACK... The Attacker presses A to fire one round at a time. You may keep going until the battle is resolved, or press B to stop and change to another attack option. To stop the attack altogether, press B again.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-4-4",
+      "type": "mechanic",
+      "subject": "Continuous Attack",
+      "predicate": "triggers",
+      "object": null,
+      "location": "Classic Mode",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "CONTINUOUS ATTACK continues until you conquer the enemy territory or have only one army left; press B between rounds to stop and re-select another option, or press B again to stop altogether and return to the main map.",
+      "evidence": [
+        {
+          "chunk_id": "manual#4",
+          "quote": "> CONTINUOUS ATTACK... The system continues the attack until you conquer the enemy territory - or you have only one army left. To stop a Continuous Attack, press B between rounds, then re-select another option. To stop the attack altogether, press B again. This brings up the main map.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-4-5",
+      "type": "mechanic",
+      "subject": "Fast Battle",
+      "predicate": "triggers",
+      "object": null,
+      "location": "Classic Mode",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "FAST BATTLE is a quick battle that cuts straight to the finish and shows the winner.",
+      "evidence": [
+        {
+          "chunk_id": "manual#4",
+          "quote": "> FAST BATTLE... A quick battle that cuts straight to the finish and shows the winner.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-4-6",
+      "type": "mechanic",
+      "subject": "Arcade Attack Setup",
+      "predicate": "requires",
+      "object": null,
+      "location": "Arcade Mode",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Arcade Attack, each human player must have a Controller with the Defender using the second Controller, while computer opponents move automatically at their selected Difficulty level.",
+      "evidence": [
+        {
+          "chunk_id": "manual#4",
+          "quote": "Remember, each human player must have his or her own Controller. The Defender must use the second Controller....The computer opponent will make its own moves automatically, and will play at whatever Difficulty level you selected at the start of the game.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-4-7",
+      "type": "mechanic",
+      "subject": "Arcade Attack Aiming",
+      "predicate": "triggers",
+      "object": null,
+      "location": "Arcade Mode",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Arcade Attack, the Attacker's screen is on the Left; use LEFT and RIGHT to position the cannon and UP and DOWN to select firing range (UP fires farther, DOWN fires closer, shown by the bar across the bottom of each split screen).",
+      "evidence": [
+        {
+          "chunk_id": "manual#4",
+          "quote": "READY! The Attacker's screen is always on the Left....Use LEFT and RIGHT to position the cannon left or right. Use UP and DOWN to select the range: UP fires your cannon ball farther, DOWN fires it closer in. Note: The bar across the bottom of each split screen lengthens and shortens to indicate the firing range.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-4-8",
+      "type": "mechanic",
+      "subject": "Arcade Attack Scoring",
+      "predicate": "triggers",
+      "object": null,
+      "location": "Arcade Mode",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Arcade Attack, Cavalry moves continuously across the screen while Infantry always stops on the battlefield; press A to fire, where hitting Cavalry is worth 2 points (reducing opponent battle strength by 2) and hitting Infantry is worth 1 point.",
+      "evidence": [
+        {
+          "chunk_id": "manual#4",
+          "quote": "Your opponent's Cavalry will move continuously across the screen; the Infantry will always stop on the battlefield....FIRE! Press A to fire your cannon. Hitting Cavalry is worth 2 points (and reduces your opponent's battle strength number by 2). Hitting Infantry is worth 1 point.",
+          "source_id": "manual",
+          "stance": "supports"
+        },
+        {
+          "source_id": "wiki-segaretro",
+          "chunk_id": "wiki-segaretro#4",
+          "quote": "Hitting a cavalry unit reduces the opponents armies by two; hitting an infantry reduces it by one.",
+          "stance": "supports",
+          "note": "Arcade unit values"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "manual",
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "manual-4-9",
+      "type": "mechanic",
+      "subject": "Arcade Attack Escape and Pause",
+      "predicate": "triggers",
+      "object": null,
+      "location": "Arcade Mode",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Arcade Attack, the Attacker may press B at any time to escape and return to the map, and you can press START to pause the battle.",
+      "evidence": [
+        {
+          "chunk_id": "manual#4",
+          "quote": "The Attacker may press B at any time to escape and stop the Attack and go directly back to the map to plot his or her next move....To pause the battle, press START.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-4-10",
+      "type": "mechanic",
+      "subject": "Capturing a Territory",
+      "predicate": "requires",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "After capturing an enemy territory in Classic or Arcade mode, all armies except one automatically move in and you may redistribute them with the D Pad and A, leaving one army in the attacking territory and at least 3 armies in the captured territory for 3 cannon or 2 for 2 cannon.",
+      "evidence": [
+        {
+          "chunk_id": "manual#4",
+          "quote": "The system automatically moved all your armies (except one) into your newly-conquered territory. If you want to change this distribution, use the D Pad to move them, then press A to enter. Remember:...1) Your newly-acquired territory must have at least 3 armies in it if you attacked with 3 cannon, 2 for 2 cannon, etc.;...2) you must leave one army in the territory you attacked from; and...3) the system won't let you move more or fewer than you're allowed.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-4-11",
+      "type": "mechanic",
+      "subject": "Eliminating an Opponent",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663735,
+        663737
+      ],
+      "missable": false,
+      "text": "If during your turn you eliminate an opponent by defeating their last army on the screen, you win any RISK cards that player has earned.",
+      "evidence": [
+        {
+          "chunk_id": "manual#4",
+          "quote": "Eliminating an opponent. If during your turn you eliminate an opponent from the game by defeating his or her last army on the screen, you win any RISK cards that player has earned.",
+          "source_id": "manual",
+          "stance": "supports"
+        },
+        {
+          "source_id": "review-sega16",
+          "chunk_id": "review-sega16#2",
+          "quote": "eliminating another player may net you all the bonus cards he hadn",
+          "stance": "supports",
+          "note": "Eliminated player's cards pass to you"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "manual",
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "manual-4-12",
+      "type": "mechanic",
+      "subject": "Forced Card Trade on Elimination",
+      "predicate": "requires",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "If winning an eliminated opponent's cards gives you 6 or more cards, you must immediately trade in enough matched sets to reduce your hand to 4, 3, or 2 cards and place the additional armies onto territories you occupy.",
+      "evidence": [
+        {
+          "chunk_id": "manual#4",
+          "quote": "- If winning them gives you 6 or more cards, you must immediately trade in enough matched sets to reduce your hand to 4, 3 or 2 cards, and place the additional armies you earn onto any territory or territories you occupy.",
+          "source_id": "manual",
+          "stance": "supports"
+        },
+        {
+          "source_id": "wiki-segaretro",
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "in which a player's hand must be reduced to a minimum of four cards",
+          "stance": "supports",
+          "note": "Forced trade after an elimination"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "manual",
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "manual-5-1",
+      "type": "mechanic",
+      "subject": "RISK Cards",
+      "predicate": "requires",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "If winning RISK cards brings your total to fewer than 6, you must wait until the beginning of your next turn to trade in a set and earn more armies.",
+      "evidence": [
+        {
+          "chunk_id": "manual#5",
+          "quote": "But if winning them brings your total to fewer than 6, you must wait until the beginning of your next turn to trade in a set and earn more armies.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-5-2",
+      "type": "mechanic",
+      "subject": "RISK Cards",
+      "predicate": "requires",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "When you earn a card at the end of your turn for having won a battle and this brings your total to 6, you must wait until your next turn to trade in.",
+      "evidence": [
+        {
+          "chunk_id": "manual#5",
+          "quote": "Note: When you earn a card at the end of your turn (for having won a battle), if this brings your total to 6, you must wait until your next turn to trade in.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-5-3",
+      "type": "mechanic",
+      "subject": "Attacking",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "If you want to continue your turn, you may fight the same territory until you conquer it and it has no more armies, or move to another enemy territory and attack it.",
+      "evidence": [
+        {
+          "chunk_id": "manual#5",
+          "quote": "If you want to continue your turn, you may fight the same territory until you conquer it and it has no more armies, or move to another enemy territory (belonging to the same or another opponent) and attack it.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-5-4",
+      "type": "mechanic",
+      "subject": "RISK Cards",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "If you have captured at least one territory, you earn only one RISK card at the end of the turn, no matter how many territories you captured.",
+      "evidence": [
+        {
+          "chunk_id": "manual#5",
+          "quote": "If you have captured at least one territory, you will earn one RISK card at the end of the turn. (No matter how many territories you've captured on your turn, you earn only one RISK card.)",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "manual",
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "manual-5-5",
+      "type": "mechanic",
+      "subject": "Fortify",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "You may end your turn by fortifying your position in any one territory, and you are not required to win a battle or even try an attack to do so.",
+      "evidence": [
+        {
+          "chunk_id": "manual#5",
+          "quote": "No matter what you've done on your turn, you may end your turn by fortifying your position in any one territory, if you wish. You are not required to win a battle or even to try an attack to do so.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-5-6",
+      "type": "mechanic",
+      "subject": "Fortify",
+      "predicate": "requires",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "To fortify, select Fortify from the MAIN MENU with the D Pad and A, choose a territory to move troops out of and a single adjacent territory to move them to, move armies one at a time while leaving at least one army behind, and press A to enter the final numbers and end your turn.",
+      "evidence": [
+        {
+          "chunk_id": "manual#5",
+          "quote": "Press START to bring up the MAIN MENU. Use the D Pad to select Fortify; press A....Use the D Pad to select the territory you want to move your troops out of, and press A to confirm. Use the D Pad to select the single adjacent territory you'll move them to, and hit A to confirm. Use the D Pad to toggle back and forth, moving one army at a time. Move as many as you like, but leave at least one army behind. When you're through, press A to enter the final numbers and end your turn.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-5-7",
+      "type": "mechanic",
+      "subject": "MAIN MENU",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "At any time during your turn, press START to call up the MAIN MENU and press B to escape from it.",
+      "evidence": [
+        {
+          "chunk_id": "manual#5",
+          "quote": "At any time during your turn, press START to call up this menu, and B to escape from it.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-5-8",
+      "type": "mechanic",
+      "subject": "End Turn",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Selecting End Turn in the MAIN MENU ends your turn immediately, so use other options like Fortify before selecting End Turn.",
+      "evidence": [
+        {
+          "chunk_id": "manual#5",
+          "quote": "> End Turn: Once you hit this, your turn ends immediately. So use the other options on this menu if you wish - especially Fortify - before you select End Turn.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-5-9",
+      "type": "mechanic",
+      "subject": "Statistics",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Selecting Statistics in the MAIN MENU shows all players' status and helps you plan your next moves.",
+      "evidence": [
+        {
+          "chunk_id": "manual#5",
+          "quote": "> Statistics: This shows all players' status and helps you plan your next moves.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-5-10",
+      "type": "mechanic",
+      "subject": "View Cards",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "View Cards in the MAIN MENU shows which cards you have earned for battles won, and you may only trade in cards at the beginning of your turn unless you won them during a turn for eliminating an opponent.",
+      "evidence": [
+        {
+          "chunk_id": "manual#5",
+          "quote": "> View Cards: See which cards you have earned for battles won. Remember: You may only trade in cards at the beginning of your turn (unless you won them during a turn for eliminating an opponent, see page 17).",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-5-11",
+      "type": "mechanic",
+      "subject": "Battle: Classic (Arcade)",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In the MAIN MENU, press A on Battle: Classic (Arcade) to switch between Classic and Arcade battle modes.",
+      "evidence": [
+        {
+          "chunk_id": "manual#5",
+          "quote": "> Battle: Classic (Arcade): Press A to switch.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-5-12",
+      "type": "mechanic",
+      "subject": "Battle View On (Off)",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In CLASSIC attack mode, pressing A to switch Battle View Off makes all battles resolve almost instantaneously and hides computer opponent battles even when you are being attacked, but you cannot limit the number of cannons you attack with because the system defaults to your maximum number.",
+      "evidence": [
+        {
+          "chunk_id": "manual#5",
+          "quote": "By doing this, you will no longer see any computer opponent battles, even when you're being attacked; and the system will default to the maximum number of cannons in an attack....> Battle View On (Off): In the CLASSIC attack mode, you can choose to see the battles or not. Press A to switch this On or Off. If it's Off, all battles will resolve themselves almost instantaneously - but you won't be able to limit the number of cannons you attack with; the system will default to your maximum number.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-5-13",
+      "type": "mechanic",
+      "subject": "Sound is On (Off)",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In CLASSIC attack mode, you may press A on Sound is On (Off) in the MAIN MENU to switch the sound On or Off.",
+      "evidence": [
+        {
+          "chunk_id": "manual#5",
+          "quote": "> Sound is On (Off): In the CLASSIC attack mode, you may press A to switch the sound On or Off.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-5-14",
+      "type": "mechanic",
+      "subject": "Switch Player",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Switch Player in the MAIN MENU changes a Human player to a Computer player, or vice versa, if somebody wants to leave or join the game in the middle.",
+      "evidence": [
+        {
+          "chunk_id": "manual#5",
+          "quote": "> Switch Player: To change a Human player to a Computer player, or vice versa, if somebody wants to leave or join the game in the middle.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-5-15",
+      "type": "mechanic",
+      "subject": "New Game",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "New Game in the MAIN MENU quits the current game entirely and starts a new one.",
+      "evidence": [
+        {
+          "chunk_id": "manual#5",
+          "quote": "> New Game: Use to quit the current game entirely and start a new one.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-6-1",
+      "type": "mechanic",
+      "subject": "Winning",
+      "predicate": "requires",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663730
+      ],
+      "missable": false,
+      "text": "The winner is the first player to eliminate every opponent by capturing all 42 territories on the board.",
+      "evidence": [
+        {
+          "chunk_id": "manual#6",
+          "quote": "The winner is the first player to eliminate every opponent by capturing all 42 territories on the board.",
+          "source_id": "manual",
+          "stance": "supports"
+        },
+        {
+          "source_id": "wiki-segaretro",
+          "chunk_id": "wiki-segaretro#2",
+          "quote": "to occupy every territory on the board and in so doing, eliminate all other players",
+          "stance": "supports",
+          "note": "Win condition"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "manual",
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "manual-6-2",
+      "type": "mechanic",
+      "subject": "Initial Army Placement",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "During Initial Army Placement, each player receives 40 armies if 2 are playing, 35 armies if 3 are playing, 30 armies if 4 are playing, 25 armies if 5 are playing, and 20 armies if 6 are playing.",
+      "evidence": [
+        {
+          "chunk_id": "manual#6",
+          "quote": "The total number of armies you may disperse during Initial Army Placement depends on the number of players:...If 2 are playing, each player receives 40 armies.\nIf 3 are playing, each player receives 35 armies.\nIf 4 are playing, each player receives 30 armies.\nIf 5 are playing, each player receives 25 armies.\nIf 6 are playing, each player receives 20 armies.",
+          "source_id": "manual",
+          "stance": "supports"
+        },
+        {
+          "source_id": "wiki-segaretro",
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "6 Players: 20 Armies",
+          "stance": "supports",
+          "note": "Starting armies"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "manual",
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "manual-6-3",
+      "type": "mechanic",
+      "subject": "NEW ARMIES MENU",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The NEW ARMIES MENU appears at the beginning of each turn, and the total number of new armies is based on the Territories and Continents you occupy and the RISK cards you trade in.",
+      "evidence": [
+        {
+          "chunk_id": "manual#6",
+          "quote": "NEW ARMIES MENU...This menu appears at the beginning of each turn....The total number is based on the Territories and Continents you occupy, and the RISK cards you trade in.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-6-4",
+      "type": "mechanic",
+      "subject": "Territory Army Bonus",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The computer counts the number of territories you currently occupy and divides the total by three while ignoring any fraction, and you always receive at least 3 armies on a turn even if you occupy fewer than 9 territories.",
+      "evidence": [
+        {
+          "chunk_id": "manual#6",
+          "quote": "Territories. The computer counts the number of territories you currently occupy, then divides the total by three (ignoring any fraction). You will always receive at least 3 armies on a turn, even if you occupy fewer than 9 territories.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-6-5",
+      "type": "mechanic",
+      "subject": "Continent Army Bonus",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Controlling an entire continent by occupying all its territories at the start of your turn grants additional armies: 5 for N. America, 2 for S. America, 3 for Africa, 7 for Asia, 5 for Europe, and 2 for Australia.",
+      "evidence": [
+        {
+          "chunk_id": "manual#6",
+          "quote": "Continents. In addition, you receive armies for each continent you control. (To control a continent, you must occupy all its territories at the start of your turn.) Here are the additional armies you'll receive if you control an entire continent:...N. America-5   S. America-2   Africa-3\nAsia-7   Europe-5   Australia-2",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-6-6",
+      "type": "mechanic",
+      "subject": "RISK Cards",
+      "predicate": "contains_item",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "There are 44 RISK cards held by the computer: 42 are marked with a territory and a picture of Infantry, Cavalry, or Artillery, and 2 wild cards are marked with all three pictures but no territory.",
+      "evidence": [
+        {
+          "chunk_id": "manual#6",
+          "quote": "There are 44 \"cards\": 42 are marked with a territory and a picture of Infantry, Cavalry, or Artillery; 2 \"wild\" cards are marked with all three pictures, but no territory. All cards are held by the computer.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-6-7",
+      "type": "mechanic",
+      "subject": "RISK Cards",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Throughout the game you always collect one RISK card at the end of a turn in which you have won at least one battle.",
+      "evidence": [
+        {
+          "chunk_id": "manual#6",
+          "quote": "Throughout the game you will always collect one RISK \"card\" at the end of a turn in which you have won at least one battle.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "manual",
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "manual-6-8",
+      "type": "mechanic",
+      "subject": "RISK Cards",
+      "predicate": "requires",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "You may trade in RISK cards at the beginning of a turn using the NEW ARMIES MENU, while during your turn you may only view them by pressing START to bring up the MAIN MENU unless you eliminate an opponent.",
+      "evidence": [
+        {
+          "chunk_id": "manual#6",
+          "quote": "At the beginning of a turn, you may trade them in using the NEW ARMIES MENU....During your turn, you may only view them (not trade them in), by pressing START to bring up the MAIN MENU. (The one exception is if you eliminate an opponent. See page 17.)",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-6-9",
+      "type": "mechanic",
+      "subject": "RISK Card Set",
+      "predicate": "requires",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "A set of RISK cards consists of three of the same kind (Infantry, Cavalry, or Artillery), 1 of each of the 3 kinds, or 1 or 2 cards plus 1 or 2 wild cards, and each complete set entitles you to extra armies.",
+      "evidence": [
+        {
+          "chunk_id": "manual#6",
+          "quote": "A set consists of three of the same kind (Infantry, Cavalry or Artillery), or 1 of each of the 3 kinds, or 1 or 2 plus 1 or 2 wild cards to make a set. Each complete set entitles you to extra armies - which will increase your battle strength.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-6-10",
+      "type": "mechanic",
+      "subject": "RISK Card Set Scale",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663742
+      ],
+      "missable": false,
+      "text": "Additional armies earned from trading in RISK card sets depend on the total number of sets anyone has traded in so far: 4 armies for the first set, 6 for the second, 8 for the third, 10 for the fourth, 12 for the fifth, 15 for the sixth, and 5 more armies for each additional set after the sixth.",
+      "evidence": [
+        {
+          "chunk_id": "manual#6",
+          "quote": "The additional armies earned are based on the total number of sets anyone has traded in so far, according to this scale:...The first set traded in - 4 armies\nThe second set traded in - 6 armies\nThe third set traded in - 8 armies\nThe fourth set traded in - 10 armies\nThe fifth set traded in - 12 armies\nThe sixth set traded in - 15 armies...After the sixth set has been traded in, each additional set is worth 5 more armies.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "manual-6-11",
+      "type": "mechanic",
+      "subject": "Occupied Territory Card Bonus",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663741
+      ],
+      "missable": false,
+      "text": "If any of the 3 cards you trade in by pressing C on the NEW ARMIES MENU and selecting them with A has the picture of a territory you occupy, the computer automatically places 2 extra armies on the territory whose card you select first, even though the screen does not indicate the extra 2 armies.",
+      "evidence": [
+        {
+          "chunk_id": "manual#6",
+          "quote": "Occupied territories. If any of the 3 cards you have earned has the picture of a territory you occupy, you receive 2 extra armies. Press C on the NEW ARMIES MENU to Trade Cards, and your cards will appear on screen: Use A to select or de-select each one. The screen does not indicate the extra 2 armies, but the computer will automatically place them for you. It places them on the territory whose card you select first.",
+          "source_id": "manual",
+          "stance": "supports"
+        },
+        {
+          "source_id": "wiki-segaretro",
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "if the player controls any of the countries on a card traded in, they will gain two additional armies on that country",
+          "stance": "supports",
+          "note": "Occupied-territory card bonus"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "manual",
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "manual-6-12",
+      "type": "mechanic",
+      "subject": "Occupied Territory Card Bonus",
+      "predicate": "requires",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "On a single turn, you will receive no more than 2 extra armies above and beyond those you receive for the matched sets of cards you trade in.",
+      "evidence": [
+        {
+          "chunk_id": "manual#6",
+          "quote": "Note: On a single turn, you will receive no more than 2 extra armies above and beyond those you receive for the matched sets of cards you trade in.",
+          "source_id": "manual",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "manual"
+      ]
+    },
+    {
+      "id": "review-gl-1-1",
+      "type": "mechanic",
+      "subject": "Risk",
+      "predicate": "objective",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Place your armies on a map of the world, take over other players territories, and be the last one standing.",
+      "evidence": [
+        {
+          "chunk_id": "review-gl#1",
+          "quote": "Place your armies on a map of the world, take over other players territories, be the last one standing.",
+          "source_id": "review-gl",
+          "stance": "supports"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "review-gl",
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "review-gl-1-2",
+      "type": "mechanic",
+      "subject": "Cards",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "If you take over an enemy territory during your turn you get a card, and collecting a set of cards gets you extra armies.",
+      "evidence": [
+        {
+          "chunk_id": "review-gl#1",
+          "quote": "If you take over an enemy territory during your turn you get a card and collecting a set of cards get you extra armies.",
+          "source_id": "review-gl",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-gl"
+      ]
+    },
+    {
+      "id": "review-gl-1-3",
+      "type": "mechanic",
+      "subject": "Continents",
+      "predicate": "triggers",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Take over continents to get extra armies.",
+      "evidence": [
+        {
+          "chunk_id": "review-gl#1",
+          "quote": "Take over continents to get extra armies.",
+          "source_id": "review-gl",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-gl"
+      ]
+    },
+    {
+      "id": "review-gl-1-4",
+      "type": "mechanic",
+      "subject": "Game Modes",
+      "predicate": "has_modes",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The game supports two modes of play, Classic and Arcade, which play the same except when it comes to combat.",
+      "evidence": [
+        {
+          "chunk_id": "review-gl#1",
+          "quote": "The game supports two modes of play:  Classic and Arcade.  Both game modes play the same except when it comes to combat.",
+          "source_id": "review-gl",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-gl"
+      ]
+    },
+    {
+      "id": "review-gl-1-5",
+      "type": "mechanic",
+      "subject": "Classic Mode",
+      "predicate": "combat_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Classic mode, two sides face each other and an invisible dice roll is done.",
+      "evidence": [
+        {
+          "chunk_id": "review-gl#1",
+          "quote": "Classic mode is how you would normally battle, two sides face each other and an invisable dice roll is done.",
+          "source_id": "review-gl",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-gl"
+      ]
+    },
+    {
+      "id": "review-gl-1-6",
+      "type": "mechanic",
+      "subject": "Arcade Mode",
+      "predicate": "combat_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Arcade mode you control a cannon that you can fire on the other sides armies that run across the scene.",
+      "evidence": [
+        {
+          "chunk_id": "review-gl#1",
+          "quote": "In Arcade mode you control a cannon that you can fire on the other sides armies that run across the scene.",
+          "source_id": "review-gl",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-gl"
+      ]
+    },
+    {
+      "id": "review-gl-1-7",
+      "type": "mechanic",
+      "subject": "Game Modes",
+      "predicate": "allows_switch",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "You can switch between Arcade and Classic mode in game.",
+      "evidence": [
+        {
+          "chunk_id": "review-gl#1",
+          "quote": "It is worth noting you can switch between arcade and classic mode in game.",
+          "source_id": "review-gl",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-gl"
+      ]
+    },
+    {
+      "id": "review-gl-1-8",
+      "type": "mechanic",
+      "subject": "AI Difficulty",
+      "predicate": "has_levels",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The game supports three levels of AI difficulty, with the computer using better placement of its armies on the harder difficulties.",
+      "evidence": [
+        {
+          "chunk_id": "review-gl#1",
+          "quote": "The game supports three levels of AI difficulty.  On the easiest difficulty I found that the AI made many mistakes and was not much of a challenge.  On the harder difficulties the computer used better placement of its armies and was a much better challenge.",
+          "source_id": "review-gl",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-gl"
+      ]
+    },
+    {
+      "id": "review-gl-1-9",
+      "type": "mechanic",
+      "subject": "Players",
+      "predicate": "supports_count",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The game supports up to six human players.",
+      "evidence": [
+        {
+          "chunk_id": "review-gl#1",
+          "quote": "This is important since while the game does support up to six human players, most of the time getting more than two or three human players together might be a problem.",
+          "source_id": "review-gl",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-gl"
+      ]
+    },
+    {
+      "id": "review-gl-1-10",
+      "type": "tip",
+      "subject": "Battle Screens",
+      "predicate": "can_skip",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The game has limited options within the game like skipping battle screens to move the game along.",
+      "evidence": [
+        {
+          "chunk_id": "review-gl#1",
+          "quote": "The game does have some limited options within the game like skipping battle screens which can come in handy moving the game along.",
+          "source_id": "review-gl",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-gl"
+      ]
+    },
+    {
+      "id": "review-gl-1-11",
+      "type": "map",
+      "subject": "World Map",
+      "predicate": "only_map",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The game only has the standard world map.",
+      "evidence": [
+        {
+          "chunk_id": "review-gl#1",
+          "quote": "The game only has the standard world map and while there is nothing wrong with that, it would have been nice to have a few more map choices.",
+          "source_id": "review-gl",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-gl"
+      ]
+    },
+    {
+      "id": "review-gl-1-12",
+      "type": "mechanic",
+      "subject": "Game Settings",
+      "predicate": "not_modifiable",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "You cannot modify some of the game settings before each match, such as the amount of starting armies.",
+      "evidence": [
+        {
+          "chunk_id": "review-gl#1",
+          "quote": "Also, it would have been nice if you could modify some of the game setting before each match, for example the amount of starting armies.",
+          "source_id": "review-gl",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-gl"
+      ]
+    },
+    {
+      "id": "review-gl-1-13",
+      "type": "tip",
+      "subject": "Battle Animations",
+      "predicate": "requires",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663732
+      ],
+      "missable": false,
+      "text": "When playing a game with five computer players, you are not able to turn off the battle animations until it is your turn.",
+      "evidence": [
+        {
+          "chunk_id": "review-gl#1",
+          "quote": "Another small issue I had was if I was playing a game with five computer players  I was not able to turn off the battle animations until it was my turn.",
+          "source_id": "review-gl",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-gl"
+      ]
+    },
+    {
+      "id": "review-sega16-1-1",
+      "type": "mechanic",
+      "subject": "World Map",
+      "predicate": "has_territories",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The world map is separated into 42 different territories on six continents: North and South America, Africa, Europe, Asia, and Australia.",
+      "evidence": [
+        {
+          "chunk_id": "review-sega16#1",
+          "quote": "You have a world map separated into 42 different territories on six continents (North and South America, Africa, Europe, Asia, and Australia).",
+          "source_id": "review-sega16",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "review-sega16-1-2",
+      "type": "mechanic",
+      "subject": "Risk",
+      "predicate": "objective",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Between two and six players build up armies and try to conquer the world by attacking and taking over neighboring territories.",
+      "evidence": [
+        {
+          "chunk_id": "review-sega16#1",
+          "quote": "Between two and six players build up armies and try to conquer the world by attacking and taking over neighboring territories.",
+          "source_id": "review-sega16",
+          "stance": "supports"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "review-gl",
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "review-sega16-1-3",
+      "type": "mechanic",
+      "subject": "Reinforcements",
+      "predicate": "calculated_by",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Each round a player can add a fixed number of new units, determined by the number of regions already controlled, to any owned area.",
+      "evidence": [
+        {
+          "chunk_id": "review-sega16#1",
+          "quote": "Each round a player can add a fixed number of new units, determined by the number of regions he already controls, to any area he owns.",
+          "source_id": "review-sega16",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "review-sega16-1-4",
+      "type": "mechanic",
+      "subject": "Continent Bonus",
+      "predicate": "grants_armies",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663724,
+        663725,
+        663729,
+        663738,
+        663739
+      ],
+      "missable": false,
+      "text": "Controlling an entire continent adds bonus armies determined by the size of the continent controlled: Australia and South America each consist of four territories and net two bonus armies, while Asia ranges over 12 regions and awards seven.",
+      "evidence": [
+        {
+          "chunk_id": "review-sega16#1",
+          "quote": "Should he or she also be in control of an entire continent, bonus armies are also added, determined by the size of the continent controlled (for example, Australia and South America, which both consist of just four territories, net two bonus armies, while controlling the vast and hard to defend Asia, ranging over 12 regions, awards seven).",
+          "source_id": "review-sega16",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "review-sega16-1-5",
+      "type": "mechanic",
+      "subject": "Bonus Cards",
+      "predicate": "earned_by",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Successfully conquering another territory lets a player draw a bonus card depicting one of the 42 regions and one of three unit types: infantry, cavalry, or artillery.",
+      "evidence": [
+        {
+          "chunk_id": "review-sega16#1",
+          "quote": "Finally, should a player successfully conquer another territory, regardless of how many attempts it took or armies he used, he gets to draw a bonus card depicting one of the 42 regions as well as one out of three types of units (infantry, cavalry, or artillery).",
+          "source_id": "review-sega16",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "review-sega16-1-6",
+      "type": "mechanic",
+      "subject": "Bonus Cards",
+      "predicate": "trade_in_rule",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663743
+      ],
+      "missable": false,
+      "text": "Each player may hold a maximum of five cards in hand, and swapping in three cards showing the same unit or one of each unit in the game awards new units.",
+      "evidence": [
+        {
+          "chunk_id": "review-sega16#1",
+          "quote": "Each player may hold a maximum of five cards on his hand and swapping in three cards showing the same or one out of each unit in the game also awards new units.",
+          "source_id": "review-sega16",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "review-sega16-1-7",
+      "type": "mechanic",
+      "subject": "Bonus Cards",
+      "predicate": "grants_bonus_unit",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663741
+      ],
+      "missable": false,
+      "text": "If one of the cards handed in shows a territory you already own, you get another bonus unit to place in that territory.",
+      "evidence": [
+        {
+          "chunk_id": "review-sega16#1",
+          "quote": "Should one of those cards you handed in also show a territory you already own, you also get another bonus unit to place in said territory.",
+          "source_id": "review-sega16",
+          "stance": "supports"
+        },
+        {
+          "source_id": "manual",
+          "chunk_id": "manual#6",
+          "quote": "If any of the 3 cards you have earned has the picture of a territory you occupy, you receive 2 extra armies.",
+          "stance": "supports",
+          "note": "Occupied-territory card bonus"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "review-sega16",
+        "manual"
+      ]
+    },
+    {
+      "id": "review-sega16-1-8",
+      "type": "tip",
+      "subject": "Attacking",
+      "predicate": "combat_advice",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Attacking a region with the same number of units defending it gives about 50/50 chances of succeeding, so you should usually only attack with superior numbers while still attacking each round to keep gathering bonus cards.",
+      "evidence": [
+        {
+          "chunk_id": "review-sega16#1",
+          "quote": "Basically speaking, if you attack another region with the same number of units that are defending said area, chances are usually about 50/50 of that attack succeeding or not. So you should usually only attack if you have superior numbers, but if you want to keep on gathering those valuable bonus cards, you also have to keep on attacking each and every round.",
+          "source_id": "review-sega16",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "review-sega16-2-1",
+      "type": "mechanic",
+      "subject": "Eliminating Opponents",
+      "predicate": "grants_cards",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663737,
+        663735,
+        663736
+      ],
+      "missable": false,
+      "text": "Eliminating another player nets you all the bonus cards that player had not turned in yet, which yields a new influx of units.",
+      "evidence": [
+        {
+          "chunk_id": "review-sega16#2",
+          "quote": "Also, the bonus armies can make the tide of the game shift rapidly, especially since eliminating another player may net you all the bonus cards he hadn’t turned in yet, which will in return net a sweet new influx of new units.",
+          "source_id": "review-sega16",
+          "stance": "supports"
+        },
+        {
+          "source_id": "manual",
+          "chunk_id": "manual#4",
+          "quote": "you win any RISK cards that player has earned",
+          "stance": "supports",
+          "note": "Eliminated player's cards pass to you"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "review-sega16",
+        "manual"
+      ]
+    },
+    {
+      "id": "review-sega16-2-2",
+      "type": "mechanic",
+      "subject": "Game Setup",
+      "predicate": "has_options",
+      "object": null,
+      "location": "Classic Mode",
+      "requires": [],
+      "achievement_ids": [
+        663731,
+        663732
+      ],
+      "missable": false,
+      "text": "In classic mode, you can set up a game with two to six human or computer opponents, and tune the AI to three difficulty settings: beginner, intermediate, or expert.",
+      "evidence": [
+        {
+          "chunk_id": "review-sega16#2",
+          "quote": "In the Genesis port of the well-known classic, easily identified as classic mode, you have the option of setting up a game with two to six players, made up of either human or computer opponents. The AI itself can be tuned in three difficulty settings (beginner, intermediate or expert), each of which is noticeable different.",
+          "source_id": "review-sega16",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "review-sega16-2-3",
+      "type": "enemy",
+      "subject": "Beginner AI",
+      "predicate": "behavior",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "At the lowest difficulty setting, the computer tends to attack randomly even when the defense outnumbers its offense.",
+      "evidence": [
+        {
+          "chunk_id": "review-sega16#2",
+          "quote": "At the lowest setting, the computer has the tendency to attack rather randomly, even if the defense may outnumber his offense.",
+          "source_id": "review-sega16",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "review-sega16-2-4",
+      "type": "tip",
+      "subject": "Intermediate AI",
+      "predicate": "behavior",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663732
+      ],
+      "missable": false,
+      "text": "At intermediate difficulty, the AI may become determined to conquer a specific territory and dump most of its units in one region, making it very vulnerable on other fronts.",
+      "evidence": [
+        {
+          "chunk_id": "review-sega16#2",
+          "quote": "At intermediate the skill is noticeably better, though the AI may hang itself up on being doggedly determined to conquer a specific territory and dumping most of its units in one region, making it very vulnerable on other potential fronts.",
+          "source_id": "review-sega16",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "review-sega16-2-5",
+      "type": "tip",
+      "subject": "Computer Opponents",
+      "predicate": "exploitable_by",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Using the same AI setting for all computer-controlled players makes them all follow the same strategy, making the game easier to exploit.",
+      "evidence": [
+        {
+          "chunk_id": "review-sega16#2",
+          "quote": "However, having several computer-controlled players at the same AI setting made things a bit predictable: Use the same setting for all, and they all follow the same strategy, making the game easier to exploit.",
+          "source_id": "review-sega16",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "review-sega16-2-6",
+      "type": "mechanic",
+      "subject": "Classic Mode Battles",
+      "predicate": "resolved_by",
+      "object": null,
+      "location": "Classic Mode",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In classic mode, battles show cannons firing upon one another while the computer calculates the odds in the background like virtual dice rolls and numbers whittle down.",
+      "evidence": [
+        {
+          "chunk_id": "review-sega16#2",
+          "quote": "It’s just the same image of cannons firing upon one another (while the computer calculates the odds in the background, kind of like virtually rolling the dice of the board game version) and numbers whittling down.",
+          "source_id": "review-sega16",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "review-sega16-3-1",
+      "type": "mechanic",
+      "subject": "Arcade Mode",
+      "predicate": "gameplay",
+      "object": null,
+      "location": "Arcade Mode",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Arcade mode uses the same game setup as classic mode, but lets you take direct control whenever a battle breaks out on a split-screen with the attacker on the left and the defender on the right.",
+      "evidence": [
+        {
+          "chunk_id": "review-sega16#3",
+          "quote": "That’s why, next to the aforementioned classic play style, they’ve also included an arcade mode where you get to fight your own battles. While the setup of the game (including choosing your opponents and  your starting territories and planning out and moving your units) is pretty much the same, whenever a battle breaks out, you get to take direct control. The battles are then shown in a split-screen, with the attacker on the left and the defender on the right side.",
+          "source_id": "review-sega16",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "review-sega16-3-2",
+      "type": "mechanic",
+      "subject": "Arcade Mode Units",
+      "predicate": "unit_values",
+      "object": null,
+      "location": "Arcade Mode",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In arcade battles, you control artillery firing at enemy troops running across the map: shooting infantry, which stands still occasionally, decreases enemy units by one, while cavalry rides in continuous motion and is worth two units.",
+      "evidence": [
+        {
+          "chunk_id": "review-sega16#3",
+          "quote": "Here, you’re firing a cannon while enemy troops are running across the map in front of you. In a neat touch, they added the classic unit types. Shooting infantry, which stands still every once in a while, decreases the enemy’s number of units by one. Cavalry rides on in a continuous motion and is itself worth two units. You yourself are in charge of the artillery and shoot them down.",
+          "source_id": "review-sega16",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "review-sega16-3-3",
+      "type": "mechanic",
+      "subject": "Arcade Mode Controls",
+      "predicate": "controls",
+      "object": null,
+      "location": "Arcade Mode",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In arcade mode, adjust your aim with the D-Pad and fire shots at enemies by pressing the A button.",
+      "evidence": [
+        {
+          "chunk_id": "review-sega16#3",
+          "quote": "Adjusting your aim with the D-Pad, you fire shots at your enemies by pressing the A button.",
+          "source_id": "review-sega16",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "review-sega16-3-4",
+      "type": "tip",
+      "subject": "Arcade Mode AI",
+      "predicate": "difficulty_tip",
+      "object": null,
+      "location": "Arcade Mode",
+      "requires": [],
+      "achievement_ids": [
+        663744,
+        663745
+      ],
+      "missable": false,
+      "text": "In arcade mode, beginner enemies are laughable and intermediate enemies allow you, after a little training, to plow through the world map even when attacking with a minority of armies.",
+      "evidence": [
+        {
+          "chunk_id": "review-sega16#3",
+          "quote": "While the beginner enemy is laughable in this mode and in intermediate provides a somewhat random but enjoyable exercise that, after a little training, allows you to plow your way through the world map even if you’re attacking with a minority, you’d better be an expert in controlling the battles before daring to challenge an expert-level opponent.",
+          "source_id": "review-sega16",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "review-sega16-3-5",
+      "type": "tip",
+      "subject": "Expert AI",
+      "predicate": "difficulty_warning",
+      "object": null,
+      "location": "Arcade Mode",
+      "requires": [],
+      "achievement_ids": [
+        663746
+      ],
+      "missable": false,
+      "text": "In arcade mode, the expert-level AI hits its target with almost every shot in rapid succession and whittles your troops down to zero in no time.",
+      "evidence": [
+        {
+          "chunk_id": "review-sega16#3",
+          "quote": "This AI is a beast, whittling your troops down to zero in no time, hitting his target with almost every shot in rapid succession! So if you want to beat the game in arcade mode with the AI set at the highest skill, you’re definitely in for a meaty challenge.",
+          "source_id": "review-sega16",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "review-sega16-3-6",
+      "type": "mechanic",
+      "subject": "Battle View",
+      "predicate": "mode_switch_rule",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "You can switch between classic and arcade mode at any time, and you can switch battle view off during your turn, but turning battle view off automatically switches the game to classic mode so you cannot manually defend arcade-style when attacked.",
+      "evidence": [
+        {
+          "chunk_id": "review-sega16#3",
+          "quote": "You can switch between classic and arcade mode at any time. If you don’t want to watch every single fight sequence, you can even switch the battle view off. However, you can only do so when it’s your turn, and the game then automatically switches to classic mode. So if you don’t want to watch every single fight between AI opponents, but still want to manually defend yourself arcade-style when you’re being attacked, tough luck.",
+          "source_id": "review-sega16",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-sega16"
+      ]
+    },
+    {
+      "id": "review-vizzed-3-1",
+      "type": "mechanic",
+      "subject": "Attack modes",
+      "predicate": "triggers",
+      "object": "Battle scenery",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Choosing \"Attack\" or \"Continuous attack\" mode when striking shows cannons firing at each other with different scenery depending on what country you are attacking.",
+      "evidence": [
+        {
+          "chunk_id": "review-vizzed#3",
+          "quote": "If you choose \"Attack\" or \"Continuous attack\" mode when striking, you will see the cannons firing at each other, and notice that the scenery is different, depending on what country you're attacking.",
+          "source_id": "review-vizzed",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-vizzed"
+      ]
+    },
+    {
+      "id": "review-vizzed-3-2",
+      "type": "mechanic",
+      "subject": "Arcade mode",
+      "predicate": "triggers",
+      "object": "Target shooting battle",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In \"Arcade\" mode, infantry and cavalry scurry from side to side as targets while two cannons fire.",
+      "evidence": [
+        {
+          "chunk_id": "review-vizzed#3",
+          "quote": "In \"Arcade\" mode (yes, they put an Arcade mode in there, which turned out to be an unfortunate mistake in my opinion), you will see infantry and cavalry scurrying from side to side, acting as nothing but targets, and two cannons firing.",
+          "source_id": "review-vizzed",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-vizzed"
+      ]
+    },
+    {
+      "id": "review-vizzed-3-3",
+      "type": "mechanic",
+      "subject": "Battle scenes",
+      "predicate": "has_option",
+      "object": "Toggle on and off",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Various types of battle scenes can be toggled on and off.",
+      "evidence": [
+        {
+          "chunk_id": "review-vizzed#3",
+          "quote": "So with nice animations, varying scenery that is also well drawn, and various types of battle scenes which can be toggled on and off, Risk on the Sega Genesis manages to put on a decent enough graphics show for a board game turned 16-bit video game.",
+          "source_id": "review-vizzed",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-vizzed"
+      ]
+    },
+    {
+      "id": "review-vizzed-4-1",
+      "type": "mechanic",
+      "subject": "Game setup",
+      "predicate": "has_option",
+      "object": "Three difficulty levels and two to six players",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The game offers three difficulty levels and the option of playing with anywhere from two to six players.",
+      "evidence": [
+        {
+          "chunk_id": "review-vizzed#4",
+          "quote": "However, it does offer three difficulty levels, as well as the option of playing with anywhere from two to six players.",
+          "source_id": "review-vizzed",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-vizzed"
+      ]
+    },
+    {
+      "id": "review-vizzed-4-2",
+      "type": "mechanic",
+      "subject": "Arcade mode",
+      "predicate": "has_gameplay",
+      "object": "Shoot opposing armies with cannons",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Arcade mode puts you in the fight, trying to shoot the opposing armies with your cannons.",
+      "evidence": [
+        {
+          "chunk_id": "review-vizzed#4",
+          "quote": "And there are a lot of possibilities with these options, and the arcade mode which actually puts you in the fight, trying to shoot the opposing armies with your cannons.",
+          "source_id": "review-vizzed",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-vizzed"
+      ]
+    },
+    {
+      "id": "review-vizzed-4-3",
+      "type": "mechanic",
+      "subject": "Pause menu",
+      "predicate": "allows",
+      "object": "Switch between classic and arcade modes",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "You can pause the game and switch between classic and arcade modes at any time.",
+      "evidence": [
+        {
+          "chunk_id": "review-vizzed#4",
+          "quote": "Thankfully, you can pause the game and switch between classic and arcade modes at any time.",
+          "source_id": "review-vizzed",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-vizzed"
+      ]
+    },
+    {
+      "id": "review-vizzed-4-4",
+      "type": "mechanic",
+      "subject": "Multiplayer",
+      "predicate": "requires",
+      "object": "Separate controller per human player",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The game requires each human player to have their own controller.",
+      "evidence": [
+        {
+          "chunk_id": "review-vizzed#4",
+          "quote": "Another area they came up short in, is requiring each human player to have their own controller.",
+          "source_id": "review-vizzed",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-vizzed"
+      ]
+    },
+    {
+      "id": "review-vizzed-4-5",
+      "type": "mechanic",
+      "subject": "Risk",
+      "predicate": "has_objective",
+      "object": "Gain control of every country in the world",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The objective is to gain control of every single country in the world.",
+      "evidence": [
+        {
+          "chunk_id": "review-vizzed#4",
+          "quote": "The objective is to manage to gain control of every single country in the world.",
+          "source_id": "review-vizzed",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-vizzed"
+      ]
+    },
+    {
+      "id": "review-vizzed-4-6",
+      "type": "tip",
+      "subject": "Difficulty levels",
+      "predicate": "scales_between",
+      "object": "Beginner, intermediate, and expert",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663731
+      ],
+      "missable": false,
+      "text": "There is very little change in difficulty between beginner and intermediate, but a drastic change between intermediate and expert.",
+      "evidence": [
+        {
+          "chunk_id": "review-vizzed#4",
+          "quote": "I personally saw very little, if any change in difficulty between beginner and intermediate, but a drastic change between intermediate and expert.",
+          "source_id": "review-vizzed",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-vizzed"
+      ]
+    },
+    {
+      "id": "review-vizzed-4-7",
+      "type": "mechanic",
+      "subject": "Battle outcomes",
+      "predicate": "has_behavior",
+      "object": "Predetermined results",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Battles are predetermined at times, giving the exact same results when loading save states prior to a battle and attacking again.",
+      "evidence": [
+        {
+          "chunk_id": "review-vizzed#4",
+          "quote": "Also I was disappointed to find that the battles were predetermined at times (if not always). I found this by using save states prior to a battle or two and attacking, then loading and trying again. Each time I got the exact same results.",
+          "source_id": "review-vizzed",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-vizzed"
+      ]
+    },
+    {
+      "id": "review-vizzed-5-1",
+      "type": "mechanic",
+      "subject": "Fast Setup",
+      "predicate": "allows",
+      "object": "Automatic troop deployment",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Fast Setup, touching one button makes the computer deploy your troops.",
+      "evidence": [
+        {
+          "chunk_id": "review-vizzed#5",
+          "quote": "Fast Setup: Touch one button and the computer deploys your troops.",
+          "source_id": "review-vizzed",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-vizzed"
+      ]
+    },
+    {
+      "id": "review-vizzed-5-2",
+      "type": "mechanic",
+      "subject": "Computer Intelligence",
+      "predicate": "allows",
+      "object": "Battle friends or 6 computer enemies",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "You can battle your friends or the A.I. of 6 computer enemies.",
+      "evidence": [
+        {
+          "chunk_id": "review-vizzed#5",
+          "quote": "Computer Intelligence: Battle your friends or the A.I. of 6 computer enemies.",
+          "source_id": "review-vizzed",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-vizzed"
+      ]
+    },
+    {
+      "id": "review-vizzed-5-3",
+      "type": "mechanic",
+      "subject": "Fast Play",
+      "predicate": "allows",
+      "object": "Classic attack or computer fight to the finish",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Fast Play, you can pick the classic attack or a computer fight to the finish.",
+      "evidence": [
+        {
+          "chunk_id": "review-vizzed#5",
+          "quote": "Fast Play: Pick the classic attack or a computer fight to the finish.",
+          "source_id": "review-vizzed",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-vizzed"
+      ]
+    },
+    {
+      "id": "review-vizzed-5-4",
+      "type": "mechanic",
+      "subject": "Arcade Competition",
+      "predicate": "determines",
+      "object": "Attack outcome by skill",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Arcade Competition, your skill determines the outcome of the attack.",
+      "evidence": [
+        {
+          "chunk_id": "review-vizzed#5",
+          "quote": "Arcade Competition: Where your skill determines the outcome of the attack!",
+          "source_id": "review-vizzed",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-vizzed"
+      ]
+    },
+    {
+      "id": "review-vizzed-7-1",
+      "type": "tip",
+      "subject": "Battle view",
+      "predicate": "speeds_up",
+      "object": "Other players' turns",
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Press start and turn off the battle view so the other players' turns go by much faster.",
+      "evidence": [
+        {
+          "chunk_id": "review-vizzed#7",
+          "quote": "Millesea, if you press start and turn off the battle view the other players' turns go by much faster.",
+          "source_id": "review-vizzed",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "review-vizzed"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-2-1",
+      "type": "mechanic",
+      "subject": "Risk",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Risk is a turn-based game for two to six players, either player- or computer-controlled.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#2",
+          "quote": "_Risk_ is a turn-based game for two to six players, either player- or computer-controlled, which works very similarly to the Parker Brothers board game.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-2-2",
+      "type": "map",
+      "subject": "World Map",
+      "predicate": "has_layout",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The standard version is played on a board depicting a stylised Napoleonic-era political map of the Earth, divided into forty-two territories grouped into six continents.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#2",
+          "quote": "The standard version is played on a board depicting a stylised Napoleonic-era political map of the Earth, divided into forty-two territories, which are grouped into six continents.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-2-3",
+      "type": "mechanic",
+      "subject": "World Domination",
+      "predicate": "how_to_unlock",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663730,
+        663735
+      ],
+      "missable": false,
+      "text": "The primary object of the game is \"world domination,\" to occupy every territory on the board and eliminate all other players.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#2",
+          "quote": "The primary object of the game is \"world domination,\" or to occupy every territory on the board and in so doing, eliminate all other players.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-2-4",
+      "type": "mechanic",
+      "subject": "Computer Difficulty",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "There are three difficulties for computer players: Beginner difficulty computers shoot slowly in arcade mode, while difficult ones shoot very quickly with better range accuracy.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#2",
+          "quote": "There are three difficulties for the computer players to be. Beginner difficulty computers shoot slowly in arcade mode and difficult ones shoot very quickly and with a better range accuracy.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-2-5",
+      "type": "tip",
+      "subject": "Computer AI",
+      "predicate": "has_behavior",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663731
+      ],
+      "missable": false,
+      "text": "Difficult computer players tend to try and overwhelm an area rather than build up in multiple places.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#2",
+          "quote": "Beginner difficulty computers shoot slowly in arcade mode and difficult ones shoot very quickly and with a better range accuracy. They also tend to try and overwhelm an area rather than build up in multiple places.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-3-1",
+      "type": "mechanic",
+      "subject": "Game Setup",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Risk starts with all players selecting countries to occupy, after which the remainder of the initial armies are placed wherever a player sees fit.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "_Risk_ starts with all of the players selecting countries to occupy. Once they are occupied, the remainder of the initial armies are placed wherever a player sees fit.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-3-2",
+      "type": "mechanic",
+      "subject": "Beginning Armies",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The number of beginning armies depends on the amount of players: 2 Players get 40 Armies, 3 Players get 35 Armies, 4 Players get 30 Armies, 5 Players get 25 Armies, and 6 Players get 20 Armies.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "The number of beginning armies depends on the amount of players:...* 2 Players: 40 Armies...* 3 Players: 35 Armies...* 4 Players: 30 Armies...* 5 Players: 25 Armies...* 6 Players: 20 Armies",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        },
+        {
+          "source_id": "manual",
+          "chunk_id": "manual#6",
+          "quote": "If 6 are playing, each player receives 20 armies.",
+          "stance": "supports",
+          "note": "Starting armies"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "wiki-segaretro",
+        "manual"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-3-3",
+      "type": "mechanic",
+      "subject": "Country Selection",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Players can choose their countries at the beginning manually or have the computer auto-select countries for all players at random, which generally gives a very balanced location for every player though they are entirely random and thus all vulnerable.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "Players can choose their countries at the beginning manually or have the computer auto-select countries for all players at random. This does generally give a very balanced location for every player; however, they are entirely random and thus all vulnerable.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-3-4",
+      "type": "mechanic",
+      "subject": "Auto Army Placement",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The computer can also place extra armies seemingly at random.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "The computer can also place extra armies too. It will again do this seemingly at random.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-3-5",
+      "type": "mechanic",
+      "subject": "Turn Order",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Once initial army placement has been completed, one player is randomly selected to go first.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "Once the initial army placement has been completed, one player will be randomly selected to go first.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-3-6",
+      "type": "mechanic",
+      "subject": "Start of Turn Armies",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663739,
+        663740
+      ],
+      "missable": false,
+      "text": "At the start of a turn, a player receives a minimum of three armies for controlling at least one country, and beyond that gets one army for every three countries controlled (for example, twelve countries give four armies per turn, while two countries still give three armies).",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "At the start of a turn, a player will receive new armies for any territories or continents they control. Each turn a player gets a minimum of three armies for controlling at least one country. Beyond that, a player gets one army for every three countries he or she controls. So if a player has twelve countries, he or she will get four armies per turn. However, even if a player has only two countries, they will still get three armies.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-3-7",
+      "type": "mechanic",
+      "subject": "Africa",
+      "predicate": "grants_armies",
+      "object": "3 extra armies",
+      "location": "Africa",
+      "requires": [],
+      "achievement_ids": [
+        663726
+      ],
+      "missable": false,
+      "text": "Controlling the entire continent of Africa grants 3 extra armies at the start of a turn.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "Players get extra armies at the start of a turn if they have control of an entire continent....* Africa: 3",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ],
+      "problems": [
+        "corroboration rejected: quote too short: \"Africa-3\""
+      ]
+    },
+    {
+      "id": "wiki-segaretro-3-8",
+      "type": "mechanic",
+      "subject": "Asia",
+      "predicate": "grants_armies",
+      "object": "7 extra armies",
+      "location": "Asia",
+      "requires": [],
+      "achievement_ids": [
+        663729,
+        663740
+      ],
+      "missable": false,
+      "text": "Controlling the entire continent of Asia grants 7 extra armies at the start of a turn.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "Players get extra armies at the start of a turn if they have control of an entire continent....* Asia: 7",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        },
+        {
+          "source_id": "review-sega16",
+          "chunk_id": "review-sega16#1",
+          "quote": "ranging over 12 regions, awards seven",
+          "stance": "supports",
+          "note": "Asia continent bonus"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "wiki-segaretro",
+        "review-sega16"
+      ],
+      "problems": [
+        "corroboration rejected: quote too short: \"Asia-7\""
+      ]
+    },
+    {
+      "id": "wiki-segaretro-3-9",
+      "type": "mechanic",
+      "subject": "Australia",
+      "predicate": "grants_armies",
+      "object": "2 extra armies",
+      "location": "Australia",
+      "requires": [],
+      "achievement_ids": [
+        663724
+      ],
+      "missable": false,
+      "text": "Controlling the entire continent of Australia grants 2 extra armies at the start of a turn.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "Players get extra armies at the start of a turn if they have control of an entire continent....* Australia: 2",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        },
+        {
+          "source_id": "review-sega16",
+          "chunk_id": "review-sega16#1",
+          "quote": "which both consist of just four territories, net two bonus armies",
+          "stance": "supports",
+          "note": "Australia continent bonus"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "wiki-segaretro",
+        "review-sega16"
+      ],
+      "problems": [
+        "corroboration rejected: quote too short: \"Australia-2\""
+      ]
+    },
+    {
+      "id": "wiki-segaretro-3-10",
+      "type": "mechanic",
+      "subject": "Europe",
+      "predicate": "grants_armies",
+      "object": "5 extra armies",
+      "location": "Europe",
+      "requires": [],
+      "achievement_ids": [
+        663728
+      ],
+      "missable": false,
+      "text": "Controlling the entire continent of Europe grants 5 extra armies at the start of a turn.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "Players get extra armies at the start of a turn if they have control of an entire continent....* Europe: 5",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ],
+      "problems": [
+        "corroboration rejected: quote too short: \"Europe-5\""
+      ]
+    },
+    {
+      "id": "wiki-segaretro-3-11",
+      "type": "mechanic",
+      "subject": "North America",
+      "predicate": "grants_armies",
+      "object": "5 extra armies",
+      "location": "North America",
+      "requires": [],
+      "achievement_ids": [
+        663727
+      ],
+      "missable": false,
+      "text": "Controlling the entire continent of North America grants 5 extra armies at the start of a turn.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "Players get extra armies at the start of a turn if they have control of an entire continent....* North America: 5",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ],
+      "problems": [
+        "corroboration rejected: quote too short: \"N. America-5\""
+      ]
+    },
+    {
+      "id": "wiki-segaretro-3-12",
+      "type": "mechanic",
+      "subject": "South America",
+      "predicate": "grants_armies",
+      "object": "2 extra armies",
+      "location": "South America",
+      "requires": [],
+      "achievement_ids": [
+        663725
+      ],
+      "missable": false,
+      "text": "Controlling the entire continent of South America grants 2 extra armies at the start of a turn.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "Players get extra armies at the start of a turn if they have control of an entire continent....* South America: 2",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        },
+        {
+          "source_id": "review-sega16",
+          "chunk_id": "review-sega16#1",
+          "quote": "which both consist of just four territories, net two bonus armies",
+          "stance": "supports",
+          "note": "South America continent bonus"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "wiki-segaretro",
+        "review-sega16"
+      ],
+      "problems": [
+        "corroboration rejected: quote too short: \"S. America-2\""
+      ]
+    },
+    {
+      "id": "wiki-segaretro-3-13",
+      "type": "mechanic",
+      "subject": "Risk Cards",
+      "predicate": "earned_by",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "A card is gained at the end of any turn in which a player won at least one battle.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "A card is gained at the end of any turn in which a player won at least one battle.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        },
+        {
+          "source_id": "manual",
+          "chunk_id": "manual#3",
+          "quote": "you earn one (and only one) RISK card",
+          "stance": "supports",
+          "note": "One card per turn with a won battle"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "wiki-segaretro",
+        "manual"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-3-14",
+      "type": "mechanic",
+      "subject": "Card Sets",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663739,
+        663740,
+        663742
+      ],
+      "missable": false,
+      "text": "At the start of a turn, a player may trade in a set of three cards—either three of a kind or one of each of the three designs (Infantry, Cavalry, and Artillery)—to receive armies.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "In addition to countries and continents, a player may receive armies for trading in cards....At the start of a turn, a player may trade in a set of three cards. There are three different designs on the cards, Infantry, Cavalry and Artillery. A player must either trade in three of a kind, or one of each.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-3-15",
+      "type": "mechanic",
+      "subject": "Card Deck",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "There are 42 country cards in all, one representing each country, plus two wild cards that have all three pictures on them without a country associated with them.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "There are 42 of these cards in all, one representing each country. In addition, there are two wild cards as well, which have all three pictures on them, but do not have a country associated with them.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-3-16",
+      "type": "mechanic",
+      "subject": "Card Trade Timing",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663736,
+        663743
+      ],
+      "missable": false,
+      "text": "Players may trade in cards only at the start of a turn, or when eliminating another player brings their combined card total to six cards or more, in which case the hand must be reduced to a minimum of four cards.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "Players may trade in cards only at the start of a turn, or if they eliminate another player from the game and get too many cards by virtue of defeating them. This only occurs if their card total plus your existing card total brings you to six cards or more, in which a player's hand must be reduced to a minimum of four cards.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        },
+        {
+          "source_id": "manual",
+          "chunk_id": "manual#4",
+          "quote": "If winning them gives you 6 or more cards, you must immediately trade in enough matched sets to reduce your hand to 4, 3 or 2 cards",
+          "stance": "supports",
+          "note": "Forced trade after an elimination"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "wiki-segaretro",
+        "manual"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-3-17",
+      "type": "mechanic",
+      "subject": "Trading In Cards",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663739,
+        663742,
+        663743
+      ],
+      "missable": false,
+      "text": "Trading in sets of cards is done by hitting the C button on the beginning of a turn screen, and how many cards are traded in and in what combination determines the amount of armies received.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "When trading in sets of cards, which is done by hitting the [](/File:CButton.svg \"C\") button on the beginning of a turn screen, the player will get extra armies to place just as when for controlling countries and continents. How many cards are traded in and in what combination determines the amount of armies received.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-3-18",
+      "type": "mechanic",
+      "subject": "Country Card Bonus",
+      "predicate": "how_to_unlock",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663741
+      ],
+      "missable": false,
+      "text": "When trading in cards, if the player controls any of the countries on a card traded in, they gain two additional armies on that country, though if multiple cards picture controlled countries they only get the armies on one territory.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#3",
+          "quote": "When trading in cards, if the player controls any of the countries on a card traded in, they will gain two additional armies on that country. If multiple cards contain pictures of countries controlled, they will only get the armies on one of the territories.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        },
+        {
+          "source_id": "manual",
+          "chunk_id": "manual#6",
+          "quote": "If any of the 3 cards you have earned has the picture of a territory you occupy, you receive 2 extra armies.",
+          "stance": "supports",
+          "note": "Occupied-territory card bonus"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "wiki-segaretro",
+        "manual"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-4-1",
+      "type": "mechanic",
+      "subject": "Attacking",
+      "predicate": "requires",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663733,
+        663734,
+        663738
+      ],
+      "missable": false,
+      "text": "The attacker must have at least two armies to initiate an attack, and a country may attack any country which it directly borders.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#4",
+          "quote": "The attacker must have at least two armies to initiate an attack. A country may attack any country which it directly borders.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-4-2",
+      "type": "transition",
+      "subject": "Alaska",
+      "predicate": "leads_to",
+      "object": "Kamchatka",
+      "location": "North America",
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Alaska is directly next to Kamchatka so that the west and east sides of the world connect to each other.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#4",
+          "quote": "Alaska is claimed to be directly next to Kamchatka so that the west and east sides of the world connect to each other.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-4-3",
+      "type": "tip",
+      "subject": "Winning a Battle",
+      "predicate": "recommended_action",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "It is highly recommended that players win at least one battle per turn in order to receive a card on the next turn.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#4",
+          "quote": "It is highly recommended that players win one battle per turn, minimum, in order to receive a card on the next turn.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-4-4",
+      "type": "mechanic",
+      "subject": "Battle Mode",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Risk has two main modes for battle, and the mode may be changed using the START button at any point when viewing the world map during a turn.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#4",
+          "quote": "_Risk_ has two main modes for battle: the mode may be changed using the  START  button at any point when viewing the world map during a turn.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-4-5",
+      "type": "mechanic",
+      "subject": "Classic Mode",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Classic mode, pressing a button fires cannons with the same hit chances as rolling real dice, both attacker and defender choose how many cannons or dice to use, and hitting B returns to the battle menu.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#4",
+          "quote": "Classic mode shows a battle field where pressing a button will fire cannons at the other player. The cannons' chances of hitting are the same chances you would have if you were rolling real dice....The attacker and defender may each choose how many cannons, or dice, they wish to use. Hitting [](/File:BButton.svg \"B\") at either time will return the players to the battle menu.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-4-6",
+      "type": "mechanic",
+      "subject": "Classic Mode Battle Options",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "Battle options for Classic Mode are Attack (players press the button to fire at their opponent and fire back), Continuous Attack (the computer auto-fires for all players until the battle is over), and Fast Battle (the computer determines and shows the winner).",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#4",
+          "quote": "Battle options for Classic Mode are:...* Attack - This allows players to press the button to fire at their opponent, and then they press the button to fire back....* Continuous Attack - The computer auto-fires for all players until the battle is over....* Fast Battle - The computer determines who the winner is and shows a player.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-4-7",
+      "type": "mechanic",
+      "subject": "Attacker Cannons",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "The attacker may use up to three cannons (dice), which increases both the attacker's chances to hit a defender and the defender's chances to hit the attacker.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#4",
+          "quote": "The attacker may use up to three cannons [dice]. This increases the amount of chances the attacker will hit a defender. It also increases the chances the defender will hit the attacker.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-4-8",
+      "type": "mechanic",
+      "subject": "Territory Occupation",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "If an attacker uses more than one cannon, that player is forced to occupy the territory with two or three units depending on how many cannons survive at the end of the turn.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#4",
+          "quote": "If an attacker uses more than one cannon, that player is forced to occupy the territory with two or three units [depending on how many cannons survive] at the end of the turn.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-4-9",
+      "type": "mechanic",
+      "subject": "Arcade Mode",
+      "predicate": "how_to_unlock",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [
+        663744
+      ],
+      "missable": false,
+      "text": "In Arcade mode, players each control the direction and range of a cannon to kill all of the opponent's units as they walk across the field of battle.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#4",
+          "quote": "Arcade mode is an interactive version of attack. Players will each have a cannon in which they control the direction and range of its firing and attempt to kill all of the opponents units as they walk across the field of battle.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-4-10",
+      "type": "mechanic",
+      "subject": "Arcade Mode Unit Damage",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Arcade mode, hitting a cavalry unit reduces the opponent's armies by two, and hitting an infantry unit reduces them by one.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#4",
+          "quote": "Hitting a cavalry unit reduces the opponents armies by two; hitting an infantry reduces it by one.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        },
+        {
+          "source_id": "manual",
+          "chunk_id": "manual#4",
+          "quote": "Hitting Cavalry is worth 2 points (and reduces your opponent's battle strength number by 2). Hitting Infantry is worth 1 point.",
+          "stance": "supports",
+          "note": "Arcade unit values"
+        }
+      ],
+      "status": "verified",
+      "sources": [
+        "wiki-segaretro",
+        "manual"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-4-11",
+      "type": "mechanic",
+      "subject": "Arcade Mode Spawn Order",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "An Arcade mode battle starts with a cavalry unit followed by an infantry unit if the battle has not ended, and after an infantry unit is hit, another cavalry unit appears.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#4",
+          "quote": "The battle starts with a cavalry unit, and then an infantry unit follows it, provided the battle has not ended. After an infantry unit is hit, another cavalry unit will appear.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-4-12",
+      "type": "mechanic",
+      "subject": "Arcade Mode Unit Movement",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Arcade mode, infantry units start from the outside area of the screen, run to an arbitrary point, stand there for a second, and run back off, while cavalry units run from outside to inside and back off at a much faster pace without stopping.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#4",
+          "quote": "All infantries start from the outside area of the screen, run to an arbitrary point, stand there for a second, and then run back off the screen. Cavalry units run from the outside to the inside and then back off, at a much faster pace and never stopping.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-4-13",
+      "type": "mechanic",
+      "subject": "Arcade Mode Attacker Loss",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Arcade mode, an attacker may never have their army reduced below one under any circumstances, and loses the battle once reduced to one.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#4",
+          "quote": "An attacker may never have their army reduced below one under any circumstances. However, once reduced to one, the attacker does lose the battle.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-4-14",
+      "type": "mechanic",
+      "subject": "Arcade Mode Computer Difficulty",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "In Arcade mode, computer opponents have improved accuracies and firing rates depending on their difficulty.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#4",
+          "quote": "Computer opponents will have accuracies and firing rates improved depending on their difficulty.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    },
+    {
+      "id": "wiki-segaretro-4-15",
+      "type": "mechanic",
+      "subject": "Fortify",
+      "predicate": "has_mechanic",
+      "object": null,
+      "location": null,
+      "requires": [],
+      "achievement_ids": [],
+      "missable": false,
+      "text": "To fortify, hit the START button and select \"fortify\" to move extra armies from one territory to an adjacent one, which ends the turn and requires at least two armies on the territory selected first.",
+      "evidence": [
+        {
+          "chunk_id": "wiki-segaretro#4",
+          "quote": "To fortify, hit the  START  button and select \"fortify.\" This allows players to move any extra armies from one territory to an adjacent one., which is useful for getting otherwise useless back lines armies closer to the front. It does, however, end the turn. Armies may only be moved if at least two are on the territory you select first.",
+          "source_id": "wiki-segaretro",
+          "stance": "supports"
+        }
+      ],
+      "status": "single_source",
+      "sources": [
+        "wiki-segaretro"
+      ]
+    }
+  ]
+}

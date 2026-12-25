@@ -1,0 +1,181 @@
+{
+  "format": "prose",
+  "true_100_criteria": {
+    "genre": "Turn-based strategy (board game adaptation)",
+    "categories": [
+      {
+        "name": "Continent Control",
+        "description": "Own every territory of each of the six continents at least once: Australia, South America, Africa, North America, Europe and Asia.",
+        "tracked_per_chapter": true
+      },
+      {
+        "name": "Combat and Elimination Milestones",
+        "description": "Capture 5 and then 10 countries in one turn, break an opponent's whole-continent hold, eliminate an opponent, eliminate one holding 3 or more cards, and eliminate 2 opponents in one turn.",
+        "tracked_per_chapter": true
+      },
+      {
+        "name": "Reinforcements and RISK Cards",
+        "description": "Receive 20 and then 40 new armies at once, trade a set holding a card of a country you own, and trade a set worth 25 or more armies.",
+        "tracked_per_chapter": true
+      },
+      {
+        "name": "Arcade Battles",
+        "description": "Capture a country in an Arcade battle, capture one while starting the battle with fewer armies than the defender, and hold a country against an Expert computer's Arcade attack.",
+        "tracked_per_chapter": true
+      },
+      {
+        "name": "Victory Conditions",
+        "description": "Conquer the world in a six-player game against five Intermediate or Expert computers with at least one Expert, then conquer it again in a second game without trading in any cards.",
+        "tracked_per_chapter": true
+      }
+    ],
+    "chapter_checkpoints": ["achievements"]
+  },
+  "playthroughs": 2,
+  "playthrough_notes": "Two full games. Game one is a six-player game: you as the only human against five computer opponents, all set to Intermediate or Expert with at least one Expert. It holds 22 of the 23 achievements, earned as the board allows; the chapters follow the usual shape of a game, from the first small continents to the final capture. Game two is a short game against a single computer for Not in the Cards, which forbids trading in any set. Game one cannot also be the card-free game: once you hold 5 or 6 cards you must trade in a set, and War Bonds needs a trade worth 25 armies. Every achievement in the set also requires that you are the only human player and never use Switch Player in the Main Menu. Capturing the last of the 42 territories ends the game, so anything still missing after the win needs a new game from the Main Menu's New Game option.",
+  "settings_notes": "Hardcore Mode. At setup, identify Player 1 as Human and every other player as Computer, and never select Switch Player in the Main Menu, which turns a Human into a Computer or back. For game one, choose six players and set the five computer opponents to Intermediate or Expert with at least one Expert. The Sega-16 reviewer notes that giving every computer player the same setting makes them all follow the same strategy, which is easier to exploit, and the Vizzed reviewer found Expert a drastic step up from Intermediate.",
+  "fact_ids": ["manual-1-11", "manual-1-12", "manual-2-3", "manual-5-14", "manual-5-15", "manual-3-8", "manual-6-1", "manual-6-10", "review-sega16-2-2", "review-sega16-2-5", "review-vizzed-4-6"],
+  "counter_totals": {},
+  "missables": [
+    {
+      "achievement_id": 663743,
+      "label": "Not in the Cards: any trade-in ends the attempt",
+      "deadline": "Before you begin any turn of the second game holding 5 cards, and before an elimination takes your hand to 6 or more cards: either one forces a trade-in. If it happens, start a New Game and try again.",
+      "chapter": 5,
+      "fact_ids": ["manual-3-8", "manual-4-12", "review-sega16-1-6", "manual-3-7", "manual-5-15"]
+    }
+  ],
+  "ponr": [
+    {
+      "label": "Capturing the 42nd territory",
+      "chapter": 4,
+      "warning": "Taking the last territory wins and ends the game. Before the final capture of game one, check that every game-one achievement has popped; any still missing needs a new game.",
+      "fact_ids": ["manual-6-1", "manual-5-15"]
+    }
+  ],
+  "challenges": [
+    {
+      "achievement_id": 663730,
+      "chapter": 4,
+      "starts_chapter": 1,
+      "starts_at": "Game Select",
+      "restriction": "from setup to the final capture, be the only Human player and never select Switch Player in the Main Menu; every achievement in the set has this condition",
+      "fact_ids": ["manual-5-14", "manual-1-12"]
+    },
+    {
+      "achievement_id": 663743,
+      "chapter": 5,
+      "starts_at": "New Game",
+      "restriction": "from the first turn of the second game until the last territory falls, never trade in a set of cards: never begin a turn holding 5 cards, so win battles on no more than four turns before the turn that takes the last territory, and on holding turns only place armies and fortify",
+      "fact_ids": ["manual-3-7", "manual-3-8", "manual-5-5", "review-sega16-1-6"]
+    }
+  ],
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Setup, the Rules of a Turn, and the First Continents",
+      "areas": ["Game_Setup", "Classic_Mode", "Turn_Sequence", "Australia", "South_America"],
+      "achievement_ids": [663724, 663725, 663738, 663741],
+      "fact_ids": [
+        "checklist-controls-1-1", "checklist-controls-1-2", "checklist-controls-1-3", "checklist-controls-1-4", "checklist-controls-1-5",
+        "manual-1-1", "manual-1-6", "manual-1-7", "manual-1-8", "manual-1-9", "manual-1-11", "manual-1-12",
+        "manual-2-1", "manual-2-2", "manual-2-3", "manual-2-4", "manual-2-5", "manual-2-6", "manual-2-7", "manual-2-8", "manual-2-9", "manual-2-10",
+        "manual-3-1", "manual-3-2", "manual-3-3", "manual-3-4", "manual-3-5", "manual-3-6", "manual-3-7", "manual-3-9", "manual-3-10", "manual-3-11", "manual-3-12", "manual-3-13", "manual-3-14",
+        "manual-4-1", "manual-4-2", "manual-4-3", "manual-4-4", "manual-4-5", "manual-4-10",
+        "manual-5-5", "manual-5-6", "manual-5-7", "manual-5-8", "manual-5-9", "manual-5-12", "manual-5-14",
+        "manual-6-2", "manual-6-4", "manual-6-5", "manual-6-6", "manual-6-9", "manual-6-11",
+        "review-sega16-1-1", "review-sega16-1-4", "review-sega16-1-5", "review-sega16-1-7", "review-sega16-1-8", "review-sega16-2-2", "review-sega16-2-3", "review-sega16-2-4", "review-sega16-2-5",
+        "review-vizzed-4-6", "review-vizzed-7-1",
+        "wiki-segaretro-2-5", "wiki-segaretro-3-2", "wiki-segaretro-3-3", "wiki-segaretro-3-5", "wiki-segaretro-3-9", "wiki-segaretro-3-12", "wiki-segaretro-3-13", "wiki-segaretro-3-18", "wiki-segaretro-4-1", "wiki-segaretro-4-3", "wiki-segaretro-4-5", "wiki-segaretro-4-6", "wiki-segaretro-4-7", "wiki-segaretro-4-8", "wiki-segaretro-4-15"
+      ],
+      "counters": {},
+      "notes": "Setup for game one: six players, Player 1 Human, Players 2 to 6 Computer, four set to Intermediate and at least one to Expert (all five on Expert also qualifies). This one setup covers Five-Front War, Expert Opinion and Hold the Line, so do not start the game with fewer opponents or any Beginner. Fast Computer Setup's Country Choices deals the territories evenly and lets you place your own armies. Australia and South America are the small continents (four territories, 2 bonus armies each): take one early and hold its entry points. Breaking Through comes from taking any one country from a computer that owns a whole continent; check the map for a computer holding a whole continent (Statistics in the Main Menu shows every player's status) and attack that continent's weakest country. Local Conscription comes with your first trade-in: pick a set that contains a card of a country you occupy, and select that card first so the 2 extra armies land there. Battle View Off speeds up computer turns but forces Classic battles, which matters for the Arcade chapter.",
+      "undocumented": ["the territory names inside each continent and which territories border which, beyond Alaska touching Kamchatka"]
+    },
+    {
+      "n": 2,
+      "title": "Arcade Battles",
+      "areas": ["Arcade_Mode"],
+      "achievement_ids": [663744, 663745, 663746],
+      "fact_ids": [
+        "manual-1-8", "manual-1-10", "manual-4-6", "manual-4-7", "manual-4-8", "manual-4-9", "manual-5-11", "manual-5-12",
+        "review-gl-1-6", "review-gl-1-13",
+        "review-sega16-3-1", "review-sega16-3-2", "review-sega16-3-3", "review-sega16-3-4", "review-sega16-3-5", "review-sega16-3-6",
+        "review-vizzed-3-2", "review-vizzed-4-3", "review-vizzed-4-4",
+        "wiki-segaretro-2-4", "wiki-segaretro-4-4", "wiki-segaretro-4-9", "wiki-segaretro-4-10", "wiki-segaretro-4-11", "wiki-segaretro-4-12", "wiki-segaretro-4-13", "wiki-segaretro-4-14"
+      ],
+      "counters": {},
+      "notes": "Done inside game one, during the early and middle turns. Switch the battle mode to Arcade from the Main Menu (Battle: Classic/Arcade). Hands-On General: capture any country in an Arcade battle; an Intermediate computer's territory is the easy target. Against the Odds: in Arcade, attack an Intermediate computer's country that has more armies than your attacking territory; the Sega-16 reviewer says that after a little training you can plow through Intermediate opponents even when attacking with a minority. Cavalry hits are worth 2 and infantry 1. Hold the Line: leave the battle mode on Arcade with Battle View On through the Expert computer's turn, so that its attack on you is fought as an Arcade battle and you shoot back as the defender. Turning Battle View Off switches the game to Classic, and Sega-16 warns the Expert hits with almost every shot. Hold the Line can pop whenever the Expert attacks you, so it may come in a later chapter's turns.",
+      "undocumented": ["how an Arcade battle ends in the defender's favour, beyond the attacker losing once reduced to one army", "a tested defensive tactic against an Expert computer's Arcade attack"]
+    },
+    {
+      "n": 3,
+      "title": "Middle Game: Africa, North America, Europe and the First Eliminations",
+      "areas": ["Africa", "North_America", "Europe", "RISK_Cards"],
+      "achievement_ids": [663726, 663727, 663728, 663733, 663735, 663737, 663739],
+      "fact_ids": [
+        "manual-3-8", "manual-4-11", "manual-4-12", "manual-5-1", "manual-5-2", "manual-5-3", "manual-5-4", "manual-5-10",
+        "manual-6-3", "manual-6-5", "manual-6-7", "manual-6-8", "manual-6-9", "manual-6-10", "manual-6-12",
+        "review-sega16-1-3", "review-sega16-1-4", "review-sega16-1-6", "review-sega16-2-1", "review-sega16-2-4",
+        "wiki-segaretro-3-6", "wiki-segaretro-3-7", "wiki-segaretro-3-10", "wiki-segaretro-3-11", "wiki-segaretro-3-14", "wiki-segaretro-3-15", "wiki-segaretro-3-16", "wiki-segaretro-3-17", "wiki-segaretro-4-1", "wiki-segaretro-4-2"
+      ],
+      "counters": {},
+      "notes": "Grow from the first continent into Africa (3 bonus armies), North America (5) and Europe (5); each achievement pops as soon as you own every country of that continent, so you do not have to keep it. Rapid Advance: on a turn with a large stack, chain five captures, moving the stack forward each time. One Less General and Spoils of War: eliminate a weakened computer; for Spoils of War pick one that is holding 3 or more cards (it has won battles on several turns without trading). Its cards become yours, and at 6 or more you must trade at once. Fresh Recruits: 20 or more new armies arrive once the trade-in values climb (4, 6, 8, 10, 12, 15, then 5 more per set, counted across every player's trades) and are added to your territory and continent armies at the start of a turn.",
+      "undocumented": []
+    },
+    {
+      "n": 4,
+      "title": "Endgame: Asia and World Conquest",
+      "areas": ["Asia", "World_Conquest"],
+      "achievement_ids": [663729, 663734, 663736, 663740, 663742, 663730, 663731, 663732],
+      "fact_ids": [
+        "manual-1-7", "manual-3-8", "manual-4-11", "manual-4-12", "manual-5-3", "manual-5-15",
+        "manual-6-1", "manual-6-3", "manual-6-4", "manual-6-5", "manual-6-10", "manual-6-12",
+        "review-sega16-1-4", "review-sega16-2-1", "review-sega16-2-2",
+        "review-vizzed-4-5", "review-vizzed-4-6",
+        "wiki-segaretro-2-3", "wiki-segaretro-2-5", "wiki-segaretro-3-6", "wiki-segaretro-3-8", "wiki-segaretro-3-14", "wiki-segaretro-3-16", "wiki-segaretro-4-1", "wiki-segaretro-4-2"
+      ],
+      "counters": {},
+      "notes": "Asia has 12 territories and the biggest bonus, 7 armies. War Bonds: the eighth set traded in by anyone is worth 25 armies (4, 6, 8, 10, 12, 15, 20, 25), so hold a set until the count reaches it. Grand Army: 40 or more new armies at once comes from a late, high-value set plus your territory count divided by three plus your continent bonuses. Forced March: once your stacks dwarf the computers', take 10 countries in one turn. Two Down: leave two computers on one or two territories each and wipe both out in the same turn. World Conqueror, Expert Opinion and Five-Front War all pop on the final capture in this six-player game, provided its setup from chapter 1 was kept and Switch Player was never used.",
+      "undocumented": []
+    },
+    {
+      "n": 5,
+      "title": "Second Game: Conquer Without Trading Cards",
+      "areas": ["Card_Free_Game"],
+      "achievement_ids": [663743],
+      "fact_ids": [
+        "manual-2-11", "manual-3-7", "manual-3-8", "manual-3-9", "manual-4-12", "manual-5-1", "manual-5-2", "manual-5-4", "manual-5-5", "manual-5-10", "manual-5-15",
+        "manual-6-1", "manual-6-2", "manual-6-4", "manual-6-7",
+        "review-sega16-1-6", "review-sega16-2-3",
+        "wiki-segaretro-3-2", "wiki-segaretro-3-13", "wiki-segaretro-3-16"
+      ],
+      "counters": {},
+      "notes": "Start a New Game with two players: you as Human and one Computer. The route sets it to Beginner, which the Sega-16 reviewer says attacks at random even when outnumbered; any difficulty qualifies. Each player starts with 40 armies. A card arrives at the end of every turn in which you won at least one battle, and holding 5 cards forces a trade-in, so you may win battles on at most four turns before the turn that takes the last territory. On every other turn, only place your new armies and fortify; you do not have to attack. Spend the holding turns massing armies, then use your few attacking turns on long chains of captures.",
+      "undocumented": ["whether a round won in an attack that captures nothing still earns a card at the end of the turn"]
+    }
+  ],
+  "unverifiable_achievement_ids": [],
+  "open_questions": [
+    {
+      "question": "When you are the only human, which controller defends in an Arcade battle against a computer attack (Hold the Line)?",
+      "guidance": "No source settles it. The manual says the Defender must use the second Controller, and also that one human may play with only one Controller against a computer opponent. Plug a controller into port 2 as well before the Expert's turn; if Controller 1 does not move your cannon when you are attacked, use Controller 2.",
+      "chapters": [2]
+    },
+    {
+      "question": "Do armies from a forced trade-in after an elimination count toward Fresh Recruits (20) and Grand Army (40), or only the total on the NEW ARMIES MENU at the start of a turn?",
+      "guidance": "No source says. Aim for the total shown on the NEW ARMIES MENU at the start of a turn: territories divided by three, plus continent bonuses, plus a traded set.",
+      "chapters": [3, 4]
+    },
+    {
+      "question": "In the card-free game, if eliminating the last opponent takes your hand to 6 or more cards, does the forced trade-in happen before the win counts for Not in the Cards?",
+      "guidance": "No source says. Make the final capture holding as few cards as you can: the fewer turns on which you win a battle, the smaller your hand when the opponent's cards pass to you.",
+      "chapters": [5]
+    },
+    {
+      "question": "Does a winning round in an attack that captures nothing earn a card at the end of the turn?",
+      "guidance": "The manual words it both as winning at least one battle and as capturing at least one territory. In the card-free game, do not attack at all on a turn where you do not plan to capture.",
+      "chapters": [5]
+    }
+  ]
+}
