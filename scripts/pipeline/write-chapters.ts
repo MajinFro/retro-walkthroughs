@@ -243,11 +243,34 @@ function fixCites(text: string): { text: string; fixed: number } {
  *  1. Demotes interior top-level `## ` headings (outside code blocks) to `### ` in non-overview chapters.
  *  2. Inserts `[MERMAID]` under the chapter title if the chapter has a route diagram and omitted the placeholder.
  *  3. Appends or updates the `> [!IMPORTANT] Cumulative 100% Checkpoint` block with the exact roadmap totals.
+ *  4. Replaces graph node ids written as prose ("Card_Free_Game") with the node's label
+ *     (4415: 1 of the 2 repair calls was only for such an id).
  */
+const nodeLabel = new Map(graph.nodes.filter((n) => /_/.test(n.id) && n.label).map((n) => [n.id, n.label]));
+function replaceNodeIds(lines: string[]): number {
+  let inCode = false;
+  let fixed = 0;
+  for (let i = 0; i < lines.length; i++) {
+    if (/^\s*```/.test(lines[i])) inCode = !inCode;
+    if (inCode) continue;
+    // leave citations, link targets and inline code alone
+    lines[i] = lines[i].replace(/(\[\[[^\]\n]*\]\]|\]\([^)]*\)|`[^`\n]*`)|\b[A-Za-z]+(?:_[A-Za-z0-9]+)+\b/g, (m, keep) => {
+      if (keep) return m;
+      const label = nodeLabel.get(m);
+      if (!label) return m;
+      fixed++;
+      return label;
+    });
+  }
+  return fixed;
+}
+
 function tidyStructure(t: string, text: string): { text: string; notes: string[] } {
   const notes: string[] = [];
   const eol = text.includes("\r\n") ? "\r\n" : "\n";
   let lines = text.split(/\r?\n/);
+  const idsFixed = replaceNodeIds(lines);
+  if (idsFixed) notes.push(`replaced ${idsFixed} graph node id(s) in the text with their labels`);
 
   if (t !== "overview") {
     let inCode = false;

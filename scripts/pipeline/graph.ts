@@ -68,6 +68,18 @@ export interface Roadmap {
    * unconfirmed and never recommend the risky option. chapters omitted = applies to every chapter.
    */
   open_questions?: { question: string; guidance: string; chapters?: number[] }[];
+  /**
+   * Game-wide rules that every step must obey (a forced card trade at 5 cards, a once-per-turn bonus, a lives
+   * limit). Every packet in `chapters` (omitted = all) gets the rule and its facts, so no chapter's advice can
+   * contradict it. In 4415 Risk a chapter told the player to "hold your set until the eighth set", which the
+   * forced trade at 5 cards makes impossible; the rule's fact sat in another chapter's packet.
+   */
+  game_rules?: { rule: string; fact_ids: string[]; chapters?: number[] }[];
+}
+
+/** game_rules that apply to chapter n (null = the overview, which gets them all) */
+export function gameRulesFor(roadmap: Roadmap, n: number | null) {
+  return (roadmap.game_rules ?? []).filter((r) => n === null || !r.chapters?.length || r.chapters.includes(n));
 }
 
 /**
@@ -256,6 +268,7 @@ export function packetFactIds(
     ...(roadmap.fact_ids ?? []),
     ...roadmap.missables.flatMap((m) => m.fact_ids),
     ...roadmap.ponr.flatMap((p) => p.fact_ids),
+    ...gameRulesFor(roadmap, null).flatMap((r) => r.fact_ids),
     ...usable.filter((f) => f.type === "mechanic").map((f) => f.id),
   ]);
   const chapters = new Map<number, Set<string>>();
@@ -286,6 +299,7 @@ export function packetFactIds(
     for (const m of roadmap.missables) if (m.chapter === ch.n) m.fact_ids.forEach((f) => ids.add(f));
     for (const p of roadmap.ponr) if (p.chapter === ch.n) p.fact_ids.forEach((f) => ids.add(f));
     for (const c of roadmap.challenges ?? []) if (c.chapter === ch.n || c.starts_chapter === ch.n) c.fact_ids.forEach((f) => ids.add(f));
+    for (const r of gameRulesFor(roadmap, ch.n)) r.fact_ids.forEach((f) => ids.add(f));
     chapters.set(ch.n, ids);
   }
   // a graph or roadmap written before rw:verify merged duplicates may still name them
@@ -395,6 +409,13 @@ export function validateRoadmap(r: Roadmap, g: Graph, usable: Set<string>, achs:
     if (!c.starts_at?.trim() || !c.restriction?.trim()) errors.push(`${tag}: needs starts_at (a phrase the chapter uses for the moment the restriction starts) and restriction`);
     if (!c.fact_ids?.length) errors.push(`${tag}: needs fact_ids`);
     for (const f of c.fact_ids ?? []) if (!usable.has(f)) errors.push(`${tag}: fact ${f} unusable`);
+  }
+  for (const g of r.game_rules ?? []) {
+    const tag = `game rule "${(g.rule ?? "").slice(0, 40)}"`;
+    if (!g.rule?.trim()) errors.push(`${tag}: needs rule text`);
+    if (!g.fact_ids?.length) errors.push(`${tag}: needs fact_ids`);
+    for (const f of g.fact_ids ?? []) if (!usable.has(f)) errors.push(`${tag}: fact ${f} unusable`);
+    for (const n of g.chapters ?? []) if (n < 1 || n > maxCh) errors.push(`${tag}: bad chapter ${n}`);
   }
   const totals = r.counter_totals ?? {};
   for (const c of r.chapters)

@@ -10,7 +10,7 @@
  * The writer must not use anything outside the packet.
  */
 import path from "node:path";
-import { chapterLabel, chapterMaps, chapterMermaid, gameMaps, chapterTitle, checkpointTotals, duplicateMap, packetFactIds, sourceUrl, type Graph, type Roadmap } from "./graph.ts";
+import { chapterLabel, chapterMaps, chapterMermaid, gameMaps, chapterTitle, checkpointTotals, duplicateMap, gameRulesFor, packetFactIds, sourceUrl, type Graph, type Roadmap } from "./graph.ts";
 import {
   type AchievementsFile,
   type Chunk,
@@ -68,6 +68,15 @@ const openQuestions = (n: number | null): string[] => {
     ...qs.map((q) => `- **${q.question}** — ${q.guidance}`), "",
   ];
 };
+// Game-wide rules every step must obey (4415: "hold your set until the eighth set" ignored the forced trade at 5 cards).
+const gameRules = (n: number | null): string[] => {
+  const rs = gameRulesFor(roadmap, n);
+  if (!rs.length) return [];
+  return [
+    "## 📜 Game rules (every instruction in this chapter must obey these; never advise something they rule out)", "",
+    ...rs.map((r) => `- ${r.rule} [${r.fact_ids.join(", ")}]`), "",
+  ];
+};
 
 const lines: string[] = [];
 let title: string;
@@ -90,6 +99,7 @@ if (which === "overview") {
     roadmap.settings_notes ? `- Settings: ${roadmap.settings_notes}` : "",
     ...roadmap.chapters.map((c) => `- ${chapterLabel(c, roadmap.chapters)}: ${chapterTitle(c)} (${c.achievement_ids.length} achievements)`), "",
     "Refer to chapters only by these names (\"Chapter 3\" is the game's own chapter 3), never by a position in this list.", "",
+    ...gameRules(null),
     ...openQuestions(null),
   );
   const maps = gameMaps(sources, graph, roadmap, aliases);
@@ -130,7 +140,7 @@ if (which === "overview") {
       return `- **${aid}** — ${a.title} (${a.points} pts${a.type ? `, ${a.type}` : ""}): ${a.description}  \n  ${support}`;
     }), "",
   );
-  lines.push(...openQuestions(n));
+  lines.push(...gameRules(n), ...openQuestions(n));
   // details no source gives: one plain sentence each, never a table, an "N of M" sequence or a tactic
   // (332: an invented LeSheets tactic and per-room tables of "Unable to verify" rows reached the review)
   if (ch.undocumented?.length)

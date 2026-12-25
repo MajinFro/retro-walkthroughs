@@ -79,6 +79,10 @@ export function buildAuditDigest(id: string): string {
     lines.push(`- **Open questions (${roadmap.open_questions.length}):**`);
     for (const q of roadmap.open_questions) lines.push(`  - **${q.question}** → ${q.guidance}`);
   }
+  if (roadmap.game_rules?.length) {
+    lines.push(`- **Game rules (check no chapter's advice breaks one):**`);
+    for (const g of roadmap.game_rules) lines.push(`  - ${g.rule} [${g.fact_ids.join(", ")}]`);
+  }
   const raCommentsFile = path.join(P.sourcesDir, "ra-comments.txt");
   if (exists(raCommentsFile)) {
     const lockoutLines = readText(raCommentsFile)
